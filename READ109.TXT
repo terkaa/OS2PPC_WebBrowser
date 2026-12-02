@@ -1,0 +1,26 @@
+STAGE 109 - Mozilla M7 original implementations
+
+The Stage 108 log has 181 unresolved symbols. A source audit found
+several missing original M7 objects: NSSTR2.OBJ was notably not linked,
+although it implements nsString/nsAutoString; NSSTRING.OBJ implements
+a DIFFERENT nsString1 class. The two are not interchangeable.
+
+Stage 109 adds these original Mozilla M7 modules:
+ NSSTR2.OBJ nsString/nsAutoString (existing source, newly linked)
+ XCDLL.OBJ   nsDll loader (existing source, newly linked)
+ NETSTUB.OBJ original network-module front-end adapter
+ NSSTUB.OBJ  original nsStubContext (used by nsHttpUrl)
+ MKMSG.OBJ   original legacy network message/error implementation
+ PREFAPI.OBJ original Mozilla preference API
+
+NO freshly invented function implementations were added.
+NO 45-object networking rebuild. Missing-object-only compilation rules.
+The original Mozilla code has many legacy dependencies; HCOPPC is still
+needed to identify any source-level incompatibilities.
+
+Run: NMAKE /F NET109.MAK > LINK109.LOG 2>&1
+
+Remaining known link groups after these additions include real NSPR file
+and directory routines, XPCOM startup, cache, cookies, SSL, and PAC.
+These need their OWN original modules and cannot safely be solved by
+empty stubs or by enabling Mozilla GUI and plug-ins.

@@ -1,0 +1,14 @@
+Stage 140D source reduction, overlay 140C. Not a complete build.
+Three local changes: NSSINIT.C omits optional libpkix startup/shutdown;
+CERTVFY.C calls original cert_VerifyCertChainOld directly;
+PK11LOAD.C uses original static Softoken entry points, not a loaded DLL.
+Drop A140102.OBJ (CERT73C4.C) from the eventual response file.
+All 139G1 objects stay unchanged. No certificate bypass. External module
+loading remains present; legacy DB, freebl and secure entropy not resolved.
+Do not compile yet. No standalone executable or new makefile.
+Historical comparison: IBM Web Browser 2001 archive contains coreconf/os2.mk
+(VisualAge branch) and util/os2_rand.c. NSS 3.15.2 has freebl/os2_rand.c.
+The latter needs real target OS/2 headers and entropy assessment.
+Static Softoken precedent: Chromium nss-static.patch (not copied).
+Host compiled all three changed modules against prior NSPR headers.
+PPC compilation, linking and runtime not tested.

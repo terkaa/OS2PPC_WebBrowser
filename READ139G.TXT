@@ -1,0 +1,37 @@
+Stage 139G: canonical little-endian NSPR for OS/2 PowerPC
+Base: M7F138D.ZIP + M7FIX138D1.ZIP + NSS 139A-F.
+This patch does NOT enable HTTPS or link NSS into the browser yet.
+INC/PRCPUCFG.H adopts the previously corrected Stage 136 configuration.
+HDR132/PRCPUC67.H is now an alias to the canonical header in INC.
+XK_MD_NATIVE selects the networking backend, not the PowerPC byte order.
+PRInt64/PRUint64/PRTime are emulated two-word structs; their member order
+changes to lo,hi for modules previously using the wrong config.
+Do not mix old browser or NSS objects with the new LE/G object lists.
+No change to NSPR socket method table, pipe IPC, XKTCPSTACK or wire order.
+
+ONE-TIME ABI REBUILD (conservative: object header provenance is unavailable):
+The current browser uses 280 translation units including main. Static
+local-header dependency audit finds only XKSOCK.OBJ and MIN120.OBJ independent
+of the two CPU headers. Recompile the remaining 278 with NEW filenames.
+This is not a global clean: old objects and executables remain usable.
+Single makefile: LE139G.MAK includes every original 139G object rule.
+Run from the existing source root:
+ NMAKE /F LE139G.MAK > LE139G.LOG 2>&1
+ M7LE139.EXE > LOKI 2>&1
+The default target builds 278 browser and 53 NSS/NSPR objects, reuses
+XKSOCK.OBJ and MIN120.OBJ, then links the existing endian-check browser.
+Successful objects are retained on interruption; rerun the same command.
+The link recipe runs again after successful dependency checks, as in 139G.
+The NSS objects are not linked into the browser yet; HTTPS remains disabled.
+Confirm startup byte order, fixed-date PRTime, current UTC, HTTP and scrolling.
+If 139G was already extracted, replacing only LE139G.MAK is sufficient.
+Old batch makefiles can remain in the source tree; they are not invoked.
+New names listed in MAP139G.TXT. 139A-C original crypto builds used
+little-endian (no XK_MD_NATIVE) and do not need recompiling for this fix.
+Do not link test-only utilities from 139A-C. No TLS algorithms modified.
+Host-side validation: original PRLONG.C, PRTIME.C and PRBYTES.C linked
+with corrected headers and tested for LL_INIT, LL_MaxInt, fixed-date
+PRTime roundtrip (2000-01-01 UTC) and port/address byte order. Both
+canonical/alias include orders tested. Host test uses only minimal
+OS/2 type declarations; this is NOT HCOPPC/PPC ABI validation.
+HCOPPC/LDPPC compilation and target runtime verification still required.

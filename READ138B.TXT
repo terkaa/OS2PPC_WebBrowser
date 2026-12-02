@@ -1,0 +1,28 @@
+Stage 138B / root document scrolling (incremental over proven 138A).
+
+Build: NMAKE /F SC138B.MAK > SC138B.LOG 2>&1
+Run: M7S138.EXE > LOKI 2>&1
+Local: M7S138.EXE TABLE.HTM > LOKI 2>&1
+
+Existing 138A OBJs must be kept; only nine new OBJs are compiled.
+M7T138.EXE is untouched. No parser, table, font or networking changes.
+
+Sources:
+  T138/T0000011.CPP = M7 layout/html/base/src/nsScrollFrame.cpp
+  T138/T0000012.CPP = M7 view/src/nsScrollingView.cpp
+  VIEW/NSVFACT.CPP = M7 view/src/nsViewFactory.cpp (existing, unmodified)
+  T138/NSOS2SB.CPP and .H = IBM Warpzilla widget/src/os2/nsScrollbar.cpp/.h
+  T138/WFAC138B.CPP = IBM Warpzilla widget/src/os2/nsWidgetFactory.cpp
+  UI133/PMWID.CPP = existing PMWidget; adapt native child geometry and owner
+    WM_VSCROLL/WM_HSCROLL routing from Warpzilla nsWindow.cpp.
+  T138/CSF138.CPP = M7 CSS frame constructor; enable existing root branch.
+  VIEW/NSVIEW.CPP = M7 native child creation result propagation.
+  T138/PMUI138.CPP = existing viewer; register factories, original scroll API.
+
+The original M7 scroll-frame/view algorithms handle scrollbar ranges and
+scroll offsets. PM's WC_SCROLLBAR controls issue native scroll events.
+Use M7's repaint path, not unsupported bitblt. Native controls are limited
+to one root scroll view (nested CSS overflow branches remain disabled).
+Selection-drag autoscroll still requires the timer port; it is disabled.
+All original source license notices retained. HCOPPC and PowerStack testing
+have not been performed in the host environment.

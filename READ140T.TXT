@@ -1,0 +1,16 @@
+140T over working 140S; keep DEC114 and TCP49 unchanged.
+Extract into the existing browser build directory.
+NMAKE /F RES140T.MAK
+Run M7N140T.EXE using a fresh SEED140.BIN and existing CERT140.
+Eight new OBJs; no baseline objects overwritten. OPT=-O2 is a moderate
+MetaWare optimization setting, not verified on HCOPPC R2.6h here.
+If HCOPPC rejects it, NMAKE /F RES140T.MAK OPT= (remove any partial OBJ).
+NTP and NSS initialization take place before TCP connection.
+Default logging retains import/auth totals and send failures.
+SET M7_TLSDEBUG=1 restores detailed certificate and transport timings.
+All existing certificate checks and TLS cipher settings are retained.
+No native compiler or PPC runtime test performed in this environment.
+Host GCC C89 native-header syntax: all eight compilation units pass.
+Host monitor regression: 40000 contested entries, recursive wait depth,
+notify-all, timeout and pending interrupt pass using original XKSYNC.C.
+This does not establish OS/2 PPC native semaphore or TLS performance.

@@ -1,0 +1,21 @@
+Stage 96: HTTP-to-file entry point and XPCOM dependencies
+
+This package uses original Mozilla M7 NET_GetURL/MKHTTP and the existing
+XKernel-backed NSPR objects. It does not contain a replacement HTTP client.
+
+NMAKE /F NET96.MAK > LINK96.LOG 2>&1
+
+Only MOZMAIN.OBJ is a new entry point. The additional XPCOM objects are:
+NSDEQUE.OBJ NSCMGR.OBJ NSSMGR.OBJ. Their real M7 sources are in XPCOM.
+The 45 working networking objects are reused as inputs.
+
+Expected: unresolved link symbols remain. Do not run MOZ.EXE until it links.
+The M7 original networking code has dependencies on preferences, cookies,
+legacy FE functions, security and string implementations, which are not all
+provided in this package. The log is needed for the next concrete correction.
+
+The file output uses an original NET_StreamClass converter registered under
+FO_PRESENT; HTTP processing remains in MKGETURL/MKHTTP. PAGE.HTM receives
+HTTP response BODY bytes, not the headers.
+
+No JavaScript, images, plugins, or graphical browser added.

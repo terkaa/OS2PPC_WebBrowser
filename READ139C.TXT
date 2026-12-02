@@ -1,0 +1,13 @@
+Stage 139C / NSS 3.15.2
+Requires successful stages 139A and 139B. Extract over existing tree.
+NMAKE /F N139C.MAK > N139C.LOG 2>&1
+Run N139C.EXE. Expected nine PASS lines and Failures: 0.
+Original freebl sources: md2.c, md5.c, rawhash.c, alghmac.c, tlsprfalg.c.
+RSAPUB.C extracts original rsa.c public operation and its helper/macro.
+Include names adapted to 8.3; rawhash uses prtypes.h instead of nspr.h.
+PORTC.C adds test-only zero/free adapter. TESTC.C and VECTORS.H are tests.
+Host GCC C89 build and nine tests pass with existing PPC NSPR headers.
+HCOPPC and PPC execution untested. No changes to old sources or objects.
+RSA test is raw public operation, not full signature verification.
+Private RSA, ECC, secure RNG and production utility layer remain pending.
+MD2/MD5 included for original hash table and legacy PRF, not recommended for modern security.

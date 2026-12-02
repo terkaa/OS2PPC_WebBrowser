@@ -1,0 +1,12 @@
+STAGE 140N - HTTPS startup order and trace
+Extract over the linked 140M tree. Keep every existing OBJ.
+NMAKE /F RES140N.MAK > RES140N.LOG 2>&1
+Produces M7N140N.EXE; M7N140.EXE remains intact.
+Use existing CERT140 and a fresh secret SEED140.BIN; set M7_CERTDB and M7_RNGFILE.
+M7N140N.EXE > LOKI 2>&1
+Navigate to https://example.com/ from the address bar. Save final log lines.
+Changes: defer NSS init until TCP connected (M7_TLSConnect already does so).
+Trace secure HTTP entry, DNS/TCP dispatch, NSS init and SSL socket setup.
+No change to certificate checks, RNG, crypto, protocol versions or XKTCPSTACK.
+This corrects the startup order and isolates the failure; crash root cause not yet proven.
+HCOPPC compile/link and PowerStack runtime remain untested.

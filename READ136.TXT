@@ -1,0 +1,77 @@
+STAGE 136 - MOZILLA M7 REAL HTML FRAME / PARSER SOURCE PORT
+========================================================
+BASELINE: Stage133 PM compositor proved on PowerStack, Stage134 frame group
+compiled successfully by user. Stage135 diagnostic is NOT required.
+Do NOT delete existing OBJs or overwrite M7W133.EXE / MOZ.EXE.
+
+This release adds genuine M7 sources and fixes broken port header mappings:
+  * HDR132/PRCPUC67.H was incorrectly copied from the M7 Macintosh NSPR
+    build and defined XP_MAC + IS_BIG_ENDIAN. It is now derived from the
+    existing Stage127 INC/prcpucfg.h, explicitly using LITTLE endian for
+    XK_OS2PPC, and NO Macintosh CPU/PR_LOCAL_THREADS_ONLY definitions.
+    The previous Stage134 OBJs compiled with the bad header will need
+    rebuilding before final HTML runtime linking. They remain untouched
+    in this incremental build and Stage133 remains the runtime baseline.
+  * HDR132/NSDEQU71.H adds missing nsDequeIterator forward declaration.
+  * HDR132/NSCOMX91.H stops selecting Win32 DLL/call conventions on OS2.
+  * HDR132/NSFILE06.H includes NSPR IO for PRDir on OS2.
+  * HDR132/NSFILE70.H and NSHTML56.H retain HCOPPC original semantics;
+    a modern-g++ host syntax-only guard avoids duplicate ostream names.
+  * DOC134/COMME8E0.CPP declares the original NS_NewEmptyFrame factory.
+  * PAR134/CNAVD3A1.CPP and VALID3E3.CPP omit a debug-only direct.h
+    include on OS2 PPC (no runtime logic changed).
+  * HTML136/CSF136.CPP is Mozilla M7 nsCSSFrameConstructor (June 1999),
+    with required original nsCOMPtr / placeholder declarations, and
+    XUL frame support disabled only for the initial OS2 PPC port.
+
+SOURCE/OBJECT GROUPS: All use original M7 C++ classes, not a new HTML
+renderer, browser GUI, or HTTP client. Sources use strict DOS 8.3 names.
+
+  FR136.MAK   7 new M7 frame/style/document-core objects including:
+              LFRAME.OBJ    nsFrame
+              LSTCTX.OBJ    nsStyleContext
+              LSTSET.OBJ    nsStyleSet
+              LHTMLDOC.OBJ   nsHTMLDocument
+              LCSSPRS.OBJ   nsCSSParser
+              LCSSKEY.OBJ   nsCSSKeywords
+              LCSSPRO.OBJ   nsCSSProps
+
+  DOM136.MAK  11 additional M7 document/DOM objects, beyond the four
+              already in DOC134.MAK.
+
+  CSS136.MAK  17 HTML element/style objects including CSF136.OBJ, the
+              ORIGINAL nsCSSFrameConstructor without XUL frames.
+
+  PAR136.MAK  11 M7 tokenizer/parser/DTD objects including PPARSER.OBJ,
+              PHTOK.OBJ and PHTOKEN.OBJ.
+
+POWERSTACK COMMANDS (separate makefiles, DEFAULT targets only):
+  NMAKE /F FR136.MAK > FR136.LOG 2>&1
+  NMAKE /F DOM136.MAK > DOM136.LOG 2>&1
+  NMAKE /F CSS136.MAK > CSS136.LOG 2>&1
+  NMAKE /F PAR136.MAK > PAR136.LOG 2>&1
+
+BUILD ADVICE: start FR136.MAK. Each command compiles new objects only;
+these do not link a graphical executable. Stop at FIRST actual HCOPPC
+error, preserve the log. Do not retry previously compiled stages.
+
+STATUS: These 46 new/previously unbuilt M7 translation units passed
+HOST-SIDE C++98 syntax checks using an artificial host compatibility
+include for OS2 and a host-only old-iostream guard. That is not a
+HCOPPC compilation, linking, or PowerStack runtime validation.
+
+IMPORTANT: NOT YET A COMPLETE HTML RENDERING EXECUTABLE.
+The original HTML parser and frame constructor now have dedicated
+compilation paths, but nsDTDUtils needs the original XPIDL-generated
+nsIObserverService interface and its runtime service; parser/DOM/style
+factories and registration still require completion. There is no
+M7W136.EXE here. Do NOT run or test Stage136 as an HTML viewer yet.
+
+NEXT LINK TARGET: local static HTML -> original nsParser / CNavDTD ->
+nsHTMLContentSink -> nsHTMLDocument -> nsCSSFrameConstructor ->
+nsPresShell / nsTextFrame -> nsViewManager / OS2 PM. Initial target:
+<h1>Example Domain</h1><p>This domain is for examples.</p>
+(No JavaScript, page images, plugins, XUL, HTTPS or invented parser.)
+
+IDL136 contains original M7 observer, observer service and enumerator
+IDL sources, for generating exact matching M7 XPCOM headers later.

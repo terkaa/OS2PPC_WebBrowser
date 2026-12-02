@@ -1,0 +1,16 @@
+STAGE 120 - OS/2 PPC min symbol correction
+
+Cause: original M7 INC\XP_CORE.H maps MIN(a,b) to min(a,b) on XP_OS2.
+      OS/2 PPC has no Win32 min macro; MKSOCKRW.OBJ refers to min.
+
+Fix: PATCH\MIN120.C supplies a real, signed 32-bit integer min function
+     for the existing, already-compiled original M7 networking objects.
+     INC\XP_CORE.H also uses a conditional-expression MIN on XK_OS2PPC
+     for future rebuilds. Windows/OS2 x86/UNIX behavior is not modified.
+
+Extract over Stage 119. Run:
+  NMAKE /F NET120.MAK > LINK120.LOG 2>&1
+
+Only MIN120.OBJ is new. Keep all old OBJs including MKSOCKRW.OBJ.
+Uses previous working MOZ.RSP linker argument-file setup.
+No JavaScript engine or browser feature modules are added.

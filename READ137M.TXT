@@ -1,0 +1,8 @@
+AM: Adapt existing PMDC, PMFMT, PMREN, PMHTMLW to M7 twips.
+Reference: IBMWebBrowserSource.zip mozilla/gfx/src/os2/
+nsDeviceContextOS2.cpp CommonInit; nsFontMetricsOS2.cpp metrics conversion;
+nsRenderingContextOS2.cpp DrawString, GetWidth, NS2PM and NS2PM_ININ.
+Default font selection remains unchanged. No original layout algorithm changes.
+Build NMAKE /F PM137.MAK. Four new objects only.
+Test AK HTML.CSS first. Then COPY HTMLAL.CSS HTML.CSS and retest.
+Not HCOPPC or runtime tested.

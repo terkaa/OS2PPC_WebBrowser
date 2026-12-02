@@ -1,0 +1,61 @@
+M7N143 - Mozilla M7 / OS/2 PPC, PNG support
+===========================================
+Base: Stage 142E (Stage 142 plus B, C, D, E corrections).
+Extract over the existing working source/build directory. Keep all OBJs.
+
+Build:
+    NMAKE /F RES143.MAK > LOKI143 2>&1
+
+Run:
+    M7N143.EXE
+
+Exactly 30 new OBJ filenames relative to 142E:
+  15 original libpng 1.0.2 C modules (read and supporting write routines)
+   8 zlib 1.2.5 C modules (from the existing N140/NSS source tree)
+   3 original M7 pngcom adapter modules, adapted for static linking
+   4 replacements for existing ImageLib/browser components
+The response file references 564 OBJs, excluding the existing PM142.OBJ
+passed explicitly on the linker command line. 26 net additional OBJs.
+No need to recompile the JPEG library, NSPR, NSS, TCP code or main UI.
+No new DLLs. 142E and its source/OBJ files are preserved.
+
+PNGTST/INDEX.HTM is a local HTTP test page. Serve the PNGTST directory
+from a local web server and navigate to INDEX.HTM without --verbose.
+The JPEG and RGB PNG contain a black bottom stripe so that clipping
+can be detected. The RGBA test should have a pale red background on
+white and an opaque blue circle. Small palette and Adam7 fixtures
+exercise those decoder paths. The old JPEG clipping issue was not
+changed by this package.
+
+Original M7 pngcom sources: ipng.cpp, ipng.h, png_png.cpp,
+nsPNGDecoder.cpp, nsPNGDecoder.h, pngdec.h. PNGCallback is unnecessary
+because the existing generic M7 ImgDCallbk already handles notifications.
+PNG143 contains the original M7 libpng source, with uppercase includes,
+limited input dimensions/chunk sizes and text metadata disabled. The
+private zlib 1.2.5 build avoids 16-bit OS/2 memory model and uses the
+existing zlib prefix facility. All original source notices are retained.
+The decoder uses the existing M7 image callbacks and the same PMImage
+bitmap implementation as JPEG. No additional alpha mask or GPI change.
+Alpha and tRNS are composited to RGB against the requested colour or
+white. Full page-background alpha compositing is NOT implemented.
+Source limit: 4096 pixels per dimension, 4194304 pixels total, and
+16 MiB PNG input (existing bitmap allocation limits also apply).
+
+Errors from decoder writes now propagate to the image stream, rather
+than being discarded or compared as unsigned values. PNG cleanup uses
+libpng's original destroy functions and does not schedule animation.
+JPEG source/renderer unchanged except shared error handling.
+
+Host verification (NOT a native build): all 23 library C files compiled
+and linked on Linux. All six non-PM changed/new C++ sources passed syntax
+checks with the M7 headers (host-only strcasestr declaration adjustment).
+A host mock of the original M7 image callback received all rows and
+completion notifications for 10 PNG fixtures at three input chunk sizes.
+All 30 outputs matched reference RGB pixels. Malformed CRC, non-PNG,
+oversized dimensions and missing IEND were rejected. Native PM calls,
+HCOPPC compile/link, remote fetching and rendering remain untested.
+
+SECURITY: the historical libpng 1.0.2 and zlib 1.2.5 sources are obsolete
+and have known security problems. Input limits and checks are not a
+security audit or a replacement for maintained libraries. Use trusted
+local test pages first; not suitable for security-sensitive browsing.

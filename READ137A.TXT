@@ -1,0 +1,51 @@
+STAGE 137 FIX AA - CORRECT DEQUE FUNCTOR VIRTUAL ABI MISMATCH
+
+Observed on PowerStack with Fix Z:
+  M7REC Z01 call=4
+  M7REC Z03 tokenType=1, valid
+  M7REC Z04 cache[0]=non-null
+  M7REC Z05 before cache FirstThat
+  SYS1808 exception 0005
+
+CONFIRMED SOURCE INCONSISTENCY:
+  Existing NSDEQUE.OBJ compiled from XPCOM/NSDEQUE.CPP includes
+  XPCOM/NSDEQUE.H, whose nsDequeFunctor declares:
+    virtual ~nsDequeFunctor();
+    virtual void* operator()(void* anObject)=0;
+  Parser sources instead include HDR132/NSDEQU71.H, where the
+  virtual destructor was MISSING. Their CTokenFinder and other
+  callback subclasses therefore had incompatible virtual tables.
+
+  nsDeque::FirstThat() only calls the virtual callback when the cache
+  contains elements. This explains why earlier recycler operations can
+  pass while the fourth one fails. This strongly suggests the cause,
+  though only PowerStack runtime tests can prove the crash is fixed.
+
+WHAT THE PATCH CHANGES:
+  HDR132/NSDEQU71.H: adds ONLY the missing virtual destructor
+  declaration; now identical to XPCOM/NSDEQUE.H.
+  AB137/TDTD13A.CPP: same instrumented M7 DTD source as Fix Z.
+  AB137/DTD13A.CPP: same M7 recycler source as Fix Z.
+  AB137/SPAR13A.CPP: same parser source as Fix X.
+  AB137/XIF13A.CPP: same XML token converter source as Fix E.
+  The four parser-facing sources are recompiled to avoid mixing old and
+  new virtual table layouts. No HTML parsing logic is changed.
+
+BUILD (extract over existing Stage 137 with fixes A through Z):
+  NMAKE /F AA137.MAK > AA137.LOG 2>&1
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+  M7W137.EXE SAMPLE.HTM 2> M7W137.LOG
+
+NEW OBJS: TDTD13A.OBJ DTD13A.OBJ SPAR13A.OBJ XIF13A.OBJ.
+REUSED: NSDEQUE.OBJ, PM widget, graphics, XPCOM, networking and others.
+
+PM137.RSP must include these four new objects INSTEAD OF their
+previous OBJ names. Do not link both revisions.
+
+NEXT: If the ABI mismatch was the cause, look for M7REC Z06/Z07/Z08,
+M7DTD Z26, followed by parser progress past BuildModel. If a crash
+persists, use the new last checkpoint and the failing IAR and map file;
+do not disable token recycling without evidence.
+
+Packaging checks verify source equivalence, list consistency and ZIP
+integrity. HCOPPC compilation and PowerStack runtime are NOT yet tested.

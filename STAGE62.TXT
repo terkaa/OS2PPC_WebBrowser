@@ -1,0 +1,13 @@
+STAGE 62 - ORIGINAL MOZILLA M7 STRING DEPENDENCIES
+===============================================
+Build: NMAKE /F STR62.MAK
+Creates: NSCRT.OBJ NSSTR.OBJ NSSTR2.OBJ NSSTRING.OBJ
+
+The original Mozilla M7 HTTP code uses nsString/nsStr.
+These four original sources and their headers have been added.
+No replacement HTTP code, viewer, or socket protocol was written.
+Native HCOPPC linking and PowerStack execution have NOT been verified.
+This stage does not fetch webpages. The original nsHttpUrl,
+nsSocketTransport, nsNetService, mkhttp, and service dependencies
+are not yet connected into an executable.
+All previous Stage 61 files remain byte-identical.

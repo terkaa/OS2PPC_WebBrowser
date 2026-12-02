@@ -1,0 +1,16 @@
+Stage 137 Fix I - duplicate content iterator linker definitions
+
+LDPPC reported nsContentIterator / nsContentSubtreeIterator duplicate symbols
+from ITER137.OBJ and CONTE137.OBJ. CONTE137.OBJ is already in the
+working original M7 source group and supplies both iterator classes.
+
+This patch removes ITER137.OBJ from PM137.RSP and from the default
+dependency/compile rules in PM137.MAK and H137.MAK. It retains
+ECOL137.OBJ, GCOL137.OBJ, EVIID137.OBJ and CONTE137.OBJ.
+
+Extract over the Stage 137 directory after Fix H. No sources or
+compiled objects change. Re-run:
+NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+The duplicate symbols should be gone. Additional unresolved symbols
+may appear at the next link; use the new log to diagnose them.

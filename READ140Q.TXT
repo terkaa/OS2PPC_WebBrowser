@@ -1,0 +1,40 @@
+M7 STAGE 140Q - incremental update over tested 140P.
+Requires XK48NTP (TCP48.EXE) for HTTPS. HTTP remains usable without NTP.
+
+BUILD
+Extract this ZIP into existing 140P build directory; retain all OBJs.
+NMAKE /F RES140Q.MAK > RES140Q.LOG 2>&1
+Only four new objects: XB48 (PR_Now), XS48 (serialized time IPC),
+TL140Q (TLS adapter), SD140Q (SSL transport diagnostics).
+Output M7N140Q.EXE; 140P remains untouched. No NSS crypto rebuild.
+Existing XKSOCK code is from M7F138D, not the experimental 138E variant.
+
+TEST
+Run TCP48.EXE with trusted XK_NTP server and --debug TCP48.LOG.
+Provision the same public legacy DBM trust DB and NEW private secure
+4096-byte random seed as 140P; never reuse an old seed.
+SET M7_CERTDB=CERT140
+SET M7_RNGFILE=SEED140.BIN
+M7N140Q.EXE > M140Q.LOG 2>&1
+Test http://www.os2site.com/sw/ then https://hobbesgram.org/.
+Expected: NTP48 synchronized (TCP log), 140Q UTC (browser log),
+NSS init, TLS handshake, certificate auth begin/result, and if successful
+140 TLS: authenticated. NTP is requested at first HTTPS connection and
+before each subsequent HTTPS handshake; TCP48 caches for 5 min.
+The earlier startup LE139G clock log can still show the OS/2 system time
+before first HTTPS sync. After sync PR_Now uses NTP + monotonic elapsed.
+HTTPS fails closed if time RPC fails; do not bypass certificate checks.
+If NTP fails, verify configured NTP server listens on UDP port 123.
+
+NEW DIAGNOSTICS
+140Q UTC; 140Q AUTH begin/result with original NSS error and elapsed
+milliseconds; RX/TX record headers and plausible 7-byte plaintext TLS
+alert level/description; raw send/recv outcomes from 140P retained.
+No secrets or application payloads dumped. Some 5-byte reads can be
+record-body fragments; header-looking records are diagnostic hints.
+No NSS security policy changes; original cert-chain and hostname
+validation are preserved. Historical NSS is not safe for general browsing.
+
+All four modified units pass GCC C89 native-shape syntax checks with
+existing host compatibility headers. No MetaWare link or PPC runtime
+verification has been performed. Send both TCP48.LOG and M140Q.LOG.

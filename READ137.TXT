@@ -1,0 +1,17 @@
+137AE - incremental over AC/AD, retaining Stage 136 backend.
+Original IBM source: mozilla/widget/src/os2/nsCanvas.cpp, OnPaint.
+Port its renderingContext->Init(mContext,surf) before dispatch, using the
+existing M7 PMRender and HPS surface rather than newer drawing surface API.
+Original IBM gfx/src/os2/nsRenderingContextOS2.cpp Unicode GetWidth and
+DrawString overloads delegate to byte-string methods after conversion.
+Adapt these overloads to M7's existing nsAutoString::Append/ToNewCString
+(XPCOM/NSSTR2.CPP). ASCII only: non-ASCII is explicitly unsupported until
+IBM ULS conversion and font selection are ported. No new renderer/classes.
+No changes to parser, DOM, styles, layout, view manager, fonts or network.
+Both original UI133 source files are byte-identical in 136P and 137AA.
+New object names preserve the existing Stage 133 OBJ files. Extract over AD.
+NMAKE /F PM137.MAK > PM137.LOG 2>&1
+M7W137.EXE SAMPLE.HTM > LOKI 2>&1
+Only WID137AE and REN137AE are new objects; other AD rules are unchanged.
+Not validated by HCOPPC or runtime. Original IBM device scaling, actual font
+selection, non-ASCII conversion and spacing remain unported.

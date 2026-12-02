@@ -1,0 +1,145 @@
+NSS 3.15.2 source provenance
+Original archive: nss-3.15.2.tar.gz
+All C and header content copied from original NSS except listed compatibility changes.
+
+N139D/CERT.H <- nss/lib/certdb/cert.h
+N139D/CERTT.H <- nss/lib/certdb/certt.h
+N139D/OCSP.H <- nss/lib/certhigh/ocsp.h
+N139D/OCSPT.H <- nss/lib/certhigh/ocspt.h
+N139D/CRYPTOHI.H <- nss/lib/cryptohi/cryptohi.h
+N139D/CRYPTOHT.H <- nss/lib/cryptohi/cryptoht.h
+N139D/KEY.H <- nss/lib/cryptohi/key.h
+N139D/KEYHI.H <- nss/lib/cryptohi/keyhi.h
+N139D/KEYT.H <- nss/lib/cryptohi/keyt.h
+N139D/KEYTHI.H <- nss/lib/cryptohi/keythi.h
+N139D/SECHASH.H <- nss/lib/cryptohi/sechash.h
+N139D/ALGHMAC.H <- nss/lib/freebl/alghmac.h
+N139D/BLAPI.H <- nss/lib/freebl/blapi.h
+N139D/BLAPIT.H <- nss/lib/freebl/blapit.h
+N139D/ECL-EXP.H <- nss/lib/freebl/ecl/ecl-exp.h
+N139D/NSS.H <- nss/lib/nss/nss.h
+N139D/NSSRENAM.H <- nss/lib/nss/nssrenam.h
+N139D/PK11FUNC.H <- nss/lib/pk11wrap/pk11func.h
+N139D/PK11PRIV.H <- nss/lib/pk11wrap/pk11priv.h
+N139D/PK11PUB.H <- nss/lib/pk11wrap/pk11pub.h
+N139D/SECMOD.H <- nss/lib/pk11wrap/secmod.h
+N139D/SECMODT.H <- nss/lib/pk11wrap/secmodt.h
+N139D/PKCS7T.H <- nss/lib/pkcs7/pkcs7t.h
+N139D/CMSRE001.H <- nss/lib/smime/cmsreclist.h
+N139D/SSLERRS.H <- nss/lib/ssl/SSLerrs.h
+N139D/AUTHCERT.C <- nss/lib/ssl/authcert.c -> S139D023.OBJ
+N139D/CMPCERT.C <- nss/lib/ssl/cmpcert.c -> S139D024.OBJ
+N139D/DERIVE.C <- nss/lib/ssl/derive.c -> S139D001.OBJ
+N139D/DTLSCON.C <- nss/lib/ssl/dtlscon.c -> S139D002.OBJ
+N139D/PREENC.H <- nss/lib/ssl/preenc.h
+N139D/PRELIB.C <- nss/lib/ssl/prelib.c -> S139D003.OBJ
+N139D/SSL.H <- nss/lib/ssl/ssl.h
+N139D/SSL3CON.C <- nss/lib/ssl/ssl3con.c -> S139D004.OBJ
+N139D/SSL3ECC.C <- nss/lib/ssl/ssl3ecc.c -> S139D026.OBJ
+N139D/SSL3EXT.C <- nss/lib/ssl/ssl3ext.c -> S139D013.OBJ
+N139D/SSL3GTHR.C <- nss/lib/ssl/ssl3gthr.c -> S139D005.OBJ
+N139D/SSL3PROT.H <- nss/lib/ssl/ssl3prot.h
+N139D/SSLAUTH.C <- nss/lib/ssl/sslauth.c -> S139D006.OBJ
+N139D/SSLCON.C <- nss/lib/ssl/sslcon.c -> S139D007.OBJ
+N139D/SSLDEF.C <- nss/lib/ssl/ssldef.c -> S139D008.OBJ
+N139D/SSLENUM.C <- nss/lib/ssl/sslenum.c -> S139D009.OBJ
+N139D/SSLERR.C <- nss/lib/ssl/sslerr.c -> S139D010.OBJ
+N139D/SSLERR.H <- nss/lib/ssl/sslerr.h
+N139D/SSLER001.C <- nss/lib/ssl/sslerrstrs.c -> S139D011.OBJ
+N139D/SSLGATHR.C <- nss/lib/ssl/sslgathr.c -> S139D014.OBJ
+N139D/SSLIMPL.H <- nss/lib/ssl/sslimpl.h
+N139D/SSLINFO.C <- nss/lib/ssl/sslinfo.c -> S139D025.OBJ
+N139D/SSLINIT.C <- nss/lib/ssl/sslinit.c -> S139D012.OBJ
+N139D/SSLMUTEX.C <- nss/lib/ssl/sslmutex.c -> S139D015.OBJ
+N139D/SSLMUTEX.H <- nss/lib/ssl/sslmutex.h
+N139D/SSLNONCE.C <- nss/lib/ssl/sslnonce.c -> S139D016.OBJ
+N139D/SSLPROTO.H <- nss/lib/ssl/sslproto.h
+N139D/SSLRE001.C <- nss/lib/ssl/sslreveal.c -> S139D017.OBJ
+N139D/SSLSECUR.C <- nss/lib/ssl/sslsecur.c -> S139D018.OBJ
+N139D/SSLSNCE.C <- nss/lib/ssl/sslsnce.c -> S139D019.OBJ
+N139D/SSLSOCK.C <- nss/lib/ssl/sslsock.c -> S139D020.OBJ
+N139D/SSLT.H <- nss/lib/ssl/sslt.h
+N139D/SSLTRACE.C <- nss/lib/ssl/ssltrace.c -> S139D021.OBJ
+N139D/SSLVER.C <- nss/lib/ssl/sslver.c -> S139D022.OBJ
+N139D/UNIX_ERR.H <- nss/lib/ssl/unix_err.h
+N139D/WIN32ERR.H <- nss/lib/ssl/win32err.h
+N139D/SECERRS.H <- nss/lib/util/SECerrs.h
+N139D/BASE64.H <- nss/lib/util/base64.h
+N139D/DERDEC.C <- nss/lib/util/derdec.c -> U139D031.OBJ
+N139D/DERENC.C <- nss/lib/util/derenc.c -> U139D032.OBJ
+N139D/DERSUBR.C <- nss/lib/util/dersubr.c -> U139D033.OBJ
+N139D/DERTIME.C <- nss/lib/util/dertime.c -> U139D034.OBJ
+N139D/ERRSTRS.C <- nss/lib/util/errstrs.c -> U139D035.OBJ
+N139D/HASHT.H <- nss/lib/util/hasht.h
+N139D/NSSB64.H <- nss/lib/util/nssb64.h
+N139D/NSSB64D.C <- nss/lib/util/nssb64d.c -> U139D036.OBJ
+N139D/NSSB64E.C <- nss/lib/util/nssb64e.c -> U139D037.OBJ
+N139D/NSSB64T.H <- nss/lib/util/nssb64t.h
+N139D/NSSILCKT.H <- nss/lib/util/nssilckt.h
+N139D/NSSILOCK.C <- nss/lib/util/nssilock.c -> U139D039.OBJ
+N139D/NSSILOCK.H <- nss/lib/util/nssilock.h
+N139D/NSSRWLK.C <- nss/lib/util/nssrwlk.c -> U139D038.OBJ
+N139D/NSSRWLK.H <- nss/lib/util/nssrwlk.h
+N139D/NSSRWLKT.H <- nss/lib/util/nssrwlkt.h
+N139D/NSSUTIL.H <- nss/lib/util/nssutil.h
+N139D/OIDST001.C <- nss/lib/util/oidstring.c -> U139D040.OBJ
+N139D/PKCS11N.H <- nss/lib/util/pkcs11n.h
+N139D/PKCS11P.H <- nss/lib/util/pkcs11p.h
+N139D/PKCS11T.H <- nss/lib/util/pkcs11t.h
+N139D/PKCS11U.H <- nss/lib/util/pkcs11u.h
+N139D/PORTREG.C <- nss/lib/util/portreg.c -> U139D041.OBJ
+N139D/PORTREG.H <- nss/lib/util/portreg.h
+N139D/QUICKDER.C <- nss/lib/util/quickder.c -> U139D029.OBJ
+N139D/SECALGID.C <- nss/lib/util/secalgid.c -> U139D042.OBJ
+N139D/SECASN1.H <- nss/lib/util/secasn1.h
+N139D/SECASN1D.C <- nss/lib/util/secasn1d.c -> U139D043.OBJ
+N139D/SECASN1E.C <- nss/lib/util/secasn1e.c -> U139D044.OBJ
+N139D/SECASN1T.H <- nss/lib/util/secasn1t.h
+N139D/SECASN1U.C <- nss/lib/util/secasn1u.c -> U139D045.OBJ
+N139D/SECCOMON.H <- nss/lib/util/seccomon.h
+N139D/SECDER.H <- nss/lib/util/secder.h
+N139D/SECDERT.H <- nss/lib/util/secdert.h
+N139D/SECDIG.C <- nss/lib/util/secdig.c -> U139D030.OBJ
+N139D/SECDIG.H <- nss/lib/util/secdig.h
+N139D/SECDIGT.H <- nss/lib/util/secdigt.h
+N139D/SECERR.H <- nss/lib/util/secerr.h
+N139D/SECITEM.C <- nss/lib/util/secitem.c -> U139D028.OBJ
+N139D/SECITEM.H <- nss/lib/util/secitem.h
+N139D/SECOID.C <- nss/lib/util/secoid.c -> U139D046.OBJ
+N139D/SECOID.H <- nss/lib/util/secoid.h
+N139D/SECOIDT.H <- nss/lib/util/secoidt.h
+N139D/SECPORT.C <- nss/lib/util/secport.c -> U139D027.OBJ
+N139D/SECPORT.H <- nss/lib/util/secport.h
+N139D/SECTIME.C <- nss/lib/util/sectime.c -> U139D047.OBJ
+N139D/TEMPL001.C <- nss/lib/util/templates.c -> U139D048.OBJ
+N139D/UTF8.C <- nss/lib/util/utf8.c -> U139D049.OBJ
+N139D/UTILMOD.C <- nss/lib/util/utilmod.c -> U139D050.OBJ
+N139D/UTILMODT.H <- nss/lib/util/utilmodt.h
+N139D/UTILPARS.C <- nss/lib/util/utilpars.c -> U139D051.OBJ
+N139D/UTILPARS.H <- nss/lib/util/utilpars.h
+N139D/UTILP001.H <- nss/lib/util/utilparst.h
+N139D/UTILR001.H <- nss/lib/util/utilrename.h
+N139D/ZCONF.H <- nss/lib/zlib/zconf.h
+N139D/ZLIB.H <- nss/lib/zlib/zlib.h
+
+N139D/PPRIO.H <- Mozilla M7 nsprpub/pr/include/private/pprio.h
+
+Compatibility changes:
+ssl/dtlscon.c: original replay-window arithmetic adapted to M7 two-word PRUint64; DTLS is not enabled by browser.
+ssl/ssl3con.c: construct DTLS sequence number with M7 PRUint64 hi/lo fields.
+ssl/sslsock.c: trim PRIOMethods to M7 ABI; reject unused server acceptread/transmitfile (no cleartext fallback).
+util/secport.h: M7 NSPR declarations for PRFuncPtr and PR_CallOnceWithArg.
+
+Additional compatibility changes:
+ssl/sslimpl.h, ssl/sslsock.c: private IPv4-mapped cache key, no PRNetAddr ABI change.
+util/secport.h: PR_UINT16_MAX constant.
+util/dertime.c: use existing M7 NSPR LL_CMP instead of scalar 64-bit comparisons.
+ssl/sslsecur.c: newer PR_MSG_PEEK plaintext flag.
+ssl/sslsnce.c: select original NSS non-server-cache branch for client-only PPC.
+util/secoid.c: declare read-only PLHash lookup.
+N139D/XKON139D.C <- CORE/XKONCE.C plus argument callback variant; ON139D.OBJ.
+N139D/PLH139D.C <- CORE/PLHASH.C plus read-only lookup; PH139D.OBJ.
+
+ssl/ssl3con.c: existing M7 PR_AtomicIncrement/Decrement and array lengths.
+util/sectime.c: expose existing PR_FormatTime declaration hidden by NO_NSPR_10_SUPPORT.
+util/secport.c: zero actual M7 arena payloads before freeing (PL_ClearArenaPool absent).

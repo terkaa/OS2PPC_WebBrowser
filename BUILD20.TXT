@@ -1,0 +1,7 @@
+M7FIX20 corrects M7FIX19 missing object build rules.
+Extract the archive into an empty directory or into the existing M7 build root.
+From that directory: NMAKE /F M7FIX.MAK
+The rule graph builds all required objects when missing, including M7DNS.OBJ,
+M7RTH.OBJ, M7PAIR.OBJ, M7DIAG.OBJ, M7PR.OBJ, and M7RTD.OBJ.
+All names are DOS 8.3 and case-insensitively distinct.
+A clean PPC MetaWare build has not been tested here.

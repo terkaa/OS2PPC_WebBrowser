@@ -1,0 +1,31 @@
+M7FIX137H.ZIP - 24 Nov 2026
+=============================
+
+This is the next incremental Stage 137 linker-dependency correction.
+Extract over the existing working build tree after fixes A-G.
+No existing source/object/executable is overwritten except PM137.MAK and PM137.RSP.
+
+NEW OBJECTS
+ECOL137.OBJ - original M7 GenericElementCollection.cpp
+GCOL137.OBJ - original M7 nsGenericDOMHTMLCollection.cpp
+EVIID137.OBJ - original M7 nsDOMEventsIIDs.cpp
+ITER137.OBJ - original M7 nsContentIterator.cpp
+
+SOURCE ADAPTATIONS
+- Include names mapped to existing DOS 8.3 M7 port headers.
+- DOM event IID values copied verbatim from original M7 listener headers.
+- nsGenericDOMHTMLCollection::GetScriptObject returns NS_ERROR_NOT_IMPLEMENTED
+  only for XK_OS2PPC, because JavaScript is out of scope.
+- Other DOM collection and iterator behavior is the original M7 implementation.
+
+BUILD
+NMAKE /F H137.MAK > H137.LOG 2>&1
+NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+H137.MAK compiles only 4 new objects. The second makefile attempts to
+link M7W137.EXE and may still report many unresolved symbols.
+Do not rebuild the proven Stage 127 HTTP/Stage 133 PM objects.
+
+STATUS: ZIP integrity and host-side C++98 syntax checks passed.
+NOT COMPILED OR LINKED WITH HCOPPC.
+This patch does not yet produce a working HTML viewer.

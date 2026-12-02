@@ -1,0 +1,8 @@
+# Preserve native OS/2 build files with CRLF on checkout.
+*.MAK text eol=crlf
+*.DEF text eol=crlf
+*.RSP text eol=crlf
+*.CMD text eol=crlf
+*.C text eol=crlf
+*.CPP text eol=crlf
+*.H text eol=crlf

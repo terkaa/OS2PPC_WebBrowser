@@ -1,0 +1,7 @@
+STAGE 102 - original Mozilla M7 nettest.cpp platform fix
+All three XP_PC branches in TEST\NETTEST.CPP now exclude XP_OS2.
+The previous Stage 101 ZIP accidentally retained the Windows include.
+Extract over Stage 101, replace TEST\NETTEST.CPP.
+NMAKE /F NET100.MAK > LINK102.LOG 2>&1
+Only NETTEST.OBJ should need recompilation.
+Original M7 networking code and other OBJ files are unchanged.

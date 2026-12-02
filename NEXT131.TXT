@@ -1,0 +1,10 @@
+ORIGINAL M7 HTML LAYOUT REQUIREMENTS (June 1999 snapshot)
+======================================================
+view/src/nsView.cpp; nsViewManager.cpp; nsScrollingView.cpp
+layout/base/src/nsPresContext.cpp; nsDocumentViewer.cpp; nsStyleSet.cpp
+layout/html/document/src/nsHTMLContentSink.cpp; nsHTMLDocument.cpp
+layout/html/base/src; layout/html/style/src; htmlparser/src
+All require original M7 component factories, device context, font metrics,
+region, rendering-state/clip, frame creation and HTML content interfaces.
+This Stage131 package is a native font/device milestone, NOT a finished
+HTML viewer. The original implementation must remain intact.

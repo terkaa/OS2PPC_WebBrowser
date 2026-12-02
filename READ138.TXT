@@ -1,0 +1,34 @@
+STAGE 138 -- AO baseline and experimental original M7 table port
+
+Known working on PowerStack: Stage 137AO, HTML.CSS from AN, HTTP
+http://www.os2site.com/sw/, original M7 parsing, CSS, block layout,
+proportional fonts, PM resizing, background, XKTCPSTACK.
+
+INSTALL: keep existing objects and M7W137.EXE. Extract M7UP138.ZIP
+for incremental update; M7F138.ZIP is the full source backup only.
+
+NMAKE /F PM138.MAK > PM138.LOG 2>&1
+  Relinks the existing AO objects as M7W138.EXE, no C++ compilation.
+NMAKE /F TB138.MAK > TB138.LOG 2>&1
+  Compiles 10 original M7 table files, CSF138 and PMUI138, links
+  experimental M7T138.EXE. Uses existing AO objects otherwise.
+  No PowerPC compile or link has been performed here.
+  Run M7T138.EXE TABLE.HTM > TABLE.LOG 2>&1, then test homepage.
+
+Original source table constructors restored in CSF138.CPP, no new
+layout algorithms. Header names mapped to DOS 8.3 aliases; see MAP138.TXT.
+PMUI138.CPP is existing AO UI with document title and mouse dispatch
+through existing nsViewManager::DispatchEvent. No working navigation yet.
+
+SCR138.MAK is a separate compile-only target for original nsScrollFrame
+and nsScrollingView. Do NOT run as part of the table test. They are not
+linked and scroll creation is still disabled. Native scrollbar widget,
+scrolling view factory, timer and native Scroll support are required.
+NAV138 contains unmodified original WebShell/DocLoader/link interface
+for next port; not linked. No custom replacement link handler invented.
+M7HTML.CSS (if present) is original M7 stylesheet for later comparison;
+HTML.CSS is unchanged from working AN/AO.
+
+Known limits: links cannot navigate until original WebShell or necessary
+link-handler/event lifecycle is ported. Scrolling not enabled. Table
+compile and link dependencies may require further original sources.

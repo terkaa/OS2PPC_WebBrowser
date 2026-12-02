@@ -1,0 +1,21 @@
+140U over fully compiled 140T. DEC114 and TCP49 unchanged.
+Extract into the existing browser build directory.
+NMAKE /F RES140U.MAK
+Two new objects only; all other 140T objects are reused.
+
+M7N140U.EXE                         normal mode, quiet
+M7N140U.EXE --verbose > LOKI9 2>&1    full diagnostics
+M7N140U.EXE --verbose https://hobbesgram.org/
+M7N140U.EXE https://hobbesgram.org/ --verbose
+
+--verbose is removed from argv before the existing app shell sees it.
+It also enables the previously M7_TLSDEBUG-controlled detailed TLS
+traces. No environment variable is needed for verbosity. Existing
+certificate database and fresh RNG seed requirements still apply.
+Normal mode redirects stdout and stderr to OS/2 NUL at startup.
+Existing debug calls in reused OBJs still execute/format text, but
+produce no console or disk output. This is not compile-time removal
+of the legacy diagnostics. Files explicitly opened by M7 are not
+redirected. If opening NUL fails, exit status 6; use --verbose.
+No change to TLS policy, validation, networking or NSPR semantics.
+Native HCOPPC build and OS/2 NUL behaviour require PPC verification.

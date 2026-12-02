@@ -1,0 +1,2 @@
+Stage 97: Include NSPR interval and thread headers in TEST/MOZMAIN.C.
+NMAKE /F NET96.MAK > LINK97.LOG 2>&1

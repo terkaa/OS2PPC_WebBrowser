@@ -1,0 +1,19 @@
+M7 Stage 137B - layout makefile header fix
+
+Problem: compiling LHTMLSNK.OBJ failed at INC/prinet.h:47 because
+PATCH/xksock.h was not on the compiler include search path.
+
+Changes: LAY132.MAK and PM132.MAK now include -IPATCH.
+The source and previously compiled objects are not changed.
+
+Extract over the current working Stage 137 directory.
+Then run the build which previously failed:
+
+  NMAKE /F LAY132.MAK > LAY132.LOG 2>&1
+
+After success:
+
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+Note: PM137.MAK already had -IPATCH and needs no change.
+The patch was structurally checked but not tested with HCOPPC.

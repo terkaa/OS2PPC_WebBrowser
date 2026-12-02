@@ -1,0 +1,28 @@
+Stage 65 -- Mozilla M7 original network/NSPR dependency increment
+
+Verified baseline: M7FULL64 (NSSTREAM.OBJ and NSHFAC.OBJ compiled on PPC).
+This package makes no changes to that networking baseline or the working
+M7 NS PR networking and named-pipe synchronization layer.
+
+Default native build: NMAKE /F NET65.MAK
+  NSLDR.OBJ    Original Mozilla M7 nsNetStreamLoader.cpp
+  PLGETOPT.OBJ Original Mozilla NSPR plgetopt.c
+
+These two objects have passed host compiler checks, not yet HCOPPC.
+NSLDR has the original asynchronous Unicode stream-loading logic. It
+requires the original NS_OpenURL and network service for full operation.
+PLGETOPT is original NSPR command-line option parser (not HTTP itself).
+
+Staged dependency sources (NOT built by NET65.MAK):
+  NET/MKGETURL.C, NET/MKGETURL.H: Mozilla original netlib URL scheduler
+  NET/MKTCP.H: original netlib TCP service definitions
+  NET/PLEVENT.C, INC/PLEVENT.H: original NSPR event queue
+Their original headers/calls require additional netlib, event service
+and platform definitions. The event queue has NOT been linked or tested.
+
+Original nsHttpUrl.cpp, nsSocketTransport.cpp and nsNetService.cpp remain
+present unchanged from Stage 64, but are NOT compiled or runnable yet.
+The full browser HTTP fetch path is NOT implemented in this package.
+
+No custom HTTP client or viewer included.
+All names obey DOS 8.3 and are case-insensitively unique.

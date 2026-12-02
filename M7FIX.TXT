@@ -1,0 +1,65 @@
+M7FIX19 - OS/2 PowerPC NSPR thread joins and XKSOCK named-pipe diagnostics
+=======================================================================
+Based on M7FULL17 plus M7RTD18.  No changes to TCPSTACK.
+
+Observed from M7RTD18 photo:
+  started=4 finished=4 dtors=4 bad=5
+  monitor=36 expected=64 once=1 sem=2
+  new-socket: 1 error; close-socket: 1 error; PRerr=-5991 OSerr=5
+  join: 2 errors; OSerr=309
+
+Analysis:
+  OS/2 rc=309 is ERROR_INVALID_THREADID.  A worker's TID can be gone
+  before a join, even after its cleanup finishes.  The previous
+  PR_JoinThread treated 309 as fatal with no completion evidence.
+  NSK socket operations returned XKS_EIO 5; TCPSTACK log shows no
+  negative server status for matching socket operations, consistent
+  with a local named-pipe transport failure.  This remains an
+  inference pending the diagnostic below.
+  The partial monitor count follows from early worker loop exits on
+  socket errors; it is not independent evidence of a broken monitor.
+
+Changes:
+  CORE\XKTHRED.C: create one event for each native PRThread, signal
+      it after TLS destructors and registry removal. PR_JoinThread
+      waits for the completion event and accepts DosWaitThread rc=309
+      only if that event already confirmed worker completion.
+  TEST\primpl.h: append event handle and IPC diagnostics after the
+      existing fields, preserving earlier field offsets.
+  PATCH\xksock.c: retry DosOpen on ERROR_PIPE_BUSY (231) 32 times,
+      each preceded by DosWaitNPipe after a busy return.  Never retry
+      a transmitted request. Store native OS/2 error by stage.
+  TEST\M7RTD.C: report the IPC stage and native error of the first
+      failing socket operation; no printing inside worker threads.
+
+Diagnostics for M7RTD BAD ... ipc=N native=M:
+  ipc=0  not an XKSOCK IPC failure (or last operation succeeded)
+  ipc=1  DosOpen failed; native=OS/2 API return code
+  ipc=2  DosWrite request failed; native=OS/2 API return code
+  ipc=3  DosRead response failed; native=OS/2 API return code
+  ipc=4  reply magic mismatch; native=received magic
+  ipc=5  TCPSTACK returned negative status; native=XKSOCK error
+
+Build (from the existing M7FULL17 source directory, retaining .OBJ):
+  Extract files over matching filenames.
+  NMAKE /F M7FIX.MAK
+
+Run on OS/2 PowerPC:
+  M7RTD.EXE
+  M7RTH.EXE
+  M7PAIR.EXE
+  M7DNS.EXE example.com
+
+Host checks performed:
+  - Native TIB2 mock: 12 threads, 12 destructors, all 12 mock joins
+    intentionally returned rc=309 after successful completion: PASS.
+  - Named-pipe mock: 8 consecutive simulated ERROR_PIPE_BUSY opens,
+    retry success, diagnostic stage on DosRead error: PASS.
+  - Original host M7 NSPR HTTP, socketpair, DNS, thread tests: PASS.
+  - MetaWare HCOPPC native compile and PPC execution: NOT TESTED.
+
+IMPORTANT: This changes only NSPR, not TCPSTACK.  The M7RTD test still
+skips later network/time checks if early errors are present.  If a
+socket failure persists, provide the new ipc/native output for diagnosis.
+
+All archive names follow DOS 8.3 and are case-insensitively unique.

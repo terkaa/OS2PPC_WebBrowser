@@ -1,0 +1,30 @@
+M7FIX137E / OS/2 PowerPC / 24 NOV 2026
+=========================================
+Install over Stage 137 after corrections A-D.
+
+CHANGES:
+ Original Mozilla M7 implementations added:
+ DTD137.OBJ   htmlparser/src/nsDTDUtils.cpp: nsDTDContext, nsEntryStack,
+              CTokenRecycler, CObserverDictionary and CRC support.
+ XIF137.OBJ   layout/base/src/nsXIFConverter.cpp: markup conversion methods.
+ COL137.OBJ   gfx/src/nsColor.cpp: NS_HexToRGB / NS_ColorNameToRGB etc.
+ CNAME137.OBJ gfx/src/nsColorNames.cpp: original lookup table.
+ CRGB137.OBJ  gfx/src/nsColorNamesRGB.cpp: original RGB value table.
+
+In DTD137.CPP, PPC text-only build disables registration with the optional
+external HTML tag observer service, because its generated M7 header is not
+present. Normal DTD stacks/token processing remain original. Other platforms
+retain the original service registration code.
+
+PM137.MAK has explicit rules and dependencies for all five objects, and
+PM137.RSP includes them as linker inputs; both preserve Fix D objects.
+
+BUILD: NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+The new files passed host-side GNU C++98 syntax checks against the ported
+M7 headers; they have not been compiled with MetaWare HCOPPC on PowerStack.
+This is a partial linker dependency fix, NOT a completed HTML browser. The
+next linker log will show which original M7 factories and services are still
+missing (HTML frame/element factories, streams, ranges, events etc.).
+
+Existing compiled objects and M7W133.EXE / MOZ.EXE are not changed.

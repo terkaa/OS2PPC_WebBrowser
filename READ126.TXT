@@ -1,0 +1,20 @@
+M7 Stage 126 - converter registration fix
+
+Cause: NET_GetURL starts HTTP, but MKHTTP.C fails in NET_StreamBuilder
+with MK_UNABLE_TO_CONVERT (-208). NS_InitNetlib was not registering any
+content-type converter for the FO_CACHE_AND_NGLAYOUT format requested
+by nsNetlibService::OpenBlockingStream. The original converter already
+exists in NSSTUB.OBJ as NET_NGLayoutConverter.
+
+Changed: NET\NSNTH.CPP registers the original converter for wildcard
+content types in both FO_CACHE_AND_NGLAYOUT and FO_NGLAYOUT, leaving
+chunked decoder registration intact. Cache remains bypassed.
+
+New OBJ: NSNT126.OBJ replaces NSNTH.OBJ in MOZ.RSP.
+No working OBJs are rebuilt; no changes to TCPSTACK, XKernel, or HTTP.
+
+Extract M7NET126.ZIP over Stage 125 then:
+    NMAKE /F NET126.MAK > LINK126.LOG 2>&1
+    MOZ.EXE http://example.com/ > PAGE.HTM
+
+This correction has not been tested using MetaWare HCOPPC.

@@ -1,0 +1,8 @@
+Stage 140M - extract over 140L.
+NMAKE /F RES140M.MAK > RES140M.LOG 2>&1
+Only UM140M.OBJ and PID140M.OBJ are new. No global headers changed.
+UTILMOD.C includes the same <io.h> used by existing CORE/PRFOS2.C,
+so the C runtime file descriptor is closed by the runtime, not DosClose.
+PID140M.C supplies getpid using the OS/2 process information block.
+All existing objects are preserved; the new RSP replaces U139G050.OBJ
+and adds PID140M.OBJ. PPC compilation and linkage not tested.

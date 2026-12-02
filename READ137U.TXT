@@ -1,0 +1,34 @@
+STAGE 137 FIX U - three missing linker references (24 Nov 2026)
+============================================================
+Extract into the existing Stage 137 directory after Fix T.
+Overwrites only three T137 sources. Keep all compiled objects.
+
+T137\TDTD137.CPP
+  The original M7 optional DTD debugger is not needed in the text-only
+  build. Do not reference NS_NewDTDDebug() for XK_OS2PPC. The normal
+  HTML DTD parser is unchanged.
+
+T137\TCON137.CPP
+  Excludes only the optional nsContentSubtreeIterator specialization
+  on XK_OS2PPC. No current Stage 137 source calls its factory.
+  Keeps the original nsContentIterator and NS_NewContentIterator,
+  which the document/range code uses. The subtree implementation
+  is retained in source for any future DOM-range functionality.
+
+T137\TFST137.CPP
+  Restores original nsOutputFileStream::flush() for XK_OS2PPC.
+  The rest of the read-only output-file wrapper stays excluded.
+
+Build (default targets; no target name after makefile):
+  NMAKE /F T137.MAK > T137.LOG 2>&1
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+Expected recompile: TDTD137.OBJ, TCON137.OBJ, TFST137.OBJ.
+PM137.RSP and PM137.MAK are unchanged. 267 other objects
+are NOT recompiled. Do not clean the working Stage 127/133 objects.
+
+If linking succeeds:
+  M7W137.EXE SAMPLE.HTM 2> M7W137.LOG
+
+Not yet tested on PowerStack/HCOPPC. If linker reports new undefined
+symbols, report the exact LDPPC lines before any broader changes.

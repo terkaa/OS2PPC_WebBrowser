@@ -1,0 +1,15 @@
+Stage 139B: NSS 3.15.2 original SHA and AES/freebl sources.
+Apply over Stage 139A. Preserve N1391.OBJ through N1396.OBJ.
+NMAKE /F N139B.MAK > N139B.LOG 2>&1
+N139B.EXE
+Expected: 21 PASS lines, Failures: 0.
+Original SHAFAST, SHA512, RIJNDAEL, CTS, CTR, GCM and headers.
+SHA1 and GCM byte/bit counters adapted to existing NSPR LL macros.
+SHA512 uses the original 32-bit fallback. Original MPI GCM path retained.
+PRFuncPtr declaration added locally for old NSPR headers.
+TESTPORT is a standalone test-only malloc/calloc/error adapter,
+including original NSS_SecureMemcmp from util/secport.c (MPL 2.0).
+It is NOT a production NSS utility library or thread-safe error layer.
+Host GNU89 compile and 21 tests passed using Stage 138D headers and
+Stage 139A MPI sources. Host is x86-64 LP64, not PowerPC ILP32.
+No HCOPPC or PowerStack test performed here. No browser files changed.

@@ -1,0 +1,35 @@
+M7 Stage 137T - final read-only text HTML linker dependencies
+
+Install over Stage 137 plus Fixes A-S. Keep all compiled objects.
+DO NOT rebuild Stage 127, Stage 130 or Stage 133.
+
+Build with these default-target MetaWare NMAKE commands:
+  NMAKE /F T137.MAK > T137.LOG 2>&1
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+If LDPPC succeeds:
+  M7W137.EXE SAMPLE.HTM 2> M7W137.LOG
+
+Eight new objects from original M7 source with platform-specific read-only
+adaptations (replacing earlier OBJ inputs in PM137.RSP):
+  TBLK137.OBJ  recompiles block-frame allocator for resized bullet class
+  TBUL137.OBJ  retains standard list bullets, omits image loader
+  TCSS137.OBJ  permits inline CSS; external charset sheet load unsupported
+  TCON137.OBJ  anchors original subtree iterator virtual destructor
+  TGEN137.OBJ  disables DOM event-listener registration in read-only mode
+  TDTD137.OBJ  explicitly rejects XMP/plaintext special view-source path
+  TFST137.OBJ  retains input/common streams, omits output/save wrappers
+  TIF137.OBJ  retains NSPR-backed files, disables unavailable console stream
+
+Changes a class layout ONLY for nsBulletFrame on OS/2 PPC. Recompiling
+TBLK137 is required since it allocates this class directly.
+
+Only 8 sources added; all .OBJ inputs in PM137.RSP remain unique.
+These are source adaptations and host-side syntax checks. The link still
+requires verification with HCOPPC/LDPPC and runtime on PowerStack.
+
+Limitations: no JavaScript, DOM event handlers, images, plugins, external CSS
+charset conversion, read-only file output, XMP/plaintext view-source mode.
+M7 parser, document, frame-tree, reflow, PM graphics and inline CSS retained.
+
+Do not interpret an LDPPC link as proof that HTML painting works. Inspect
+M7W137.LOG and actual PM screen after a successful link.

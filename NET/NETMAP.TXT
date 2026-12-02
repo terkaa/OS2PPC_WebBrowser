@@ -1,0 +1,30 @@
+Stage 60: Mozilla M7 original HTTP / network module source staging
+
+M7 is pre-Necko. Its HTTP code is in mozilla/network, not netwerk.
+Original Mozilla sources, remapped to strict DOS 8.3 filenames:
+
+NSLOAD.CPP   mozilla/network/module/nsLoadAttribs.cpp [built in NET60.MAK]
+NSILOAD.H    mozilla/network/public/nsILoadAttribs.h [built]
+NSHTTP.CPP   mozilla/network/module/nsHttpUrl.cpp [staged only]
+NSHTTP.H     mozilla/network/module/nsHttpUrl.h [staged only]
+NSSOCK.CPP   mozilla/network/module/nsSocketTransport.cpp [staged only]
+NSSTREAM.CPP mozilla/network/module/nsNetStream.cpp [staged only]
+NSSVC.CPP    mozilla/network/module/nsNetService.cpp [staged only]
+NSHFAC.CPP   mozilla/network/module/nsHttpURLFactory.cpp [staged only]
+NSNFAC.CPP   mozilla/network/module/nsNetFactory.cpp [staged only]
+NSLDR.CPP    mozilla/network/module/nsNetStreamLoader.cpp [staged only]
+MKHTTP.C     mozilla/network/protocol/http/mkhttp.c [staged only]
+MKACCESS.C   mozilla/network/protocol/http/mkaccess.c [staged only]
+Other NET/NSI*.H files: original interface headers, staged for later builds.
+
+Required before genuine HTTP fetch through Mozilla's code:
+ - Original legacy netlib engine, including mkgeturl and mkhttp
+ - Generated nsIInputStream/nsIOutputStream interfaces from XPCOM IDL
+ - Mozilla nsString implementation, event queues and service manager
+ - Network service factory registration and browser frontend glue
+
+No HTTP viewer substitute was added. This stage is an original network
+component build and dependency staging, not a functioning HTTP viewer.
+
+For portability NSLOAD.CPP omits an unused nsString.h include, and avoids
+including Windows headers on XP_OS2. Its behavior otherwise remains original.

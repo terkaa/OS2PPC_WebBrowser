@@ -1,0 +1,25 @@
+MOZILLA M7 PPC STAGE 88 - LINK DEPENDENCY AUDIT
+
+Stage 87: user confirmed successful compilation of 45 original M7 networking
+objects using HCOPPC. DO NOT DELETE or rebuild them.
+
+From the source root:
+  NMAKE /F NET88.MAK link88 > LINK88.LOG 2>&1
+
+This invokes HCOPPC in link mode with the 44 non-XKMON Stage 87 networking
+objects, the 14 previously developed XKernel NSPR objects (XKMON included
+exactly once), and 7 XPCOM support objects. The program entry is the tiny
+TEST/M7LK88.CPP, included only to satisfy the executable entry point.
+
+Expected: unresolved externals may be numerous, because the original M7
+netlib requires additional components not yet compiled. This is a focused
+link-dependency audit: it reveals the exact undefined symbols and duplicate
+symbols we must resolve. No HTTP activity is claimed.
+
+Do not run M7LK88.EXE as an HTTP client; if it links, it only prints a status.
+Send LINK88.LOG, and we can identify the missing functions precisely rather
+than compiling unrelated M7 components.
+
+The original Mozilla M7 networking source remains unchanged from Stage 87.
+Only NET88.MAK, M7LK88.DEF, TEST/M7LK88.CPP, and LINK88.TXT are new.
+Strict DOS 8.3 names. No full object rebuild.

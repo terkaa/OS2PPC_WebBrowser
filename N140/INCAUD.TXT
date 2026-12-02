@@ -1,0 +1,111 @@
+Includes not resolved to NSS or copied NSPR (system/optional platform headers included):
+CoreFoundation/CoreFoundation.h: ckfw/nssmkey/mobject.c
+Security/SecCertificate.h: ckfw/nssmkey/ckmk.h
+Security/SecKey.h: ckfw/nssmkey/ckmk.h
+Security/SecKeychain.h: ckfw/nssmkey/ckmk.h
+Security/SecKeychainItem.h: ckfw/nssmkey/ckmk.h
+Security/SecKeychainSearch.h: ckfw/nssmkey/ckmk.h
+Security/cssmapi.h: ckfw/nssmkey/ckmk.h
+Security/cssmtype.h: ckfw/nssmkey/ckmk.h
+TargetConditionals.h: freebl/unix_rand.c
+alloc.h: zlib/zutil.h
+assert.h: dbm/src/h_bigkey.c, dbm/src/h_page.c, dbm/src/hash.c, dbm/src/hash_buf.c, dbm/tests/lots.c
+be/kernel/OS.h: freebl/unix_rand.c
+bsm/libbsm.h: softoken/fipstokn.c
+c_asm.h: freebl/mpi/mpi.c, freebl/mpi/mpvalpha.c, freebl/unix_rand.c
+compat.h: dbm/include/mcom_db.h
+config.h: sqlite/sqlite3.c
+console.h: freebl/mpi/tests/mptest-1.c
+crt_externs.h: freebl/unix_rand.c
+ctype.h: dbm/src/dirent.c, dbm/src/mktemp.c, freebl/mpi/mpi-priv.h, freebl/mpi/mpi.h, freebl/mpi/tests/mptest-1.c
+dlfcn.h: freebl/stubs.c, softoken/fipstokn.c, sqlite/sqlite3.c
+dos.h: dbm/include/winfile.h
+emmintrin.h: freebl/intel-gcm-wrap.c
+endian.h: dbm/include/mcom_db.h
+errno.h: dbm/include/mcom_db.h, dbm/src/db.c, dbm/src/dirent.c, dbm/src/h_bigkey.c, dbm/src/h_page.c
+fcntl.h: dbm/include/mcom_db.h, dbm/src/db.c, dbm/src/h_page.c, dbm/src/hash.c, dbm/src/mktemp.c
+ia32intrin.h: freebl/intel-gcm-wrap.c
+ia64/sys/inline.h: freebl/unix_rand.c
+intrin.h: freebl/mpi/mpcpucache.c
+inttypes.h: sqlite/sqlite3.c
+io.h: dbm/include/mcom_db.h, dbm/src/h_page.c, freebl/win_rand.c, nss/nssinit.c, softoken/sdb.c
+kstat.h: freebl/unix_rand.c
+libkern/OSAtomic.h: sqlite/sqlite3.c
+libkern/OSByteOrder.h: freebl/ecl/ecp_256_32.c
+libx.h: dbm/src/dirent.c
+limits.h: base/error.c, certdb/xbsconst.c, dbm/include/mcom_db.h, freebl/gcm.c, freebl/intel-gcm-wrap.c
+machine/endian.h: dbm/include/mcom_db.h
+malloc.h: freebl/mpi/mdxptest.c, sqlite/sqlite3.c, zlib/zutil.h
+malloc/malloc.h: sqlite/sqlite3.c
+math.h: freebl/mpi/montmulf.c, freebl/mpi/mpi-priv.h, sqlite/sqlite3.c
+memory.h: dbm/tests/lots.c, freebl/mpi/mpcpucache.c, freebl/seed.c, freebl/sha_fast.c
+netinet/in.h: util/utf8.c
+nssck.api: ckfw/builtins/anchor.c, ckfw/capi/anchor.c, ckfw/dbm/anchor.c, ckfw/nssmkey/manchor.c
+os2.h: dbm/src/dirent.c, freebl/os2_rand.c, ssl/sslsnce.c
+param.h: dbm/src/dirent.h
+poll.h: ssl/unix_err.c
+primpl.h: ssl/unix_err.c
+private/pprio.h: freebl/shvfy.c, freebl/stubs.c, ssl/sslsock.c
+private/pprthred.h: ssl/sslimpl.h
+process.h: dbm/src/mktemp.c, freebl/mpi/utils/prng.c
+pthread.h: softoken/fipstokn.c, softoken/pkcs11.c, sqlite/sqlite3.c
+security/SecImportExport.h: ckfw/nssmkey/mobject.c
+semaphore.h: sqlite/sqlite3.c, ssl/sslmutex.h
+shlobj.h: freebl/win_rand.c
+signal.h: dbm/src/h_page.c, freebl/mpi/utils/lap.c, freebl/unix_rand.c, ssl/sslsnce.c
+sqlite3rtree.h: sqlite/sqlite3.c
+ssltrace.h: freebl/sha_fast.c
+stdarg.h: certdb/secname.c, certhigh/ocsp.c, dbm/src/snprintf.c, dbm/tests/lots.c, freebl/mpi/mpi-test.c
+stddef.h: dbm/src/db.c, dbm/src/hash_buf.c, dbm/src/snprintf.c, freebl/alg2268.c, freebl/des.c
+stdint.h: sqlite/sqlite3.c
+stdio.h: cryptohi/secsign.c, cryptohi/secvfy.c, dbm/include/hash.h, dbm/include/mcom_db.h, dbm/src/db.c
+stdlib.h: dbm/include/winfile.h, dbm/src/dirent.c, dbm/src/h_bigkey.c, dbm/src/h_page.c, dbm/src/hash.c
+string.h: base/arena.c, base/error.c, base/libc.c, ckfw/nssmkey/mobject.c, dbm/src/dirent.c
+strings.h: freebl/ecl/tests/ec2_test.c, freebl/ecl/tests/ecp_test.c, freebl/loader.c, freebl/mpi/mpi_hp.c, freebl/mpi/mpi_sparc.c
+sys/byteorder.h: dbm/include/mcom_db.h
+sys/cygwin.h: sqlite/sqlite3.c
+sys/dcmd_blk.h: sqlite/sqlite3.c
+sys/endian.h: dbm/include/mcom_db.h
+sys/file.h: sqlite/sqlite3.c
+sys/immu.h: freebl/unix_rand.c
+sys/ioctl.h: sqlite/sqlite3.c
+sys/machine.h: dbm/include/mcom_db.h
+sys/mman.h: freebl/unix_rand.c, sqlite/sqlite3.c, zlib/minigzip.c
+sys/mount.h: sqlite/sqlite3.c
+sys/param.h: dbm/include/mcom_db.h, dbm/src/dirent.h, dbm/src/h_bigkey.c, dbm/src/hash.c, dbm/src/hash_buf.c
+sys/resource.h: freebl/ecl/tests/ec2_test.c, freebl/ecl/tests/ec_naft.c, freebl/ecl/tests/ecp_fpt.c, freebl/ecl/tests/ecp_test.c
+sys/stat.h: dbm/include/mcom_db.h, dbm/include/winfile.h, dbm/src/hash.c, dbm/src/mktemp.c, freebl/os2_rand.c
+sys/statvfs.h: sqlite/sqlite3.c
+sys/sysctl.h: sqlite/sqlite3.c
+sys/sysinfo.h: freebl/unix_rand.c
+sys/syssgi.h: freebl/unix_rand.c
+sys/systeminfo.h: freebl/loader.c, freebl/mpi/mpi_sparc.c, freebl/unix_rand.c, softoken/pkcs11.c
+sys/time.h: freebl/ecl/tests/ec2_test.c, freebl/ecl/tests/ec_naft.c, freebl/ecl/tests/ecp_fpt.c, freebl/ecl/tests/ecp_test.c, freebl/mpi/tests/mptest-4a.c
+sys/times.h: freebl/unix_rand.c
+sys/types.h: dbm/include/mcom_db.h, dbm/include/ncompat.h, dbm/include/winfile.h, dbm/src/db.c, dbm/src/h_func.c
+sys/unistd.h: freebl/unix_rand.c
+sys/utsname.h: freebl/unix_rand.c
+sys/wait.h: freebl/shvfy.c, freebl/unix_rand.c
+sys\stat.h: dbm/include/winfile.h
+sys\types.h: dbm/include/winfile.h
+syslog.h: softoken/fipstokn.c, ssl/sslsnce.c
+tcl.h: sqlite/sqlite3.c
+time.h: freebl/ecl/tests/ec2_test.c, freebl/ecl/tests/ec_naft.c, freebl/ecl/tests/ecp_fpt.c, freebl/ecl/tests/ecp_test.c, freebl/mpi/mdxptest.c
+tmmintrin.h: freebl/intel-gcm-wrap.c
+types.h: freebl/mpi/utils/prng.c
+unicode/ubrk.h: sqlite/sqlite3.c
+unicode/ucol.h: sqlite/sqlite3.c
+unicode/uregex.h: sqlite/sqlite3.c
+unicode/ustring.h: sqlite/sqlite3.c
+unicode/utf16.h: sqlite/sqlite3.c
+unicode/utypes.h: sqlite/sqlite3.c
+unistd.h: dbm/src/h_page.c, dbm/src/hash.c, dbm/src/mktemp.c, freebl/genload.c, freebl/mpi/mpi_hp.c
+unix.h: dbm/src/db.c, dbm/src/hash.c, dbm/src/mktemp.c, zlib/minigzip.c, zlib/zutil.h
+unixio.h: zlib/zconf.h
+utime.h: sqlite/sqlite3.c
+varargs.h: dbm/src/snprintf.c, dbm/tests/lots.c
+wait.h: freebl/unix_rand.c
+wincrypt.h: ckfw/capi/ckcapi.h
+windows.h: dbm/include/winfile.h, dbm/src/hash.c, freebl/win_rand.c, jar/jzconf.h, softoken/sdb.c
+wtypes.h: ckfw/capi/ckcapi.h, ssl/sslmutex.h, ssl/sslsnce.c, util/secport.c
+xp_mcom.h: dbm/include/mcom_db.h

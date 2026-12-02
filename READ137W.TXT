@@ -1,0 +1,38 @@
+Stage 137 Fix W - Parser crash after successful HTML content sink creation
+
+Observed on PowerStack: M7SINK V06 = 0, followed by SYS1808 exception 0005.
+The crash is *after* sink creation; exact instruction has not yet been mapped.
+
+Source defect fixed: in original source S137/SPAR137.CPP, the text-only
+XK_OS2PPC branch skips NS_NewWellFormed_DTD and NS_NewViewSourceHTML,
+but still pushes the uninitialized 'theDTD' and then a duplicate HTML
+DTD pointer into the shared DTD deque. When FindSuitableDTD scans that
+deque, it can dereference the bogus pointer. Fix W registers only the
+actually-created HTML DTD and checks the factory result.
+
+Additional diagnostic checkpoints in W137/PMHTMLW.CPP cover parser
+constructor, AddRef, SetContentSink, charset and Parse. These do not
+replace the original M7 parser, DOM or rendering path.
+
+Extract the archive over the existing Stage 137 build with Fixes A-V.
+Do not delete compiled OBJ files; keep the proven M7W133.EXE and MOZ.EXE.
+
+NMAKE /F W137.MAK > W137.LOG 2>&1
+NMAKE /F PM137.MAK > PM137.LOG 2>&1
+M7W137.EXE SAMPLE.HTM 2> M7W137.LOG
+
+New objects: PMUI13W.OBJ and SPAR13W.OBJ.
+Reused objects: all others, including SSNK13V.OBJ from Fix V.
+PM137.RSP replaces SPAR137.OBJ with SPAR13W.OBJ.
+PM137.MAK links PMUI13W.OBJ instead of PMUI137.OBJ.
+
+Expected next evidence: numbered M7HTML W01-W08 messages, with
+M7PARS W01 on first DTD factory creation if Parse reaches that stage.
+The exact crash point remains to be established on PowerStack. The
+patch is NOT yet HCOPPC compiled or runtime tested.
+
+Notes:
+- The extra DTD pointers were an actual source defect, not a speculative
+  compiler issue. Fix W may resolve the crash or expose a later bug.
+- No JavaScript, images, plugins or new rendering front end.
+- Every archive filename follows DOS 8.3 and has case-insensitive unique name.

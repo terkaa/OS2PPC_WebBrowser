@@ -1,0 +1,19 @@
+Stage 142 - initial embedded JPEG browser build candidate.
+Apply over the complete Stage 141B tree; keep the existing compiled objects.
+NMAKE /F RES142.MAK > LOKI142 2>&1
+M7N142.EXE --verbose
+64 compilation targets (29 IJG, 25 M7 ImageLib/layout, 2 native adapters,
+8 replacement objects). If JPEG objects already exist, NMAKE may reuse them.
+The JPEG decoder is included. Original M7 image loading, image DOM and frame
+construction, image group and rendering are restored. Native opaque BGR
+24-bit bitmap drawing uses Warpzilla GPI coordinate conventions. A PM
+one-shot timer adapter enables original asynchronous netlib polling.
+Only JPEG is enabled; PNG, GIF, SVG, WebP, masks and CSS background images
+are not supported in this stage. Bitmap limit 4096 pixels per axis / 16 MiB.
+No JavaScript. Keep the existing 141B EXE and seed file.
+Host syntax preflight passed for 25 imported M7 C++ modules with host-only
+legacy header compatibility adjustments; native adapters, native link and
+browser execution are unverified. First native build may expose further
+compiler or linker issues. Test initially on a small trusted HTTP HTML
+page containing one JPEG (not a direct JPEG URL), then HTTPS and scrolling.
+Do not treat this build as security-hardened; original image codecs are old.

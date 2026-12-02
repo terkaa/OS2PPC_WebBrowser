@@ -1,0 +1,8 @@
+M7 Stage 80 - FE_PROTO.H compile fix
+
+NET/FE_PROTO.H line 500: replace undefined BOOL with 32-bit int
+in FE_FileType return declaration. No implementation changes.
+
+Extract increment over Stage 79, preserving directory structure.
+Build: NMAKE /F NET75.MAK > BUILD.LOG 2>&1
+HCOPPC build not run in this environment.

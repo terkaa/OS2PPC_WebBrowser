@@ -1,0 +1,9 @@
+Stage 140L - remove duplicate legacy RNG symbol.
+Extract over 140K; NMAKE /F RES140L.MAK > RES140L.LOG 2>&1
+Retain E140035.OBJ (NSS DRBG) as the sole cryptographic RNG provider.
+NET/OP140L.C renames the old noncryptographic helper.
+NET/UT140L.C redirects the legacy netlib unique-ID call to that helper.
+NET/NSNFILE.CPP has an old RNG call only inside #if 0; no rebuild.
+NSS140L.RSP replaces exactly LE000043.OBJ and LE000108.OBJ.
+Original objects, source files and previous response file remain untouched.
+MetaWare compilation/link not tested on host.

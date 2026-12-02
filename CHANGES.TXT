@@ -1,0 +1,32 @@
+M7FULL17 TLS linker repair (OS/2 PPC)
+DosAllocThreadLocalMemory removed from XKTHRED and XKSOCK.
+DosGetInfoBlocks/TIB2 ID plus synchronized NSPR thread registry.
+Tests: TLSHOST.SH simulated native-thread branch.
+Prior changes from M7FULL16 follow.
+
+M7NSPR14 DELTA FROM M7NSPR13
+================================
+UNCHANGED ORIGINAL M7 CORE:
+ CORE/PRSOCKET.C CORE/PRIOMETH.C CORE/PRLAYER.C
+ CORE/PRFDCACH.C CORE/PRATOM.C
+UNCHANGED XKSOCK MACHINE DEPENDENT BRIDGE IMPLEMENTATIONS:
+ PATCH/xkmdio.c PATCH/xkmdpl.c (but RECOMPILE against updated header)
+NEW RUNTIME MODULES:
+ CORE/XKTHRED.C CORE/XKSYNC.C CORE/XKMON.C CORE/XKONCE.C CORE/XKNETDB.C
+MODIFIED FILES:
+ CORE/XKBASE.C          bootstrap uses native TLS, thread-safe error init,
+                        call-once init, PR_Now, thread-aware error state
+ PATCH/xksock.c/h       per-thread XKSOCK error storage and accessor
+ TEST/primpl.h          PRThread layout maintains first 4 old fields;
+                        adds OS/2 worker and thread private state
+ TEST/REALPPC.C        M7PR supports hostnames via PR_GetHostByName
+ TEST/HSOCK.C          host test TLS error shim
+ TEST/TESTPR.PY        HTTP hostname regression
+ HOSTPR.SH             compiles additional modules/tests
+ M7PR.MAK              includes native runtime modules and M7RTH target
+ M7UPD.MAK             incremental build reusing known-good original .OBJ
+ADDITIONS:
+ TEST/RUNTIME.C TEST/DNSTEST.PY TEST/PRECHECK.SH TEST/NATIVE/os2.h
+ M7RTH.DEF README14.TXT CHANGES.TXT
+NOTE: Native PowerPC runtime modules have NOT been compiled by MetaWare,
+not hardware-tested. No TCPSTACK source or binary is included/changed.

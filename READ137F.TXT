@@ -1,0 +1,28 @@
+STAGE 137 FIX F - ORIGINAL MOZILLA M7 HTML ELEMENTS
+
+Based on 24 November 2026 PowerStack linker output (144 unresolved references).
+Adds 25 original Mozilla M7 translation units implementing common HTML
+list, base, quote, table, style, and related element factories. No
+hand-written HTML renderer or dummy factory replacements are introduced.
+
+Twenty-five source files have been syntax checked on the host against the
+original M7 interface headers. The PowerStack HCOPPC/LDPPC result is
+NOT YET TESTED. New source objects may introduce additional dependencies.
+
+Install over existing Stage 137 after all fixes A-E. Do NOT delete existing
+objects. Files in EL137/ and HF137/ have strict DOS 8.3 names. Header
+names were rewritten only to match M7's already-portable header aliases;
+newly needed original M7 DOM headers are included in HF137/.
+
+FIRST compile the added originals with the default NMAKE target:
+  NMAKE /F EL137.MAK > EL137.LOG 2>&1
+Then retry the existing HTML executable link:
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+This patch replaces PM137.RSP only (linker inputs). The previously working
+PM137.MAK is preserved. M7W133.EXE and MOZ.EXE are not changed.
+The unresolved original frame factories, file streams, ranges, and other
+HTML/DOM/JS feature references still require further work. Do not run the
+HTML viewer until it links successfully.
+
+Original code: Mozilla M7, June 1999; original license headers retained.

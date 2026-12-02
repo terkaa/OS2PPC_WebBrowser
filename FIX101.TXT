@@ -1,0 +1,4 @@
+Stage 101: original M7 NETTEST.CPP XP_PC guard correction for OS/2 PPC.
+Only NETTEST.OBJ needs recompiling; all other OBJs reused.
+NMAKE /F NET100.MAK > LINK101.LOG 2>&1
+Use -sync on first HTTP test.

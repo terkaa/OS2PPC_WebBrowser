@@ -1,0 +1,13 @@
+Stage 84 -- OS/2 PPC legacy socket header fix
+
+Issue: NET/OS2SOCK.H includes <pmwsock.h>, unavailable on PPC.
+Fix: XK_OS2PPC selects NSPR socket interfaces already backed by
+PATCH/XKSOCK.C and does not pull in the x86 PMWSOCK.H header.
+Original OS/2 x86 branches remain unchanged.  No replacement TCP/IP
+implementation and no new socket stubs have been added.
+
+Extract NET84.ZIP over Stage 83, then resume:
+  NMAKE /F NET75.MAK > BUILD.LOG 2>&1
+
+Only sources not previously compiled need to compile.  Existing OBJs
+should be retained.  This package was not tested using HCOPPC.

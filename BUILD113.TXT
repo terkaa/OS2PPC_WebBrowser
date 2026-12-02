@@ -1,0 +1,6 @@
+Stage 113: fix NMAKE U1095 linker command too long.
+Original linker input list moved into MOZ.RSP.
+MetaWare linker argument file is passed using HCOPPC -Hldopt=@MOZ.RSP.
+Run: NMAKE /F NET113.MAK > LINK113.LOG 2>&1
+No OBJ deletion or recompilation is needed for this change.
+If this older HCOPPC rejects -Hldopt=@, send its exact diagnostic.

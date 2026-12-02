@@ -1,0 +1,10 @@
+Stage 69 - original Mozilla M7 HTTP infrastructure (object-only)
+
+Build: NMAKE /F NET69.MAK
+Original source build: NSPR PRTime (HTTP date processing), Base64 (HTTP auth),
+error tables and six string functions. Already-tested Stage 68 and older
+modules are unchanged. Source-only original PLEVENT.C and PRCMON.C included
+for later work; event queue needs proper native OS/2 monitor and PM notifier
+interfaces and is not compiled by this target.
+
+No native HTTP page fetch yet. No custom client or replacement HTTP engine.

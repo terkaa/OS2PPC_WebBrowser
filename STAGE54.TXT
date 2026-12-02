@@ -1,0 +1,10 @@
+Stage 54: static component registration through original Mozilla M7 nsIComponentManager interface.
+M7CMGR.CPP is a NEW static registry for the original Mozilla interface, NOT the original Mozilla nsComponentManager.cpp.
+Test covers: CID and contract registration, GetIID/QI, FindFactory, CreateInstance by CID and contract, reverse lookups, duplicate rejection, multiple entries, unregister, factory lifetimes and error paths.
+64 slots maximum. PRLock protects registry entries; factory callbacks/destructors are called outside registry lock.
+Dynamic shared-library discovery, persistent registry, AutoRegister, services remain intentionally NOT IMPLEMENTED.
+Original NSCMGR.CPP and other Stage 53 preliminary source is retained verbatim.
+No changes to any Stage 53 files except NSICMGR.H (HCOPPC static IID accessor out-of-line).
+Build: NMAKE /F CMGR.MAK then M7CM
+Host: sh CMHOST.SH
+Existing tests: NMAKE /F FACT.MAK then M7FACT, NMAKE /F XPCOM.MAK then M7XPC

@@ -1,0 +1,22 @@
+STAGE 134 - PRES134.MAK INCLUDE-PATH CORRECTION
+================================================
+Observed first HCOPPC error (23 Nov 2026):
+  HDR132/NSIUNIFF.H L21: Cannot open NSIINPT.H
+
+Cause: nsIInputStream.h was already mapped to NET/NSIINPT.H
+in Stage127, but Stage134 compiler flags omitted NET.
+
+This patch adds -INET to PRES134.MAK and the other Stage134
+makefiles. It does not change any Mozilla sources, objects, or binaries.
+
+Extract M7FIX134.ZIP over your Stage134 directory.
+Run from that directory:
+  NMAKE /F PRES134.MAK > PRES134.LOG 2>&1
+
+Do NOT clean existing OBJ files. This makefile compiles original
+M7 presentation/frame source only; it creates no HTML executable.
+Only send the next compiler log if another error appears.
+
+Archive checked: DOS 8.3 names, Windows CR LF line endings, and
+NET/NSIINPT.H confirmed in the Stage127/full Stage134 archive.
+No HCOPPC test performed here.

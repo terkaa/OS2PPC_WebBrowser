@@ -1,0 +1,1 @@
+Stage 137AG. Apply over AF. Diagnostic only: trace original M7 block and text frame Paint entry and existing PM GPI calls. No rendering behavior changes. NMAKE /F PM137.MAK; run M7W137.EXE SAMPLE.HTM > LOKI 2>&1.

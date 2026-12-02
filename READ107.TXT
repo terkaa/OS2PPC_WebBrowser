@@ -1,0 +1,9 @@
+Stage 107 fixes a makefile mismatch revealed by loki(20261122-212051).
+The linker command in that log omitted PLVECT.OBJ, even though NET106.MAK listed it.
+Use NET107.MAK, not NET100.MAK.
+NET107.MAK builds PLVECT.OBJ if missing and includes it in the link.
+It also adds the original M7 NSLOAD.CPP to provide NS_NewLoadAttribs.
+No working networking objects need deletion.
+Run: NMAKE /F NET107.MAK > LINK107.LOG 2>&1
+This is an incremental dependency correction, NOT a confirmed runnable EXE.
+The previous log has many more unresolved symbols which require further original M7 implementations.

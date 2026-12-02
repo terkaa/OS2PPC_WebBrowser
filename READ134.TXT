@@ -1,0 +1,58 @@
+M7 STAGE 134 - ORIGINAL M7 PRES SHELL / FRAME LAYOUT SOURCES
+==========================================================
+Baseline: Stage133 tested successfully on OS/2 PPC; Stage131/132 compiled.
+This stage does NOT replace or rebuild M7W133.EXE, MOZ.EXE or existing OBJs.
+
+CONTENTS
+  PRES134/  25 original June 1999 M7 C++ translation units, including
+            nsPresShell, nsPresContext, nsGalleyContext and HTML frames, reflow
+            contexts, line layout and space management.
+  DOC134/   15 original M7 DOM/document components.
+  HTML134/  27 original M7 HTML element and CSS/style components.
+  PAR134/   10 original M7 parser/DTD components.
+  HDR134/   M7 transitive C++ headers under DOS 8.3 names.
+  IDLPREF/  FOUR original Mozilla M7 IDL sources, for checking interface ABI.
+  HDR132/   THREE include-only fixes: OS/2 PPC 32-bit endian JS primitive
+            definitions and canonical 8.3 aliases for M7 IDL interfaces.
+  MAP134.TXT maps every original M7 .cpp and new .h to DOS 8.3 names.
+
+The generated NSIPREF.H, NSIENUM.H and NSICOLL.H declarations are transcribed
+from the supplied 1999 M7 IDL to enable compilation of M7 frame code.
+These have not been compared against output from the historical XPIDL tool;
+DO NOT rely on them for XPCOM ABI/runtime until that comparison is complete.
+This stage does NOT introduce SpiderMonkey, browser JS or an HTML substitute.
+
+BUILD (OVER YOUR EXISTING STAGE133 BUILD DIRECTORY):
+  NMAKE /F PRES134.MAK > PRES134.LOG 2>&1
+
+PRES134.MAK compiles 25 original presentation/frame sources, including
+nsPresShell. It creates no new executable and does not link earlier objects.
+Its 25 sources passed local g++ C++ syntax checks using host-only OS/2 and
+legacy iostream declarations; this is NOT HCOPPC validation.
+
+If that is clean, a separate optional batch with 10 additional CSS/HTML
+source objects can be compiled (still no linker):
+  NMAKE /F HTML134.MAK > HTML134.LOG 2>&1
+
+Similarly, four original M7 document objects can compile via:
+  NMAKE /F DOC134.MAK > DOC134.LOG 2>&1
+
+Do NOT run HTMLX134.MAK, DOCX134.MAK or PAR134.MAK for normal testing yet.
+They retain original source modules known to require more generated IDL,
+old C++ I/O headers or JS-era type declarations. They are not ready for
+HCOPPC without further porting. Avoid wasted PPC compilation.
+
+IMPORTANT LIMITATION: THIS IS NOT YET AN HTML DISPLAY EXECUTABLE.
+M7's nsPresShell is compiled as one translation unit but not instantiated
+in a PM window. The real frame constructor, document/DOM, style, parser,
+XPCOM factories and pref service are still needed to build an HTML tree.
+The original M7 compositor remains the proven Stage133 binary. Never
+interpret a successful compile as proof that this stage renders HTML.
+
+Next: resolve generated XPCOM interfaces, complete non-JS content and
+style components, connect nsDocumentViewer/nsPresShell to the existing
+nsViewManager and PM backend, then link a real local-file HTML renderer.
+No JavaScript, images, plugins, HTTPS or fake HTML parser are required.
+
+Report the FIRST actual HCOPPC error in PRES134.LOG if it fails. Use only
+NMAKE /F <filename> with default target. File names obey strict DOS 8.3.

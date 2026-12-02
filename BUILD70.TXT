@@ -1,0 +1,32 @@
+M7 Stage 70 -- original Mozilla event queue / NSPR monitor source
+=================================================================
+Baseline: M7FULL69.ZIP (confirmed HCOPPC object compilation on PowerStack).
+
+APPLY increment to Stage 69 source tree:
+  UNZIP -o M7NET70.ZIP
+  NMAKE /F NET70.MAK
+
+NEW native object targets:
+  NSEVIMP.OBJ -- original Mozilla xpcom/threads/nsEventQueue.cpp
+  NSEVSVC.OBJ -- original Mozilla xpcom/threads/nsEventQueueService.cpp
+  PRCMON.OBJ  -- original Mozilla NSPR pr/src/threads/prcmon.c
+
+Original source present but NOT YET built in Stage 70:
+  NET/NSNTH.CPP -- network/module/nsNetThread.cpp
+  CORE/PLEVENT.C -- nsprpub/lib/ds/plevent.c (already in Stage 69)
+
+Native object builds still require PowerStack/HCOPPC verification.
+No new HTTP executable is included. nsNetThread and nsNetlibService depend
+on original netlib/PLEVENT notification, and the full component-manager
+and module loader; mkhttp/mkgeturl are not yet linked.
+
+Portability changes:
+  XPCOM/NSEVQ.H, XPCOM/NSEVQS.H: DOS 8.3 event-header include spelling.
+  INC/PLEVENT.H: host-only header test shim; native OS/2 untouched.
+  XPCOM/NSEVSVC.H: ThreadKey virtual destructor defined out-of-line,
+     pointer hash cast explicitly passes through size_t for host builds.
+  XPCOM/NSHASHT.H: forwarding include to existing NSHASH.H, because
+     original component manager expects a header named NSHASHT.H.
+
+All original transport, PR sockets, named-pipe mutex code, and existing
+Stage 69 objects/build files are preserved unchanged.

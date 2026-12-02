@@ -1,0 +1,16 @@
+Stage 142A: original Mozilla M7 JPEG decoder prerequisite
+Baseline: 141B (also usable with 141A). Extract at the browser source root.
+Run NMAKE /F JPG142.MAK > LOKI142 2>&1
+29 new static OBJ files; no existing OBJ is replaced. No new executable.
+Original source: mozilla/jpeg from the June 1999 M7 archive, using its
+29-source Makefile.in common library list. IJG license: JPG142/README.
+PPC adaptation: static C linkage, remove unused xp_core.h dependency
+only under XK_OS2PPC, use short for the original int16 multiplier.
+Host GCC C89 compilation and link succeeded; baseline and progressive
+37x23 RGB JPEGs decoded with pixel sums matching Pillow (293377).
+Native HCOPPC build and OS/2 rendering not tested.
+Remaining: M7 ImageLib and frame loading, native nsIImage implementation,
+GPI DrawImage, HTTP/HTTPS image fetching, error recovery and memory limits.
+Do not link this into the browser until these components are ready.
+The 2000 IBM OS/2 nsImageOS2 uses a newer interface than M7; reuse its GPI
+bitmap operations with the M7 interface, not the entire class unchanged.

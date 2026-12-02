@@ -1,0 +1,17 @@
+Stage 95: linker dependency correction, based on successful Stage 94 compiler results.
+Run NMAKE /F NET95.MAK > LINK95.LOG 2>&1
+
+Stage 94 reports 244 unresolved linker symbols.
+Changes:
+- Original M7 XP_List implementation NET\XPLIST.C compiled as XPLIST.OBJ.
+- Remove MKABOUT.OBJ and MKFILE.OBJ from the link; leave compiled OBJs on disk.
+- NET\NSNTH.CPP on OS/2 PPC registers HTTP and chunked decoding only.
+  Native original non-PPC registration code is untouched.
+- Leave working socket / XKernel NSPR code unchanged.
+
+NMAKE may compile NSNTH.OBJ (modified source) and XPLIST.OBJ (new).
+Other network OBJs are passed only to linker and will NOT be rebuilt.
+This remains a dependency link test with the Stage 89 test main.
+It is NOT YET an HTTP downloader. The remaining unresolved symbols
+must be addressed without inventing dummy implementations.
+The local environment cannot run HCOPPC or LDPPC.

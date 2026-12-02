@@ -1,0 +1,37 @@
+M7 OS/2 POWERPC STAGE 115 - original Mozilla M7 only
+===================================================
+BASE: Stage 114 link with all 45 working networking objects retained.
+COMMAND: NMAKE /F NET115.MAK > LINK115.LOG 2>&1
+NO OBJ DELETION, NO REBUILD OF EXISTING OBJECTS.
+
+New default-build objects (4):
+  XPSTRID.OBJ  original mozilla/lib/xp/allxpstr.c
+  XPSTUB.OBJ   original mozilla/lib/xp/xp_stub.c
+  MKFSORT.OBJ  original mozilla/network/main/mkfsort.c
+  PWCAC.OBJ    original mozilla/lib/libpwcac/pwcacapi.c
+
+These address actual LINK114 unresolved groups: XP_* and MK_* error ids,
+XP_GetString, NET_CreateFileEntryInfoStruct/NET_FreeEntryInfoStruct,
+and PC_* password-cache helpers. PWCAC is the original M7 implementation,
+which might require the original DBM support for final linking.
+
+JS scope: removed PREFAPI.OBJ from MOZ.RSP and NET115.MAK prerequisites.
+There is no SpiderMonkey object in the new response file. Original M7
+PREFAPI.C is saved unmodified, but uses JS internally. Its PREF_* exports
+will remain unresolved until an original-source-compatible non-JS preference
+path is implemented. No substitute or fake preference interface added.
+
+ORIG/ holds untouched original M7 source for other missing dependencies:
+  PRFILE.C PRDIR.C PRLOG.C PRLINK.C PRNETDB.C (NSPR)
+  NSXINIT.CPP (XPCOM start)
+  MKEXTCAC.C MKAUTOCF.C NSCOOKIE.CPP (cache, PAC, cookies)
+Those are NOT in the default build. The NSPR originals depend on the PPC
+machine-dependent file, directory, logging and dynamic-library routines.
+The XPCOM initializer registers other substantial M7 components.
+Do not substitute x86 OS/2 objects or add synthetic stubs for them.
+
+As before, this is not a verified executable. HCOPPC/LDPPC only run
+on the user's PowerStack. Send LINK115.LOG for the next correction.
+
+NOTE: `-Hldopt=@MOZ.RSP` is the Stage 114 linker path, preserved.
+All source filenames in the build follow DOS 8.3. README is text only.

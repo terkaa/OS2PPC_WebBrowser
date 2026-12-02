@@ -1,0 +1,29 @@
+Stage 68: Mozilla M7 original network file/cache and XPCOM container code
+=======================================================================
+Baseline: M7FULL67.ZIP (verified HCOPPC object compilation by user)
+
+New original implementations:
+  NET/NSNFILE.CPP  Mozilla network/module/nsNetFile.cpp
+  XPCOM/NSVOID.CPP Mozilla xpcom/ds/nsVoidArray.cpp
+  XPCOM/NSSIZE.CPP Mozilla xpcom/ds/nsSizeOfHandler.cpp
+Existing NSISIZE.H is retained; new headers were imported from their original files.
+
+Required adaptations:
+ - Include filenames mapped to DOS 8.3 aliases (without altering interfaces).
+ - Original nsNetFile uses MSVC _strrev for a generated filename;
+   it has a local character-reversal helper for OS/2 PowerPC.
+ - Original nsNetFile calls PL_strlen(path) before path is initialized;
+   corrected to PL_strlen(dir) in GetFilePath's registered-file branch.
+
+Build: NMAKE /F NET68.MAK
+New expected objects: NSNFILE.OBJ, NSVOID.OBJ, NSSIZE.OBJ
+The makefile includes the existing NET67.MAK target; no tested
+NSPR, socket transport, or component-manager implementation is changed.
+
+Host verification: syntax/object builds for all three implementations and
+runtime exercise of the original nsVoidArray passed. OS/2 PowerPC HCOPPC
+build remains unverified and must be tested.
+
+Important: This still does not fetch an HTTP page. The original M7 netlib
+scheduler, protocol implementation, event queue, and netlib service are
+not yet linked. No custom HTTP client is included.

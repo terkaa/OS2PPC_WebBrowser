@@ -1,0 +1,10 @@
+M7 STAGE 83 - OS/2 POWERPC LITTLE ENDIAN
+
+MCOM_DB.H: The legacy OS/2 x86 pros2os.h include is bypassed
+only for XK_OS2PPC; original OS/2 x86 code is retained.
+Byte order remains LITTLE_ENDIAN in MCOM_DB.H.
+JSCPUCFG.H: Correct OS/2 PPC byte order from big to little.
+
+Recompile any objects using JSCPUCFG.H because byte order
+macros affect generated code. Retest NET75.MAK.
+This package has not been compiled with HCOPPC.

@@ -1,0 +1,23 @@
+STAGE 137 - FIX S (24 Nov 2026)
+
+After Stage 137 Fix R, LDPPC reports 32 unresolved symbols.
+This optional-feature build preserves original M7 parsing, frame layout,
+text and OS/2 PM, but explicitly excludes script property handlers,
+printing/saving, image loading, blink timers, non-HTML DTDs and
+DOM event-listener management. These APIs return NOT_IMPLEMENTED.
+
+IMPORTANT: The existing Stage 127 networking and Stage 133 PM objects
+are never rebuilt. The original source objects remain on disk.
+
+Extract this archive over the Stage 137 directory with fixes A-R.
+Build (MetaWare NMAKE default targets only):
+   NMAKE /F S137.MAK > S137.LOG 2>&1
+   NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+Only ten new S137*.OBJ variants are compiled. Any remaining unresolved
+symbols need a fresh linker log. Neither this patch nor its target EXE
+has been compiled or tested on the user's PowerStack.
+
+Current exclusions: JS, images, printing, document saving, DOM event
+listeners, blink timer, view-source and XML WellFormed DTD selection,
+fragment validation. Ordinary HTML NavDTD parsing remains enabled.

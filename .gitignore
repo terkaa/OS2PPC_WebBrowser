@@ -1,0 +1,16 @@
+# Build artifacts
+*.[oO][bB][jJ]
+*.[eE][xX][eE]
+*.[dD][lL][lL]
+*.[lL][oO][gG]
+LOKI*
+# Private runtime state
+*.[bB][iI][nN]
+*.[uU][sS][eE]
+*.[tT][mM][pP]
+*.[dD][bB]
+CERT140/
+*.pem
+*.key
+*.p12
+*.pfx

@@ -1,0 +1,15 @@
+M7 STAGE 79 - OS/2 PPC NETWORK SERVICE FIX
+
+From HCOPPC BUILD.LOG (loki(5)):
+NET/NSSVC.CPP line 1478 GetModuleFileName not declared; g_hInst undeclared.
+The Win32 resource: URL code was guarded by XP_PC, which is also set
+for OS/2 PPC. This update separates Win32 from OS/2 execution.
+
+OS/2 uses MOZILLA_FIVE_HOME as an optional resource: base, or ".".
+The old Win32 module path code remains for non-OS/2 XP_PC builds.
+The slash-conversion loop now has its own local pointer.
+
+To resume after installing the incremental package:
+  NMAKE /F NET75.MAK > BUILD.LOG 2>&1
+
+The compiler has not been run by the package author.

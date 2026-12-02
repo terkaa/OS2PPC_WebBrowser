@@ -1,0 +1,9 @@
+M7 STAGE 111 - OS/2 FE CONTEXT FIX
+Source: original Mozilla M7 NSSTUB.CPP, as packaged in Stage 110.
+Fix: MK_CX_FN.H enables GetMaxWidth under XP_OS2; NSSTUB.CPP
+did not define stub_GetMaxWidth for the generated function table.
+Added OS/2-only mapping to existing no-op callback, using
+GetMaxWidth_t. No networking or ABI changes.
+Apply M7NET111.ZIP over Stage 110.
+Compile: NMAKE /F NET109.MAK > LINK111.LOG 2>&1
+Only NSSTUB.OBJ failed; keep all other OBJ files.

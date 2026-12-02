@@ -1,0 +1,34 @@
+M7FIX137J - Stage 137 linker dependency correction
+24 November 2026
+
+After Fix I, 114 linker symbols remain undefined. This patch builds four
+original Mozilla M7 sources that provide multiple missing definitions:
+
+FSTR137.OBJ  xpcom/io/nsFileStream.cpp (nsInputStream, nsOutputStream
+              and file stream wrapper methods)
+IFST137.OBJ  xpcom/io/nsIFileStream.cpp (NSPR-backed file streams)
+XRNG137.OBJ  layout/base/src/nsRange.cpp (DOM range, mutation callbacks)
+XTO137.OBJ   htmlparser/src/nsXMLTokenizer.cpp (XML tokenizer constructor)
+
+Original source changes:
+- Renamed original includes to existing DOS 8.3 M7 port headers.
+- Only on XK_OS2PPC, two obsolete nsIFileSpec* constructor overloads
+  are not compiled: their generated XPIDL interface header is absent.
+  The original file-stream methods and NSPR code are preserved.
+  The local HTML viewer does not call these overloads.
+- No JavaScript, WinSock or custom HTML parsing was introduced.
+
+INSTALL: extract ZIP over Stage 137 with previous patches A-I.
+
+BUILD (default targets only):
+  NMAKE /F J137.MAK > J137.LOG 2>&1
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+Expected: missing symbols from these four modules are addressed, but
+additional unresolved dependencies (especially nsFileSpec implementation,
+CSS/frame factories, JS and image references) will remain.
+This is NOT YET a working HTML viewer and has not been compiled on PPC.
+
+All four new source translation units passed host-side C++98 syntax checks
+with the existing port headers. ZIP integrity, CRLF and DOS 8.3 checked.
+The working M7W133.EXE and MOZ.EXE are not modified.

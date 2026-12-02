@@ -1,0 +1,19 @@
+Stage 134C: OS/2 PPC NSPR include-path correction
+
+Error in current PPC log: HDR132/PRINETDD.H includes sys/socket.h.
+That file belongs to the OS/2 x86 native socket headers, not XKSOCK.
+
+HDR132/PRINETDD.H now includes INC/prinet.h, the previously
+corrected Stage 127 XKernel NSPR network header.  The original
+XKSOCK functions/byteswap macros are unchanged.
+
+All six Stage 134 makefiles now include -IPATCH, so INC/prinet.h
+can find PATCH/xksock.h; the prior -INET correction is retained.
+No C++ source, current OBJs or Stage 127/133 binaries are changed.
+
+Extract over existing Stage 134 (including earlier 134 fixes).
+NMAKE /F PRES134.MAK > PRES134.LOG 2>&1
+
+Tested: standalone network header syntax/preprocessing on host
+without sys/socket.h; ZIP integrity and 8.3 filenames.
+Not tested: actual HCOPPC compilation on PowerStack.

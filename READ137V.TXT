@@ -1,0 +1,33 @@
+Stage 137 Fix V - first HTML content sink runtime crash investigation
+======================================================================
+
+Confirmed on PowerStack in prior run:
+M7W137.EXE links, starts, creates the native PM window, reads the local
+HTML file (195 bytes), and creates/resets an M7 HTML document.
+SYS1808 exception 0005 happens after "M7 HTML document created" and
+before the HTML sink factory returns.
+
+Fix V DOES NOT change original M7 parser/layout behavior or class size.
+It adds numbered flushed stderr checkpoints inside the exact M7
+NS_NewHTMLContentSink / HTMLContentSink::Init path. It also checks the
+required document QI and SinkContext allocation for null/failure.
+
+Extract over Stage 137 + fixes A through U. Do not delete old objects.
+The current SSNK137.OBJ is deliberately preserved as regression baseline.
+
+Build one new object then relink using standard default targets:
+  NMAKE /F V137.MAK > V137.LOG 2>&1
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+Run:
+  M7W137.EXE SAMPLE.HTM 2> M7W137.LOG
+
+Please send the whole M7W137.LOG (or a screenshot of the final M7SINK
+checkpoint), plus any OS/2 trap IAR/module info if available. The last
+numbered M7SINK marker locates the failing call. Do not infer a source
+fix from SYS1808 code 0005 alone.
+
+Only new object: SSNK13V.OBJ. Working networking, PM graphics, compositor,
+original HTML parser and previously compiled layout objects are reused.
+
+Not yet compiled with HCOPPC; local source/packaging checks only.

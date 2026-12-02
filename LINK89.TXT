@@ -1,0 +1,7 @@
+Stage 89 -- correction to the Stage 88 makefile.
+Do not delete any existing OBJ files.
+Extract this ZIP over the Stage 88 source directory.
+Run: NMAKE /F NET89.MAK link89 > LINK89.LOG 2>&1
+Only M7LK89.OBJ may be compiled. All existing NSPR/XPCOM/netlib OBJs are link inputs.
+If any existing OBJ is missing, HCOPPC may report a linker input error, but the makefile will not recompile it.
+This is still a dependency audit, not an HTTP fetch executable.

@@ -1,0 +1,13 @@
+M7 Stage 134 FRAMEC65.CPP patch (23 Nov 2026)
+
+Use over Stage 134 with earlier M7F134B and M7F134C corrections.
+
+PRES134\FRAMEC65.CPP:
+ - Remove unreachable break after return in switch default (old line 122).
+ - Replace NS_STATIC_CAST on QueryInterface nsIEnumerator pointer with
+   an ordinary upcast matching nearby nsISupports branch (old line 159).
+
+No changes to other sources, headers, makefiles or object files.
+Build: NMAKE /F PRES134.MAK > PRES134.LOG 2>&1
+Only FRAMEC65.OBJ should be recompiled if other objects are current.
+Unverified on HCOPPC; verify compile on PowerStack.

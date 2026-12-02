@@ -1,0 +1,20 @@
+STAGE 137 FIX C - duplicate NSGetFactory linker definition
+
+Cause:
+  PARSE7DA.OBJ and NSNFAC.OBJ each defined NSGetFactory because
+  original M7 builds them as different dynamically loadable modules.
+  Stage 137 links them statically into the same M7W137.EXE.
+
+Correction:
+  PAR134\PARSE7DA.CPP now uses the existing module-specific
+  NSGetFactory_PARSER_DLL symbol on XK_OS2PPC, as M7 did for
+  Macintosh static builds. The network module NSNFAC.OBJ continues
+  to define NSGetFactory for the existing M7 net service registration.
+  The parser implementation, tokenizer and DOM are unchanged.
+
+Install over Stage 137 (after previous fixes), then run:
+  NMAKE /F PAR136.MAK > PAR136.LOG 2>&1
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+Only PARSE7DA.OBJ needs recompilation if all other objects are current.
+Keep old working executables; M7W137.EXE is still unverified.

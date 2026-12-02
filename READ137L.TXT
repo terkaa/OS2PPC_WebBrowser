@@ -1,0 +1,28 @@
+M7FIX137L - Stage 137 Fix L (Mozilla M7 DOM Range HCOPPC fixes)
+24 November 2026
+
+Source: J137\XRNG137.CPP (original Mozilla M7 nsRange.cpp).
+This patch fixes all eight user errors from both identical PowerStack logs
+loki(20261124-105820) and loki(20261124-105832).
+
+1) Lines around 359/375: replace NS_STATIC_CAST(nsIDOMRange*,this) with
+   an implicit, type-safe nsRange* -> nsIDOMRange* base conversion.
+2) Lines around 1755/1848: compare nsIDOMNode* pointers. The original
+   nsIDOMDocument interface derives from nsIDOMNode. No refcount changes.
+3) No XPCOM headers, networking, PM code or linker inputs are changed.
+
+EXTRACT over the current Stage 137 directory, retaining all fixes A-K.
+
+BUILD:
+  NMAKE /F J137.MAK > J137.LOG 2>&1
+
+If the four J137 objects compile, retry:
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+No extra NMAKE targets. Only XRNG137.OBJ should need recompilation if
+other objects were compiled already. Do not delete existing objects.
+
+Verification: original source differences checked; C++98 host syntax
+check passed (with -fpermissive only for existing 32/64-bit pointer casts
+not relevant to the 32-bit PowerStack target). ZIP integrity, DOS 8.3,
+CRLF and no CRCRLF checked. HCOPPC and PowerStack link not tested.

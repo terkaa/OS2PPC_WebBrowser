@@ -1,0 +1,15 @@
+Stage 140C: dependency work in progress, NOT a build-ready HTTPS browser.
+Based on NSS 3.15.2 and M7 139G1 / 140B. Do not compile the archive yet.
+No existing browser objects or headers are replaced. N140C contains original
+NSS source modules with local NSPR compatibility changes; AUD140C lists the
+host symbol dependency closure and remaining references. The 64-bit time and
+OID operations use the existing M7 two-word ABI. M7COMP.H restores old atomic
+API names and compile-time checks. The SSL3EXT replacement omits only the
+server shared-memory session ticket key generation path for client-only builds.
+No certificate-checking bypass, fake RNG, or fake success functions are used.
+Host object tests were on x86-64, not HCOPPC; DRBG used the host pointer-width
+branch for its compile-time size assertion. The target uses the 32-bit branch.
+Remaining blockers: NSS module loader, legacy/SQL database, OS/2 entropy,
+libpkix and remaining NSPR dependencies. No complete linker response file
+or executable is provided. All 139G1 compiled objects should be retained;
+only S139G013.OBJ is a candidate for replacement after the backend is ready.

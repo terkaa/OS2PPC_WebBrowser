@@ -1,0 +1,11 @@
+M7 STAGE 86 - OS/2 PPC HCOPPC FIXES
+Base: M7FULL85 / M7NET85
+NET\OS2FILE.H: use the types declared by HCOPPC's DOS/stat.h on PPC;
+retain original typedefs for other OS/2 targets.
+NET\MKGETURL.C: guard non-headless protocol registration declaration
+and call with MOZILLA_CLIENT (matching existing function definition).
+The Stage 85 EVENT_XFER_DONE guard is included in this package.
+Apply over Stage 84 or 85 (Stage 85 fixes are included in MKGETURL.C).
+Resume: NMAKE /F NET75.MAK > BUILD.LOG 2>&1
+Only MKGETURL.OBJ is the immediate failed target; keep compiled OBJs.
+Actual HCOPPC compilation still requires verification on PowerStack.

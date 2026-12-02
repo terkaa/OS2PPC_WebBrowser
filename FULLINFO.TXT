@@ -1,0 +1,36 @@
+M7FULL17 - complete Mozilla M7 PowerPC NSPR-port SOURCE package
+===================================================================
+This contains ALL files from M7NSPR15, not just DNS33UP changes.
+It is the standalone M7 NSPR adaptation, not the complete 1999 Mozilla
+browser source distribution. Original browser sources were supplied
+separately. No precompiled .OBJ or .EXE files are included.
+
+Build prerequisites: MetaWare HCOPPC cross-compiler, NMAKE, working
+OS/2 PowerPC machine and TCPSTACK with XKDNS33 DNS extension running.
+The native-targeted source has NOT been built on HCOPPC in this environment.
+
+FRESH BUILD (may rebuild all objects):
+  NMAKE /F M7PR.MAK
+
+INCREMENTAL BUILD FROM WORKING M7NSPR14 OBJECTS:
+  Copy the previously compiled M7NSPR14 .OBJ files into this root.
+  NMAKE /F DNSUPD.MAK
+
+NATIVE TESTS AFTER TCPSTACK STARTS WITH dns= IN NETWORK.CNF:
+  First test NSQUERY.EXE from the TCPSTACK package (XKFULL34).
+  M7DNS.EXE example.com
+  M7RTH.EXE example.com
+  M7PAIR.EXE
+  M7PR.EXE <IP> <PORT> <PATH> <OUTPUT> 1
+
+HOST REGRESSIONS (Linux/GCC; not a substitute for PPC validation):
+  sh DNSHOST.SH
+
+Not implemented: full Mozilla runtime/DLL; reverse DNS; IPv6; DNS
+caching; UDP fallback. NSPR is still a development port with
+platform-specific bootstrap components.
+
+All paths/names in this ZIP obey DOS 8.3, case-insensitive uniqueness.
+See FILELIST.TXT for the complete inventory and README15.TXT for details.
+
+TLS repair: see README17.TXT, build TLSONLY.MAK.

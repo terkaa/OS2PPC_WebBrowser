@@ -1,0 +1,16 @@
+Stage 137 Fix Q - OS/2 API success return code
+=============================================
+
+Fix: HCOPPC OS/2 header does not declare NO_ERROR.
+In P137\FSOS2137.H, replace all five NO_ERROR checks with 0.
+An OS/2 Dos* APIRET value of 0 indicates success. No semantic change.
+This includes DosQueryPathInfo, DosMove, DosCopy and DosQueryFSInfo.
+
+Extract over Stage 137 with Fixes A-P already applied.
+Compile with the default make target:
+NMAKE /F P137.MAK > P137.LOG 2>&1
+Then link if compilation succeeds:
+NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+Only FS137.OBJ is affected. Other sources/objects remain unchanged.
+This patch has not been compiled on PowerStack.

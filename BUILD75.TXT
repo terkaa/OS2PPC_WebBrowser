@@ -1,0 +1,18 @@
+MOZILLA M7 OS/2 PPC: STAGE 75
+
+Source baseline: Stage 74 (25 objects reported successful by user).
+New M7 sources: 19 legacy network C files plus 2 C++ service/thread files.
+Recovered additional headers: 87. See MAP75.TXT.
+
+DEFAULT COMMAND: NMAKE /F NET75.MAK
+Default target includes the existing stage and all 21 additional source object targets.
+New object count, IF every target compiles: 45 total stage 68+ objects.
+This package was checked for source existence and DOS 8.3 filenames, NOT HCOPPC compilation.
+All new C sources are from the uploaded June 1999 Mozilla M7 tree; NO later Mozilla code.
+The C++ network service and thread remain from the prior Stage 74 package.
+No HTTP executable is claimed; source dependencies may require further platform fixes.
+When you compile, report only actual errors and I will correct source.
+
+MKINIT.C is included as original M7 source for future work, but NOT
+built in the default target: original M7 archive lacks pa_parse.h.
+This avoids a guaranteed missing-header failure.

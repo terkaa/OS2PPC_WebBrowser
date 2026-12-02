@@ -1,0 +1,21 @@
+STAGE 108 - original M7 conditional-compilation corrections
+
+Problem verified in Stage 107:
+NET/CVCHUNK.C compiles NET_ChunkedDecoderStream only under MOZILLA_CLIENT.
+NET/MKSTREAM.C compiles NET_RegisterUniversalEncodingConverter only under MOZILLA_CLIENT.
+Previously both OBJs were present but lacked those symbols.
+
+Correction:
+XK_M7_HTTP enables those original M7 implementations only,
+while leaving the larger MOZILLA_CLIENT feature guard unchanged elsewhere.
+NET108.MAK compiles ONLY CVCHUNK.OBJ and MKSTREAM.OBJ again,
+then links as in NET107.MAK. The other OBJs are reused.
+
+Run: NMAKE /F NET108.MAK > LINK108.LOG 2>&1
+Do not delete all OBJs.
+
+Important: MKMEMCAC.C and MKCACHE.C contain complete caching features
+under MOZILLA_CLIENT. They also depend on browser history, image cache,
+DBM and GUI functions. This revision deliberately does not globally
+enable those files just to satisfy symbols. More linker work is required.
+This package is not yet a confirmed executable.

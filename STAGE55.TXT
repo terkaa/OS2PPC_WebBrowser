@@ -1,0 +1,36 @@
+M7 STAGE 55 - Original Mozilla M7 hash-table foundations
+=========================================================
+Start from the verified M7FULL54 archive. Extract M7XPC55.ZIP over it,
+then run NMAKE /F HASH.MAK on the OS/2 x86 development machine with HCOPPC.
+Transfer M7HASH.EXE to OS/2 PowerPC and run M7HASH.
+TCPSTACK and DEC98 are NOT needed for this local XPCOM test.
+
+Added original Mozilla M7 sources (renamed to DOS 8.3):
+  CORE/PLHASH.C   NSPR lib/ds/plhash.c
+  INC/PLHASH.H    NSPR lib/ds/plhash.h
+  CORE/PRLOG2.C   NSPR pr/src/misc/prlog2.c
+  INC/PLSTR.H     NSPR lib/libc/include/plstr.h
+  CORE/PLSLEN.C   NSPR lib/libc/src/strlen.c
+  CORE/PLSCPY.C   NSPR lib/libc/src/strcpy.c
+  CORE/PLSCMP.C   NSPR lib/libc/src/strcmp.c
+  CORE/PLSDUP.C   NSPR lib/libc/src/strdup.c
+  XPCOM/NSHASH.H  XPCOM ds/nsHashtable.h
+  XPCOM/NSHASH.CPP XPCOM ds/nsHashtable.cpp
+
+Source compatibility and correctness differences:
+ - Remapped includes to DOS 8.3 uppercase names (for case-sensitive host tests).
+ - nsVoidKey/nsISupportsKey pointer hash uses (unsigned long) intermediate
+   to compile both on 32-bit PPC and the 64-bit host.
+ - nsHashtable::Exists() snapshots the found bit BEFORE releasing mLock,
+   instead of dereferencing PLHashEntry** after unlocking (original race).
+
+Added HASH.MAK, M7HASH.DEF, XPCOM/M7HASH.CPP, HASHOST.SH and this file.
+Stage 54 M7CM source is unchanged. Stage 55 DOES NOT replace the static
+component registry with original nsComponentManager.cpp; it adds its required
+NSPR PLHash and XPCOM nsHashtable data structures for the next stage.
+
+Host tests: 512 entries with growth, lookups, key cloning and deletion,
+string key hash (including long keys), CID key comparisons, enumeration,
+copy, table reset. Previous CMHOST, FHOST, XPHOST regressions unchanged.
+
+Native HCOPPC compilation and PowerStack execution: NOT YET TESTED.

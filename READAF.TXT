@@ -1,0 +1,1 @@
+Stage 137AF diagnostic only, over AE. Existing M7 source with fprintf tracing; no behavior changes. New objects: VM137AF, VW137AF, SHL137AF. Use NMAKE /F PM137.MAK. Run M7W137.EXE SAMPLE.HTM > LOKI 2>&1. Report AF lines. No changes to parser or network. Not compiled on HCOPPC.

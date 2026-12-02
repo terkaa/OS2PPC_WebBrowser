@@ -1,0 +1,28 @@
+STAGE 137 FIX D - NOVEMBER 24, 2026
+
+Source of error: the Stage 137 linker log reports 516 unresolved symbols.
+Most of these are from LCSSSTY.OBJ and LCSSPRS.OBJ, caused by
+missing original M7 implementation source files, not PowerPC problems.
+
+Added original Mozilla M7 files, adapted only for DOS 8.3 header names:
+  UI137\DOMCSS37.CPP   nsDOMCSSDeclaration.cpp
+  UI137\CSSP2137.CPP   nsCSSProps2.cpp
+  UI137\CSSRL137.CPP   nsCSSRules.cpp
+
+New objects: DOMCSS37.OBJ CSSP2137.OBJ CSSRL137.OBJ.
+
+Apply AFTER all earlier Stage 137 fixes including FIX137A and FIX137C.
+PM137.MAK here preserves FIX137A's missing layout object rules.
+PM137.RSP appends three new objects.
+
+Build as usual with the DEFAULT NMAKE target only:
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+Do not delete or rebuild the working Stage 127/133/134/136 objects.
+Do not run M7W137.EXE unless it links successfully.
+
+Status: three sources pass host C++98 syntax checks against the supplied
+M7 port headers. HCOPPC and LDPPC have NOT been tested with this patch.
+This patch cannot resolve all 516 missing symbols by itself; outstanding
+original M7 frame factories, streams, DOM events and parser utilities
+remain to be added. No JavaScript, image, or plugin support was enabled.

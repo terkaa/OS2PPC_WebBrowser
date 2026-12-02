@@ -1,0 +1,32 @@
+Stage 141B over tested 141A: persistent seed renewal on startup.
+Extract into your current browser build directory; do not clean.
+NMAKE /F RES141B.MAK > LOKI141B 2>&1
+M7N141B.EXE --verbose
+Two new objects only: PM141B.OBJ and SEED141B.OBJ.
+Existing SHL141.OBJ, NSS libraries, TLS adapter and networking reused.
+
+FIRST START: provision a private 4096-byte SEED140.BIN with the existing
+trusted-host SEED140.PS1 method, once. Existing M7_RNGFILE setting is
+honoured. Default is now SEED140.BIN in the working directory.
+The original NSS Hash_DRBG consumes the input and produces a replacement
+4096-byte seed at startup, before page navigation. Expected log:
+141B: persistent NSS seed refreshed
+Close and restart WITHOUT copying a new seed, then test HTTPS again.
+Do not launch older browser builds against the persistent seed: those
+builds delete it without saving a replacement. Do not copy or reuse seeds
+between machines. Keep the seed private, not in a public/shared folder.
+
+No verified native OS/2 PPC entropy source is available in this port.
+A clean installation without a trusted seed cannot create secure random
+bytes from nothing. Missing/invalid seed still fails closed for TLS;
+HTTP startup can continue. Timing is supplemental, not initial entropy.
+No claim of fresh physical entropy on each startup; replace the seed
+from a trusted CSPRNG if its secrecy is in doubt.
+.USE and .TMP sibling files are reserved for rotation. A crash or I/O
+failure can leave these files or lose the seed; do not reuse them as
+trusted input. Remove stale files and provision a fresh trusted seed.
+Do not run simultaneous copies sharing a seed. OS/2 DosMove is used
+for claim and publication without overwriting an existing target.
+
+Host C89 syntax/file lifecycle checked using mock NSS and OS/2 APIs.
+Actual cryptographic execution, HCOPPC build and OS/2 PPC runtime untested.

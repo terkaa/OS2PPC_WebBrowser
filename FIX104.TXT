@@ -1,0 +1,9 @@
+Stage 104: NETTEST.CPP macro correction.
+Actual HCOPPC failure: NETTEST.CPP lines 238,241.
+XP_OS2 builds were incorrectly selecting Unix library names using MOZ_DLL_SUFFIX,
+which is undefined. Restored original M7 XP_PC DLL macro selection.
+Windows header remains excluded for XP_OS2.
+Apply to Stage 103. Existing objects remain.
+Build: NMAKE /F NET100.MAK > LINK104.LOG 2>&1
+No clean rebuild required; NETTEST.OBJ was not produced by the failed compile.
+Runtime module registration and linker dependencies are not yet validated.

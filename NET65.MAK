@@ -1,0 +1,11 @@
+# Stage 65: original Mozilla M7 Unicode stream loader and NSPR option parser.
+# Run: NMAKE /F NET65.MAK
+# Object-only stage; original netlib HTTP engine is not linked yet.
+net65: NSSTREAM.OBJ NSHFAC.OBJ NSLDR.OBJ PLGETOPT.OBJ
+!include NET63.MAK
+
+NSLDR.OBJ: NET\NSLDR.CPP NET\NSIULDR.H NET\NSISLIS.H XPCOM\NSIISTR.H NET\NSIURL.H NET65.MAK
+	$(CC) $(NCF) -c -o NSLDR.OBJ NET\NSLDR.CPP
+
+PLGETOPT.OBJ: CORE\PLGETOPT.C INC\PLGETOPT.H INC\PLSTR.H INC\prerror.h NET65.MAK
+	$(CC) $(CF) -c -o PLGETOPT.OBJ CORE\PLGETOPT.C

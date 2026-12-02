@@ -1,0 +1,8 @@
+Stage 140R, over compiled stage 140Q. NMAKE /F RES140R.MAK.
+Produces M7N140R.EXE. Two new OBJs, no other compilation required.
+No change to time synchronization, certificate verification, TLS options,
+MPI configuration, or cryptographic implementation. Only timers/logs.
+140R IMPORT: certificate DER import time per leaf and issuer.
+140R HASH: certificate message transcript hash processing time.
+140R RSA: RSA public-key operation time, modulus bytes and return status.
+Use fresh seed and existing CERT140 trust DB. Collect the browser log.

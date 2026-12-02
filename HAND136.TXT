@@ -1,0 +1,4 @@
+Stage136 consolidated source with PPC HCOPPC fixes A through D.
+Read HANDOFF.MD for status and Stage137 next actions.
+The archive contains only source/build files, not PowerStack OBJs.
+Existing tested MOZ.EXE and M7W133.EXE must be preserved.

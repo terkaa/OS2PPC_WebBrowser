@@ -1,0 +1,32 @@
+STAGE 140 - FULL NSS SOURCE COMPILATION CANDIDATE
+
+Baseline: working M7 stages 139A, B, C. No existing files/objects changed.
+NSS 3.15.2 original C sources and NSPR 4.10 reference APIs.
+300 new manifest-selected C compilation units, plus loader and TLS client.
+Portable 32-bit MPI; little-endian native PowerPC; no x86 assembly.
+
+BUILD140.CMD runs independent default make targets and captures module logs.
+NMAKE /F NSS140.MAK is the stop-on-first-error alternative.
+ABI140.EXE should report PASS 32-bit little-endian PPC / PRInt64 layout.
+
+IMPORTANT: this is a broad source/compiler pass, NOT a linked HTTPS client.
+A140MAIN.OBJ is the client main source, not a working executable.
+No linker target for NSS140.EXE yet: old NSPR's PRInt64/PRIOMethods ABI differs,
+NSPR dynamic loading and new APIs must be implemented/verified, and NSS's
+FreeBL, util, softoken, legacy database and CA module linkage must be resolved.
+The existing runtime and test-only PORT adapters must not be linked together
+with the new utility layer. Do not link old big-endian-configured NSPR objects
+with new little-endian NSPR objects; the whole isolated NSPR runtime must be
+rebuilt and tested when its source adaptations are complete.
+The standard NSS library layout uses the _Util suffix and utilwrap.c; tested
+139 objects currently reference unrenamed PORT_* functions. Choose a coherent
+static or DLL ABI before final linking.
+
+The original OS/2 NSS RNG source is included, but its clock/system noise is
+not accepted as a reviewed secure entropy source. Do not initiate TLS until
+this is resolved. TLS client does NOT bypass certificate or hostname checks.
+NSS 3.15.2 is obsolete; test only on a controlled network.
+
+Send module logs together after running BUILD140.CMD. No need to rebuild
+working M7 or stages 139A-C. Only missing/new source object rules are used.
+See N140/MAP.TXT and OBJECTS.TXT for original filenames and object assignments.

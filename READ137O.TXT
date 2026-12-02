@@ -1,0 +1,35 @@
+M7FIX137O  -  Mozilla M7 OS/2 PowerPC linker dependency patch
+24 November 2026
+
+Source: original Mozilla M7 June 1999 (nsIStringStream.cpp and the
+StringUnicharInputStream portion of nsUnicharInputStream.cpp), plus the
+existing original M7 XPCOM/NSARENA.CPP and CORE/PLARENA.C sources.
+
+Latest log (20261124-141632): 62 unresolved symbols after Fix N;
+N137 compiled and linked far enough to report unresolved references.
+
+New objects:
+  STR137.OBJ   M7 string/char input/output stream factories (all six)
+  UST137.OBJ   M7 nsIUnicharInputStream for in-memory nsString
+  NSARENA.OBJ  M7 arena factory (source already in earlier stages)
+  PLARENA.OBJ  Original NSPR arena pool allocator (already in earlier stages)
+
+No JavaScript, plugin, image or custom HTML renderer code is added.
+The Unicode conversion-stream section of the M7 source is not yet part
+of this text-only build. UST137.CPP retains the original string-based
+stream and corrects a double-delete in Close().
+
+Extract over Stage 137 with Fixes A-N already installed. Retain OBJs.
+Build as two DEFAULT-target makefile commands:
+
+  NMAKE /F O137.MAK > O137.LOG 2>&1
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+The link will STILL have unresolved references; missing nsFileSpec,
+charset conversion, DOM event and optional image/script services need
+further work. This patch does not yet create a runnable HTML viewer.
+
+Validation: original M7 string sources and M7 arena compile in a host
+C++98 syntax check using an iostream.h compatibility shim only for
+that host check. ZIP integrity, 8.3, CRLF and linker-input uniqueness
+checked. HCOPPC/LDPPC not run here; only the real PowerStack confirms.

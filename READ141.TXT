@@ -1,0 +1,13 @@
+Stage 141 - clickable HTTP/HTTPS links over confirmed M7N140U.EXE.
+Extract into the existing source/build directory. Do not clean or overwrite 140U.
+NMAKE /F RES141.MAK > LOKI141 2>&1
+M7N141.EXE --verbose http://www.os2site.com/sw/
+Click an ordinary hyperlink; expect 141: link queued <absolute URL>, followed
+by existing HTTP/HTTPS load messages and a new page/address bar.
+Only two new OBJs: PM141 and SHL141. Existing TLS/NSPR objects reused unchanged.
+Original M7 anchor handler, URL resolver, frame hit testing, DOM bubbling used.
+The PPC EventStateManager is disabled; native PM down/up synthesizes a click
+and the shell dispatches it to the original DOM. Navigation is posted to PM
+so old document is not destroyed inside the click callback.
+Single window HTTP/HTTPS only; no history, hover styling or fragment scrolling.
+Host source inspection only; HCOPPC build and PowerStack runtime not tested.

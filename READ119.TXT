@@ -1,0 +1,19 @@
+Stage 119: 28 remaining unresolved symbols from LINK118.LOG.
+Targets are HTTP 1.x GET, HTML on stdout, 133 MHz PPC, 96 MB.
+Real M7 netlib and XKernel socket bridge are retained.
+No JS/SpiderMonkey, TLS/HTTPS, PAC, cookies, disk/memory cache,
+prefetch, persistent password database or independent sockstub transport.
+New OBJs: OPT119, CKUI119, MKHT119, PWC119, NTST119. Old OBJs untouched.
+MKHT119 is a fresh OBJ from original MKHTTP.C with prior min() fix,
+  without JS cookie cleanup and the unused SSL peer-ID call.
+PWC119 preserves original M7 password/name-value code but will not
+  open passcac.db; calls relying on disk storage fail conservatively.
+OPT119 exposes disabled-feature API results (no cache hit, no cookie,
+  no PAC proxy, no sockstub socket), not fake successful operations.
+Its random-byte API is NONCRYPTOGRAPHIC, for M7 temporary IDs only.
+HTTP-only: do not use HTTPS URLs or rely on authentication/cookies.
+Run: NMAKE /F NET119.MAK > LINK119.LOG 2>&1
+No OBJ deletions needed.
+These changes have NOT been compiled using HCOPPC on PowerStack.
+NTST119 extends the genuine M7 nettest with HTTP-only URL validation
+and safe stream-open/read error handling, without async/window code.

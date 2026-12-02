@@ -1,0 +1,23 @@
+M7 FULL RECOVERY 43 - OS/2 PowerPC experimental NSPR
+==================================================
+SOURCE: M7FULL20, last screenshot-confirmed passing M7RTH/M7RTD.
+Only the optional xk_sock_ipcdiag call is disabled to avoid link errors.
+DO NOT extract on top of a later M7FULL39 / IPC41 / RB42 tree.
+DO NOT carry over any .OBJ / .EXE; use a new build directory.
+This archive contains source and build files ONLY, not PPC binaries.
+
+1. On your OS/2 x86 MetaWare development machine, create an empty
+   directory, e.g. C:\M7REC43 and extract WITH directory paths.
+2. Change to the directory with CORE, PATCH, TEST, INC subdirectories.
+3. Build all 20 objects and six PPC test executables:
+      NMAKE /F REC43.MAK
+4. On the PPC, start the matching pre-IPC36 TCPSTACK service.
+5. Test M7DNS.EXE example.com, M7PAIR.EXE, M7RTD.EXE, M7RTH.EXE.
+   Avoid redirecting output; the machine also showed VPMISRV crashes.
+
+CRITICAL: This is the previous native-PASSING SOURCE baseline, NOT
+a proven crash-free version. The first-run/random VPMISRV exception
+and entire-machine freeze were not conclusively diagnosed.
+
+Do not apply M7IPC36-42, M7MAKE38/39, or M7RB42 to this tree.
+No external xk_sock_ipcdiag references or extra ACK wait are included.

@@ -1,0 +1,9 @@
+Stage 139A: NSS 3.15.2 original portable MPI arithmetic.
+Extract over Stage 138 or into an empty directory.
+NMAKE /F N139MPI.MAK > N139MPI.LOG 2>&1
+Run N139MPI.EXE. Expect three PASS lines.
+No browser objects or NSPR files changed.
+Original NSS MPI files retained except DOS 8.3 include renaming.
+Portable 32-bit digits without native double-width word.
+Host GCC C89 compile and three arithmetic checks passed; HCOPPC untested.
+Not yet a complete NSS or TLS library.

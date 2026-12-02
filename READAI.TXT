@@ -1,0 +1,11 @@
+Stage 137AI: apply over AH. NMAKE /F PM137.MAK > PM137.LOG 2>&1
+One replacement object WID137AI.OBJ. No clean.
+Source: IWB mozilla/widget/src/os2/nsFrameWindow.cpp UpdateClientSize,
+FrameMessage; nsWindow.cpp Resize. Adapt their geometry and minimize
+handling to the existing M7 PMWidget interface, retaining native frame.
+Original M7 nsView::SetDimensions requests client dimensions. Avoid
+resizing when native client already matches, convert requested client
+rect to frame rect with WinCalcFrameRect(FALSE), keep top edge fixed.
+This is a targeted adaptation, not a full nsFrameWindow class port.
+Test edge drag, maximize, restore, minimize and repaint.
+HCOPPC and hardware validation pending. No HTML changes.

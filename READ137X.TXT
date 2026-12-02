@@ -1,0 +1,30 @@
+Stage 137 Fix X - isolate SYS1808 within original M7 HTML parser
+
+PowerStack runtime verified so far:
+- M7W137.EXE links, creates OS/2 PM window and reads SAMPLE.HTM (195 bytes).
+- NS_NewHTMLContentSink completes; QueryInterface returns 0.
+- nsParser::Parse enters; NS_NewNavHTMLDTD returns rv=0 and a non-null DTD.
+- SYS1808 exception 0005 immediately follows M7PARS W01 in last trace.
+  This does NOT yet identify the failing statement.
+
+Fix X retains the corrected single-DTD registration from Fix W.
+It adds checkpoints X01-X30 around DTD registration, shared parser setup,
+CanParse(), CreateNewInstance(), WillBuildModel(), ResumeParse(),
+Tokenize() and BuildModel(). There is no new browser engine or UI.
+The per-document DTD factory result is also checked before returning success.
+
+Extract over your current working Stage 137 tree (including fixes A-W).
+Do not clean or rebuild the previously working objects.
+
+NMAKE /F X137.MAK > X137.LOG 2>&1
+NMAKE /F PM137.MAK > PM137.LOG 2>&1
+M7W137.EXE SAMPLE.HTM 2> M7W137.LOG
+
+New object: SPAR13X.OBJ. Reused: PMUI13W.OBJ, SSNK13V.OBJ,
+and all previously compiled components. PM137.RSP swaps SPAR13W
+for SPAR13X; parser/HTML rendering semantics remain unchanged otherwise.
+
+Please share the last M7PARS X## line and subsequent SYS1808,
+or preferably M7W137.LOG and the OS/2 exception IAR/module when available.
+
+This source has not been compiled or runtime tested by HCOPPC.

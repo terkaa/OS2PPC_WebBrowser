@@ -1,0 +1,395 @@
+140C host dependency audit (not PPC linker output)
+Direct roots: 123
+Host checked providers retained: 121
+Transitive source modules selected: 65
+
+DIRECT ROOTS
+CERT_CacheOCSPResponseFromSideChannel : A140098.OBJ certhigh/ocsp.c
+CERT_CertChainFromCert : A140100.OBJ certhigh/certhigh.c
+CERT_CheckCertValidTimes : A140084.OBJ certdb/certdb.c
+CERT_DestroyCertificate : A140089.OBJ certdb/stanpcertdb.c
+CERT_DestroyCertificateList : A140100.OBJ certhigh/certhigh.c
+CERT_DistNamesFromCertList : A140100.OBJ certhigh/certhigh.c
+CERT_DupCertList : A140100.OBJ certhigh/certhigh.c
+CERT_DupCertificate : A140084.OBJ certdb/certdb.c
+CERT_DupDistNames : A140100.OBJ certhigh/certhigh.c
+CERT_ExtractPublicKey : A140127.OBJ cryptohi/seckey.c
+CERT_FindCertByName : A140089.OBJ certdb/stanpcertdb.c
+CERT_FindUserCertByUsage : A140100.OBJ certhigh/certhigh.c
+CERT_FreeDistNames : A140100.OBJ certhigh/certhigh.c
+CERT_FreeNicknames : A140100.OBJ certhigh/certhigh.c
+CERT_GetCertNicknames : A140100.OBJ certhigh/certhigh.c
+CERT_GetDefaultCertDB : A140084.OBJ certdb/certdb.c
+CERT_GetSSLCACerts : A140100.OBJ certhigh/certhigh.c
+CERT_NameToAscii : A140083.OBJ certdb/alg1485.c
+CERT_NewTempCertificate : A140089.OBJ certdb/stanpcertdb.c
+CERT_VerifyCert : A140101.OBJ certhigh/certvfy.c
+CERT_VerifyCertName : A140084.OBJ certdb/certdb.c
+DSAU_DecodeDerSig : A140130.OBJ cryptohi/dsautil.c
+DSAU_EncodeDerSigWithLen : A140130.OBJ cryptohi/dsautil.c
+HASH_GetHashObject : A140126.OBJ cryptohi/sechash.c
+HASH_ResultLenByOidTag : A140126.OBJ cryptohi/sechash.c
+NSS_Init : A140131.OBJ nss/nssinit.c
+NSS_IsInitialized : A140131.OBJ nss/nssinit.c
+NSS_RegisterShutdown : A140131.OBJ nss/nssinit.c
+NSS_VersionCheck : A140131.OBJ nss/nssinit.c
+PK11_CipherOp : A140109.OBJ pk11wrap/pk11cxt.c
+PK11_CopyTokenPrivKeyToSessionPrivKey : A140106.OBJ pk11wrap/pk11akey.c
+PK11_CreateContextBySymKey : A140109.OBJ pk11wrap/pk11cxt.c
+PK11_CreateDigestContext : A140109.OBJ pk11wrap/pk11cxt.c
+PK11_Decrypt : A140117.OBJ pk11wrap/pk11obj.c
+PK11_Derive : A140123.OBJ pk11wrap/pk11skey.c
+PK11_DeriveWithFlags : A140123.OBJ pk11wrap/pk11skey.c
+PK11_DestroyContext : A140109.OBJ pk11wrap/pk11cxt.c
+PK11_DigestBegin : A140109.OBJ pk11wrap/pk11cxt.c
+PK11_DigestFinal : A140109.OBJ pk11wrap/pk11cxt.c
+PK11_DigestKey : A140109.OBJ pk11wrap/pk11cxt.c
+PK11_DigestOp : A140109.OBJ pk11wrap/pk11cxt.c
+PK11_Encrypt : A140117.OBJ pk11wrap/pk11obj.c
+PK11_ExtractKeyValue : A140123.OBJ pk11wrap/pk11skey.c
+PK11_Finalize : A140109.OBJ pk11wrap/pk11cxt.c
+PK11_FindKeyByAnyCert : A140108.OBJ pk11wrap/pk11cert.c
+PK11_FreeSlot : A140124.OBJ pk11wrap/pk11slot.c
+PK11_FreeSymKey : A140123.OBJ pk11wrap/pk11skey.c
+PK11_GenerateRandom : A140124.OBJ pk11wrap/pk11slot.c
+PK11_GetBestKeyLength : A140124.OBJ pk11wrap/pk11slot.c
+PK11_GetBestSlot : A140124.OBJ pk11wrap/pk11slot.c
+PK11_GetBestSlotMultiple : A140124.OBJ pk11wrap/pk11slot.c
+PK11_GetBestSlotWithAttributes : A140124.OBJ pk11wrap/pk11slot.c
+PK11_GetBestWrapMechanism : A140114.OBJ pk11wrap/pk11mech.c
+PK11_GetCurrentWrapIndex : A140124.OBJ pk11wrap/pk11slot.c
+PK11_GetInternalSlot : A140124.OBJ pk11wrap/pk11slot.c
+PK11_GetKeyData : A140123.OBJ pk11wrap/pk11skey.c
+PK11_GetMechanism : A140123.OBJ pk11wrap/pk11skey.c
+PK11_GetModuleID : A140124.OBJ pk11wrap/pk11slot.c
+PK11_GetPrivateModulusLen : A140106.OBJ pk11wrap/pk11akey.c
+PK11_GetSlotFromKey : A140123.OBJ pk11wrap/pk11skey.c
+PK11_GetSlotFromPrivateKey : A140106.OBJ pk11wrap/pk11akey.c
+PK11_GetSlotID : A140124.OBJ pk11wrap/pk11slot.c
+PK11_GetSlotSeries : A140124.OBJ pk11wrap/pk11slot.c
+PK11_GetWrapKey : A140123.OBJ pk11wrap/pk11skey.c
+PK11_HashBuf : A140109.OBJ pk11wrap/pk11cxt.c
+PK11_IVFromParam : A140114.OBJ pk11wrap/pk11mech.c
+PK11_ImportSymKey : A140123.OBJ pk11wrap/pk11skey.c
+PK11_IsLoggedIn : A140107.OBJ pk11wrap/pk11auth.c
+PK11_IsPresent : A140124.OBJ pk11wrap/pk11slot.c
+PK11_KeyGen : A140123.OBJ pk11wrap/pk11skey.c
+PK11_MapSignKeyType : A140114.OBJ pk11wrap/pk11mech.c
+PK11_NeedLogin : A140124.OBJ pk11wrap/pk11slot.c
+PK11_ParamFromIV : A140114.OBJ pk11wrap/pk11mech.c
+PK11_PubDecryptRaw : A140117.OBJ pk11wrap/pk11obj.c
+PK11_PubDerive : A140123.OBJ pk11wrap/pk11skey.c
+PK11_PubDeriveWithKDF : A140123.OBJ pk11wrap/pk11skey.c
+PK11_PubEncryptRaw : A140117.OBJ pk11wrap/pk11obj.c
+PK11_PubUnwrapSymKey : A140123.OBJ pk11wrap/pk11skey.c
+PK11_PubWrapSymKey : A140123.OBJ pk11wrap/pk11skey.c
+PK11_ReferenceSlot : A140124.OBJ pk11wrap/pk11slot.c
+PK11_ReferenceSymKey : A140123.OBJ pk11wrap/pk11skey.c
+PK11_RestoreContext : A140109.OBJ pk11wrap/pk11cxt.c
+PK11_SaveContextAlloc : A140109.OBJ pk11wrap/pk11cxt.c
+PK11_SetWrapKey : A140123.OBJ pk11wrap/pk11skey.c
+PK11_Sign : A140117.OBJ pk11wrap/pk11obj.c
+PK11_SignWithSymKey : A140117.OBJ pk11wrap/pk11obj.c
+PK11_SignatureLen : A140117.OBJ pk11wrap/pk11obj.c
+PK11_SymKeyFromHandle : A140123.OBJ pk11wrap/pk11skey.c
+PK11_TokenExists : A140124.OBJ pk11wrap/pk11slot.c
+PK11_UnwrapSymKey : A140123.OBJ pk11wrap/pk11skey.c
+PK11_UnwrapSymKeyWithFlags : A140123.OBJ pk11wrap/pk11skey.c
+PK11_Verify : A140117.OBJ pk11wrap/pk11obj.c
+PK11_VerifyKeyOK : A140123.OBJ pk11wrap/pk11skey.c
+PK11_WrapSymKey : A140123.OBJ pk11wrap/pk11skey.c
+SECKEY_CacheStaticFlags : A140127.OBJ cryptohi/seckey.c
+SECKEY_CopyPrivateKey : A140127.OBJ cryptohi/seckey.c
+SECKEY_CreateDHPrivateKey : A140127.OBJ cryptohi/seckey.c
+SECKEY_CreateECPrivateKey : A140127.OBJ cryptohi/seckey.c
+SECKEY_CreateRSAPrivateKey : A140127.OBJ cryptohi/seckey.c
+SECKEY_DestroyPrivateKey : A140127.OBJ cryptohi/seckey.c
+SECKEY_DestroyPublicKey : A140127.OBJ cryptohi/seckey.c
+SECKEY_PublicKeyStrength : A140127.OBJ cryptohi/seckey.c
+SECKEY_PublicKeyStrengthInBits : A140127.OBJ cryptohi/seckey.c
+SECKEY_SignatureLen : A140127.OBJ cryptohi/seckey.c
+SECKEY_UpdateCertPQG : A140127.OBJ cryptohi/seckey.c
+SECMOD_LookupSlot : A140125.OBJ pk11wrap/pk11util.c
+SGN_Begin : A140128.OBJ cryptohi/secsign.c
+SGN_DestroyContext : A140128.OBJ cryptohi/secsign.c
+SGN_Digest : A140128.OBJ cryptohi/secsign.c
+SGN_End : A140128.OBJ cryptohi/secsign.c
+SGN_NewContext : A140128.OBJ cryptohi/secsign.c
+SGN_Update : A140128.OBJ cryptohi/secsign.c
+SSL_AuthCertificate : 139G1 SSL/util/NSPR
+SSL_ForceHandshakeWithTimeout : 139G1 SSL/util/NSPR
+SSL_ImportFD : 139G1 SSL/util/NSPR
+SSL_SetURL : 139G1 SSL/util/NSPR
+VFY_Begin : A140129.OBJ cryptohi/secvfy.c
+VFY_CreateContext : A140129.OBJ cryptohi/secvfy.c
+VFY_DestroyContext : A140129.OBJ cryptohi/secvfy.c
+VFY_End : A140129.OBJ cryptohi/secvfy.c
+VFY_Update : A140129.OBJ cryptohi/secvfy.c
+VFY_VerifyDigestDirect : A140129.OBJ cryptohi/secvfy.c
+__PK11_CreateContextByRawKey : A140109.OBJ pk11wrap/pk11cxt.c
+
+SELECTED ORIGINAL SOURCES
+A140059.OBJ N140C\ARENA.C base/arena.c
+A140060.OBJ N140C\ERROR.C base/error.c
+A140061.OBJ N140C\ERRORVAL.C base/errorval.c
+A140062.OBJ N140C\HASHOPS.C base/hashops.c
+A140063.OBJ N140C\LIBC.C base/libc.c
+A140065.OBJ N140C\ITEM.C base/item.c
+A140066.OBJ N140C\UTF8.C base/utf8.c
+A140067.OBJ N140C\LIST.C base/list.c
+A140068.OBJ N140C\HASH.C base/hash.c
+A140069.OBJ N140C\DEVSLOT.C dev/devslot.c
+A140070.OBJ N140C\DEVTOKEN.C dev/devtoken.c
+A140071.OBJ N140C\DEVUTIL.C dev/devutil.c
+A140072.OBJ N140C\CKHELPER.C dev/ckhelper.c
+A140074.OBJ N140C\CERTB29B.C pki/certificate.c
+A140075.OBJ N140C\CRYPC65C.C pki/cryptocontext.c
+A140077.OBJ N140C\TRUSA470.C pki/trustdomain.c
+A140078.OBJ N140C\TDCACHE.C pki/tdcache.c
+A140079.OBJ N140C\CERTBD44.C pki/certdecode.c
+A140080.OBJ N140C\PKISTORE.C pki/pkistore.c
+A140081.OBJ N140C\PKIBASE.C pki/pkibase.c
+A140082.OBJ N140C\PKI3HACK.C pki/pki3hack.c
+A140083.OBJ N140C\ALG1485.C certdb/alg1485.c
+A140084.OBJ N140C\CERTDB.C certdb/certdb.c
+A140085.OBJ N140C\CERTV3.C certdb/certv3.c
+A140086.OBJ N140C\CERTXUTL.C certdb/certxutl.c
+A140087.OBJ N140C\CRL.C certdb/crl.c
+A140088.OBJ N140C\GENNAME.C certdb/genname.c
+A140089.OBJ N140C\STANFF4D.C certdb/stanpcertdb.c
+A140090.OBJ N140C\POLCYXTN.C certdb/polcyxtn.c
+A140091.OBJ N140C\SECNAME.C certdb/secname.c
+A140092.OBJ N140C\XAUTHKID.C certdb/xauthkid.c
+A140093.OBJ N140C\XBSCONST.C certdb/xbsconst.c
+A140094.OBJ N140C\XCONST.C certdb/xconst.c
+A140095.OBJ N140C\CERTHTML.C certhigh/certhtml.c
+A140097.OBJ N140C\CRLV2.C certhigh/crlv2.c
+A140098.OBJ N140C\OCSP.C certhigh/ocsp.c
+A140100.OBJ N140C\CERTHIGH.C certhigh/certhigh.c
+A140101.OBJ N140C\CERTVFY.C certhigh/certvfy.c
+A140102.OBJ N140C\CERT73C4.C certhigh/certvfypkix.c
+A140104.OBJ N140C\XCRLDIST.C certhigh/xcrldist.c
+A140105.OBJ N140C\DEV3HACK.C pk11wrap/dev3hack.c
+A140106.OBJ N140C\PK11AKEY.C pk11wrap/pk11akey.c
+A140107.OBJ N140C\PK11AUTH.C pk11wrap/pk11auth.c
+A140108.OBJ N140C\PK11CERT.C pk11wrap/pk11cert.c
+A140109.OBJ N140C\PK11CXT.C pk11wrap/pk11cxt.c
+A140110.OBJ N140C\PK11ERR.C pk11wrap/pk11err.c
+A140111.OBJ N140C\PK11KEA.C pk11wrap/pk11kea.c
+A140112.OBJ N140C\PK11LIST.C pk11wrap/pk11list.c
+A140113.OBJ N140C\PK11LOAD.C pk11wrap/pk11load.c
+A140114.OBJ N140C\PK11MECH.C pk11wrap/pk11mech.c
+A140116.OBJ N140C\PK11NOBJ.C pk11wrap/pk11nobj.c
+A140117.OBJ N140C\PK11OBJ.C pk11wrap/pk11obj.c
+A140118.OBJ N140C\PK11PARS.C pk11wrap/pk11pars.c
+A140119.OBJ N140C\PK11PBE.C pk11wrap/pk11pbe.c
+A140122.OBJ N140C\PK11SDR.C pk11wrap/pk11sdr.c
+A140123.OBJ N140C\PK11SKEY.C pk11wrap/pk11skey.c
+A140124.OBJ N140C\PK11SLOT.C pk11wrap/pk11slot.c
+A140125.OBJ N140C\PK11UTIL.C pk11wrap/pk11util.c
+A140126.OBJ N140C\SECHASH.C cryptohi/sechash.c
+A140127.OBJ N140C\SECKEY.C cryptohi/seckey.c
+A140128.OBJ N140C\SECSIGN.C cryptohi/secsign.c
+A140129.OBJ N140C\SECVFY.C cryptohi/secvfy.c
+A140130.OBJ N140C\DSAUTIL.C cryptohi/dsautil.c
+A140131.OBJ N140C\NSSINIT.C nss/nssinit.c
+A140132.OBJ N140C\NSSVER.C nss/nssver.c
+
+REMAINING UNRESOLVED HOST REFERENCES (includes runtime and browser NSPR exports, not all are missing on PPC)
+LL_MinInt
+LL_Zero
+PKIX_BuildChain
+PKIX_BuildResult_GetCertChain
+PKIX_BuildResult_GetValidateResult
+PKIX_CertSelector_Create
+PKIX_CertSelector_GetCommonCertSelectorParams
+PKIX_CertSelector_SetCommonCertSelectorParams
+PKIX_ComCertSelParams_Create
+PKIX_ComCertSelParams_SetCertificate
+PKIX_ComCertSelParams_SetKeyUsage
+PKIX_DoAddError
+PKIX_DoReturn
+PKIX_Initialize
+PKIX_List_AppendItem
+PKIX_List_Create
+PKIX_List_GetItem
+PKIX_List_GetLength
+PKIX_List_SetImmutable
+PKIX_PL_Cert_CreateFromCERTCertificate
+PKIX_PL_Cert_GetCERTCertificate
+PKIX_PL_Date_CreateFromPRTime
+PKIX_PL_Date_Create_UTCTime
+PKIX_PL_NssContext_Create
+PKIX_PL_NssContext_Destroy
+PKIX_PL_OID_Create
+PKIX_PL_Object_DecRef
+PKIX_PL_Object_IncRef
+PKIX_PL_Pk11CertStore_Create
+PKIX_ProcessingParams_Create
+PKIX_ProcessingParams_GetTargetCertConstraints
+PKIX_ProcessingParams_SetAnyPolicyInhibited
+PKIX_ProcessingParams_SetCertStores
+PKIX_ProcessingParams_SetDate
+PKIX_ProcessingParams_SetExplicitPolicyRequired
+PKIX_ProcessingParams_SetInitialPolicies
+PKIX_ProcessingParams_SetPolicyMappingInhibited
+PKIX_ProcessingParams_SetQualifyTargetCert
+PKIX_ProcessingParams_SetRevocationChecker
+PKIX_ProcessingParams_SetTargetCertConstraints
+PKIX_ProcessingParams_SetTrustAnchors
+PKIX_ProcessingParams_SetUseAIAForCertFetching
+PKIX_ProcessingParams_SetUseOnlyTrustAnchors
+PKIX_RevocationChecker_Create
+PKIX_RevocationChecker_CreateAndAddMethod
+PKIX_Shutdown
+PKIX_TrustAnchor_CreateWithCert
+PKIX_TrustAnchor_GetTrustedCert
+PKIX_ValidateResult_GetTrustAnchor
+PL_ArenaAllocate
+PL_ArenaGrow
+PL_ArenaRelease
+PL_FinishArenaPool
+PL_FreeArenaPool
+PL_InitArenaPool
+PL_strcasecmp
+PL_strcatn
+PL_strdup
+PL_strlen
+PL_strncasecmp
+PL_strncpyz
+PL_strpbrk
+PORT_LoadLibraryFromOrigin
+PR_Access
+PR_AtomicAdd
+PR_AtomicDecrement
+PR_AtomicIncrement
+PR_AtomicSet
+PR_Calloc
+PR_CeilingLog2
+PR_Close
+PR_Connect
+PR_CreateIOLayerStub
+PR_Delete
+PR_DestroyCondVar
+PR_DestroyLock
+PR_DestroyMonitor
+PR_EnterMonitor
+PR_EnumerateHostEnt
+PR_ErrorInstallTable
+PR_ExitMonitor
+PR_ExplodeTime
+PR_FindSymbol
+PR_FormatTime
+PR_Free
+PR_GMTParameters
+PR_GetCurrentThread
+PR_GetDefaultIOMethods
+PR_GetEnv
+PR_GetError
+PR_GetHostByName
+PR_GetIdentitiesLayer
+PR_GetSocketOption
+PR_GetThreadPrivate
+PR_GetUniqueIdentity
+PR_ImplodeTime
+PR_InitializeNetAddr
+PR_IntervalNow
+PR_IntervalToMicroseconds
+PR_IntervalToMilliseconds
+PR_IntervalToSeconds
+PR_LoadLibrary
+PR_LocalTimeParameters
+PR_Lock
+PR_LogPrint
+PR_Malloc
+PR_MillisecondsToInterval
+PR_NetAddrToString
+PR_NewCondVar
+PR_NewLock
+PR_NewLogModule
+PR_NewMonitor
+PR_NewTCPSocket
+PR_NewThreadPrivateIndex
+PR_NotifyAllCondVar
+PR_NotifyCondVar
+PR_Now
+PR_Poll
+PR_PopIOLayer
+PR_PushIOLayer
+PR_Realloc
+PR_Recv
+PR_Rename
+PR_SecondsToInterval
+PR_SetError
+PR_SetErrorText
+PR_SetThreadPrivate
+PR_Sleep
+PR_StringToNetAddr
+PR_TicksPerSecond
+PR_UnloadLibrary
+PR_Unlock
+PR_WaitCondVar
+PR_Write
+PR_htonl
+PR_smprintf
+PR_smprintf_free
+PR_snprintf
+PR_sprintf_append
+_GLOBAL_OFFSET_TABLE_
+_PR_ImplicitInitialization
+__ctype_b_loc
+__errno_location
+_pr_initialized
+abort
+atoi
+close
+fclose
+fdopen
+fflush
+fgets
+fopen
+fprintf
+fputc
+fputs
+ftell
+fwrite
+getenv
+getpid
+ll_udivmod
+memcmp
+memcpy
+memmove
+memset
+nss_MD_unix_map_default_error
+open
+pkixLog
+pkixLoggersErrors
+pkix_Logger_CheckWithCode
+pkix_pl_Date_CreateFromPRTime
+pkix_pl_NssContext_SetCertUsage
+printf
+putenv
+puts
+qsort
+sem_destroy
+sem_init
+sem_post
+sem_wait
+stdout
+strcat
+strchr
+strcmp
+strcpy
+strlen
+strncat
+strncmp
+strncpy
+strrchr
+strstr
+strtol
+time
+tolower
+toupper
+zeroStdVars
+
+DUPLICATE PROVIDERS TO RESOLVE BEFORE LINK

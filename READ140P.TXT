@@ -1,0 +1,7 @@
+Stage 140P: apply over 140N (140O is not needed).
+NMAKE /F RES140P.MAK > RES140P.LOG 2>&1
+Use a new private random seed and the same environment variables as 140N.
+M7N140P.EXE > LOKI 2>&1
+Trace captures raw NSPR send/receive result and error before NSS maps it.
+Only SD140P.OBJ is newly compiled. No cryptographic or socket behaviour changes intended.
+No target compilation or runtime test performed.

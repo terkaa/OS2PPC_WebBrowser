@@ -1,0 +1,23 @@
+Stage 140A -- NSPR 4.10 layered I/O backport to M7 browser
+Baseline: M7F138D, working NAV138D build and existing OBJs.
+Extract at M7 root. Run NMAKE /F NAV140A.MAK > NAV140A.LOG 2>&1
+Launch M7N140.EXE. Keep M7N138.EXE for fallback.
+Test normal HTTP page loads, repeated Go/Reload and browser shutdown.
+No HTTPS yet; do not use HTTPS to validate this stage.
+New OBJs: PRL140A.OBJ, MCO140A.OBJ. Existing UI OBJ is reused.
+Original NSPR 4.10 prlayer.c backported to old M7 PRIOMethods ABI:
+retain obsolete socket-option slots and omit newer sendfile and
+connectcontinue slots; no changes to PRFileDesc or 64-bit ABI.
+Stable stack head used in original M7 NET/MKCONCT.C outgoing connection.
+Identity cache boundary fix from upstream NSPR 4.10.
+Existing XKTCPSTACK and native thread code unchanged.
+Physical PPC is little-endian; legacy emulated PRInt64 layout deliberately
+unchanged here to preserve binary compatibility with existing OBJs.
+Host tests passed with old and new stack styles, HTTP transfers,
+nonblocking connect, DNS, closure and 80 named identities (new stack test).
+Host socket backend substitutes POSIX TCP for XKTCPSTACK.
+Native HCOPPC compile/link and PM browser runtime not tested.
+Host build of the entire MKCONCT.C blocked by OS/2-specific io.h;
+only a small additive connection allocation change was made there.
+NSS 3.15.2 still needs additional NSPR 4.10 APIs and consistent ABI.
+This is a browser regression build, not a complete NSPR or TLS port.

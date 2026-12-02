@@ -1,0 +1,7 @@
+Stage 138D: native address field, Go, Home, Reload. Apply to 138C.
+NMAKE /F NAV138D.MAK > NAV138D.LOG 2>&1
+M7N138.EXE > LOKI 2>&1
+Existing 138C OBJs are prerequisites; only NUI138D.OBJ is compiled.
+Source: M7 viewer nsBrowserWindow.cpp (toolbar, Return load); M7 DocumentViewerImpl (EndObservingDocument), existing 138C page loader; IBM Warpzilla nsWindow.cpp (native subclassing pattern). Native PM toolbar and lifecycle glue are new adaptations, not verbatim original source.
+Back/Forward, hyperlink navigation, Stop, HTTPS and font changes are NOT included.
+HCOPPC and PowerStack runtime unverified.

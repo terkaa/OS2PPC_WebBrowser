@@ -1,0 +1,43 @@
+M7 stage 47 - original XPCOM base code, static-link smoke test
+=============================================================
+Apply M7XPC47.ZIP over the working M7FULL46 source root, or extract
+M7FULL47.ZIP into a fresh directory. Run:
+
+  NMAKE /F XPCOM.MAK
+  M7XPC
+
+The executable has its own M7XPC.DEF. The makefile reuses M7FIX.MAK
+for the established NSPR object rules and HCOPPC flags. It compiles
+actual C++ files and uses a CPP input when linking. No existing
+NSPR, IPC, driver, test source, or makefile is modified.
+
+Expected:
+  XPCOM nsID PASS
+  XPCOM nsISupports / nsCOMPtr PASS
+  XPCOM NS_QuickSort PASS
+  M7XPC ALL TESTS PASS
+
+Source provenance: XPCOM/MAP.TXT maps DOS 8.3 names to files in the
+original supplied Mozilla M7 archive. Includes are renamed to match.
+NSCOM.H selects ordinary C++ calling convention and no DLL attributes
+for this static OS/2 PPC build, rather than Win32 __stdcall/declspec.
+NSISUP.H contains the include specified by the original nsISupports.idl;
+the interface definition is the original NSISUPUT.H. This is not a
+substitute for a general XPIDL generator.
+
+Original NSPR PRPRF, PRSCANF and PRLONG implement the formatting,
+scanning and portable arithmetic needed by nsID. PRFLOAT.C bridges
+PR_strtod to standard C strtod for PRSCANF. This does not provide
+full original NSPR dtoa semantics, error reporting or other dtoa APIs.
+PRPRF.C adds a host-only va_list selection; native flags are unchanged.
+
+XPHOST.SH uses GCC/G++ on a Linux host and the baseline's HSOCK.C
+transport. It verifies ID parse/format/compare, nsCOMPtr copy and
+reference lifetime, success/failure of virtual QueryInterface and
+sorting. It does NOT verify native PPC calling conventions or full
+XPCOM. The test does not need a network connection or TCPSTACK traffic.
+
+The next stage is the original component manager and IDL-generated
+interfaces. Other original modules still need file/directory support,
+registration, dynamic loading, event queues, and typelib support.
+XPTCall PPC ABI code will require its own verification later.

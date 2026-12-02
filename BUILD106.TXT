@@ -1,0 +1,9 @@
+STAGE 106 - original M7 XPCOM nsVector dependency
+Original sources: xpcom/ds/nsVector.h, plvector.h, plvector.c.
+NSVECTOR.H and PLVECTOR.H keep original implementation.
+Only adjusted include spelling to DOS 8.3.
+NSSMGR.CPP: nsVector.h -> NSVECTOR.H.
+NET106.MAK: adds PLVECT.OBJ to link and missing-only compile rule.
+Run: NMAKE /F NET106.MAK > LINK106.LOG 2>&1
+Do not delete any existing OBJs. NSSMGR.OBJ is the failed compile.
+Stage 106 has not been compiled on HCOPPC.

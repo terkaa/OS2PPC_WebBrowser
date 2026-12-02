@@ -1,0 +1,6 @@
+M7 Stage 103 - fixes loki(10) compiler errors at TEST/NETTEST.CPP lines 231-232.
+Uses original M7 NS_GetGlobalComponentManager and nsIComponentManager::RegisterComponent.
+Only NETTEST.CPP changes. Source is original Mozilla M7 nettest with OS/2 PPC adaptations.
+Keep existing OBJ files; NETTEST.OBJ should recompile from newer source timestamp.
+NMAKE /F NET100.MAK > LINK103.LOG 2>&1
+Not verified with HCOPPC. Successful compilation/linking not claimed.

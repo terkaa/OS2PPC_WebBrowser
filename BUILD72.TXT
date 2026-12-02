@@ -1,0 +1,31 @@
+M7 stage 72 -- original event dispatcher for OS/2 PPC
+=====================================================
+Baseline: user-confirmed M7FULL70(1).ZIP plus Stage 71
+  PLEVENT prerequisites (PPRTHRED.H, XKMON.C, NET71.MAK).
+
+Run in project root:
+  NMAKE /F NET72.MAK
+
+Changes:
+  CORE/PLEVENT.C: correct stale PREventQueue/PR_ProcessPendingEvents
+    reference; decode OS/2 MPARAM pointer with PVOIDFROMMP; do not
+    instantiate PM window/message queue for monitored NSPR queues;
+    preserve failed native-post status rather than overwrite with notify.
+  NET/NSNTH.CPP: use monitored queue on OS/2 PPC and drain with
+    PL_ProcessPendingEvents; use periodic NET_PollSockets and NSPR sleep;
+    do not compile Win32 message loop under XP_OS2; check thread init.
+  NET/NSNTHRD.H: use the existing PLEventQueue type.
+
+IMPORTANT: This is an OBJECT-ONLY build. No native compilation or runtime
+verification was possible in the build environment. The original source
+archive lacks a number of headers and network translation units needed to
+compile NSNTH.CPP and NSSVC.CPP, e.g. nsIEventQueueService.h,
+nsIChromeRegistry.h, nsIServiceManager.h, mkutils.h, netcache.h.
+NMAKE /F NET72.MAK net72src is an opt-in dependency probe ONLY; its
+current HCOPPC compilation is expected to stop on missing headers.
+Original mkgeturl.c / mkhttp.c are present but not yet linked.
+This change deliberately does not modify the proven socket/pipe code.
+
+Do NOT use XP_PC Win32 message pump for the OS/2 PPC worker thread.
+Future steps: restore M7 netlib dependencies and 8.3 include aliases,
+compile NSNTH.OBJ and NSSVC.OBJ, then resolve link dependencies.

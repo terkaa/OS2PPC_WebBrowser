@@ -1,0 +1,19 @@
+STAGE 67: ORIGINAL MOZILLA M7 NETWORK FACTORY (OBJECT-ONLY)
+
+Build: NMAKE /F NET67.MAK
+New: NSNFAC.OBJ from original Mozilla nsNetFactory.cpp.
+
+Actual M7 network service factory is now compilable against the
+existing original Mozilla XPCOM interfaces. Its full implementation
+still requires nsNetlibService, event queues, legacy netlib HTTP,
+preference interfaces, and a runnable component manager.
+This package CANNOT fetch a webpage and does NOT link an HTTP EXE.
+
+Only source-level changes:
+NET/NSNFAC.CPP: maps 4 historical include filenames to DOS 8.3.
+NET/NSSVC.H: forward-declares nsIPref (only pointer in this header),
+              maps three header includes to existing DOS 8.3 names.
+NET/NSNTHRD.H: original nsNetThread.h, with 3 include names mapped.
+
+All previous Stage 66 files not explicitly mentioned are unchanged.
+No changes to NSPR, DEC driver, TCPSTACK, or pipe locking.

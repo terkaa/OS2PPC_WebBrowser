@@ -1,0 +1,27 @@
+Stage 140B - native browser HTTPS transport source candidate
+Baseline: tested M7LE139.EXE and all 139G1 objects.
+No original files overwritten. No standalone executable. Four new objects
+will replace two netlib objects and the main UI object, plus NSS adapter.
+Do NOT compile yet: NSS140.RSP is intentionally absent. The makefile is
+prepared for the completed NSS link, not an executable release.
+NAV140.RSP is a template of existing object inputs, not a complete link.
+Missing: original NSS initialization, PK11/Softoken/FreeBL, trust database,
+certificate verification and secure OS/2 entropy provider; audit additional
+NSPR APIs before linker run. No insecure RNG or certificate bypass added.
+Initial path uses direct TCP (no proxy), TLS 1.2 ECDHE/AES-GCM, explicit
+NSS trust DB via M7_CERTDB, hostname verification, SNI, no session caching.
+Existing old NSPR layer-aware polling in PATCH/XKMDPL.C is retained.
+Existing HTTP state machine reads/writes through SSL_ImportFD layered FD.
+UI accepts https://; 138D1 script disabling remains unchanged.
+Cross-scheme HTTPS downgrade refused; HTTP-to-HTTPS redirects use original
+MK_DO_REDIRECT path. Unsupported/failing HTTPS never sends plaintext HTTP.
+HCOPPC link and target runtime remain untested. NSS 3.15.2 is obsolete;
+controlled test only, not a production browser or sensitive browsing.
+
+Host verification: TLS140.C and MKH140.C pass GCC C89-mode syntax
+checking with 139G1 headers. MKG140.C host check stops at OS/2 io.h.
+PMU140.CPP has not been host-compiled. Host compilation of all 53 existing
+139G NSS/NSPR sources succeeded; nm reports 221 external references
+after subtracting those objects' definitions (includes C runtime and NSPR
+functions already present). NEED140.TXT and MAP140.TXT document the audit.
+No actual PPC objects or linker output available in this environment.

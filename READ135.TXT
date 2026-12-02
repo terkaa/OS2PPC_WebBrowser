@@ -1,0 +1,29 @@
+STAGE 135 - M7 ORIGINAL LAYOUT SPACE MANAGER / VIEW PAINT
+=========================================================
+Extract over compiled Stage 134 (retaining Stage133 and previous objects).
+This package does NOT overwrite existing source/object files.
+
+Required, already compiled:
+  SPACEA0B.OBJ (Stage134 original nsSpaceManager.cpp)
+  PMRGN133.OBJ, NSVIEW.OBJ, NSVM133.OBJ, ... Stage133 objects
+
+Build with MetaWare HCOPPC / MetaWare NMAKE, default target only:
+  NMAKE /F PM135.MAK > PM135.LOG 2>&1
+Then run:
+  M7W135.EXE 2> M7W135.LOG
+
+Expected: native OS/2 M7 PM window, with six horizontal bands generated
+using ORIGINAL M7 nsSpaceManager::GetBandData() and painted through the
+M7 nsViewManager compositor and PM rendering backend. Orange is unavailable
+space (float reservations), blue is available. F/f removes/restores right
+float region and recomputes M7 band geometry. ESC closes. Existing mouse,
+keyboard, resize and GPI clipping paths remain enabled.
+
+This is a REAL layout subroutine linked to a visible executable, NOT the
+HTML parser, DOM, CSS frame tree or text frame. nsIFrame pointers in this
+standalone diagnostic are opaque non-dereferenced region IDs until actual
+M7 frame instances are linked. Do not present this as HTML rendering.
+
+Only NEW object: PMUI135.OBJ; all others are reused. M7W133.EXE and MOZ.EXE
+are preserved. Source/include structure and DOS 8.3 names checked locally;
+no HCOPPC link or PowerStack runtime verification has been performed.

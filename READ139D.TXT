@@ -1,0 +1,49 @@
+Stage 139D: original NSS 3.15.2 TLS engine / OS/2 PPC compilation
+=================================================================
+Baseline: M7F138D.ZIP plus M7FIX138D1.ZIP (HTTP browser).
+Extract this patch over the source tree. No existing files are overwritten.
+139A-C packages are not needed for this compile-only stage.
+
+Build the actual SSL/TLS sources first:
+  NMAKE /F SL139D.MAK > SL139D.LOG 2>&1
+Then the original certificate/ASN.1 utilities:
+  NMAKE /F UT139D.MAK > UT139D.LOG 2>&1
+And the two required NSPR replacement objects:
+  NMAKE /F NS139D.MAK > NS139D.LOG 2>&1
+
+These are default compile targets only. They do not make an EXE or alter
+NAV138D1.MAK or NAV138D1.RSP. Keep all existing OBJs. There are 26 original
+SSL modules, 25 original utility modules, and two replacement NSPR modules.
+See MAP139D.TXT for source provenance and compatibility changes.
+
+NSS_ENABLE_ECC is selected; NO_PKCS11_BYPASS selects normal PKCS#11 crypto.
+Zlib is not enabled. Original unsupported-server-cache branch is selected.
+The unused server acceptread/transmitfile entries reject requests instead
+of forwarding plaintext. Do not treat this client-only build as an SSL server.
+
+Host syntax audit: all 51 NSS source modules passed GCC GNU89 syntax checks
+with M7 headers and implicit declarations/int conversions treated as errors.
+This is not HCOPPC or target verification. Two NSPR replacement sources have
+not been compiled on the target. No SSL library or HTTPS browser is linked.
+
+Remaining blockers for the actual browser link:
+  * Original NSS initialization, PKCS#11 softoken, freebl and certificate
+    trust/database/validation dependencies, including secure entropy.
+  * Full NSPR API and linker symbol audit. Utility secload.c is not yet ported
+    (modern dynamic loader APIs); use a verified static loading path later.
+  * Replace XKONCE.OBJ and PLHASH.OBJ with ON139D.OBJ and PH139D.OBJ only in a
+    future NSS-enabled link, never link both old and new replacements.
+  * Prior 139A-C test executables use TESTPORT.C/PORTC.C; do not link those
+    test adapters into the browser. Real SECPORT.C is now included.
+  * Existing M7 native NSPR flags select IS_BIG_ENDIAN and PRInt64 hi/lo ABI.
+    Prior crypto test flags did not define XK_MD_NATIVE. Resolve physical
+    endianness and ABI before reusing crypto objects or running TLS. Do not
+    globally alter the existing working browser configuration.
+  * Port existing M7 HTTP SSL socket creation with original NSS SSL_ImportFD,
+    TLS version restrictions, SSL_SetURL, certificate/hostname validation,
+    reliable random generation, and SSL-layer cleanup. Keep HTTPS disabled
+    until these are functional. Never bypass certificate checks.
+  * NSS 3.15.2 is obsolete; not a current secure browser TLS stack.
+
+No standalone TLS test executables are included. This package builds actual
+NSS transport and ASN.1 utility code for the future browser link.

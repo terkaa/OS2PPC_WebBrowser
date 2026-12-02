@@ -1,0 +1,7 @@
+Stage 140O: extract over working 140N.
+NMAKE /F RES140O.MAK > RES140O.LOG 2>&1
+Launch M7N140O.EXE from directory containing CERT140 and fresh SEED140.BIN.
+Explicit nonempty environment variables still override the defaults.
+The seed must be secret, fresh, exactly 4096 bytes and is deleted on successful load.
+No changes to certificate verification, TLS algorithms or RNG policy.
+HCOPPC compilation and runtime not tested.

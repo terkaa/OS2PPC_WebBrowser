@@ -1,0 +1,11 @@
+STAGE 110 - Mozilla M7 OS/2 PPC NETSTUB compilation corrections
+
+Corrects all six HCOPPC errors in loki(20261123-052932):
+ - CookieManagement and SingleSignon guarded enum values
+ - XP_CloseDir / XP_ReadDir macros on OS/2
+ - stat(struct stat *) rather than _stat(struct _stat *) on OS/2
+
+Extract M7NET110.ZIP over Stage 109 (with subdirectories).
+Keep all successfully compiled OBJs. NETSTUB.OBJ was the failed target.
+Run: NMAKE /F NET109.MAK > LINK110.LOG 2>&1
+This is a compiler correction, not confirmation of a linked EXE.

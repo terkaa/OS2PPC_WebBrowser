@@ -1,0 +1,34 @@
+M7 Stage 73 -- original Mozilla netlib source dependency boundary
+===============================================================
+BASELINE: M7FULL72.ZIP (user reports NET72.MAK compiles)
+
+CHANGES:
+ NET/NSNTH.CPP: do not initialize Win32 asynchronous DNS on XP_OS2.
+ NET/NSSVC.CPP: do not include windows.h or define Win32 DllMain on XP_OS2.
+ NET73.MAK: explicit targets for individual network-service probes.
+ No modifications to NSPR threading, named-pipe socket control, or PLEVENT.
+
+COMMANDS ON POWERSTACK:
+ NMAKE /F NET73.MAK net73     (same stable object-build chain as stage 72)
+ NMAKE /F NET73.MAK nth73     (FIRST NEW COMPILATION ATTEMPT)
+ NMAKE /F NET73.MAK svc73     (SECOND, only after source/header restoration)
+
+IMPORTANT: NSNTH.OBJ and NSSVC.OBJ are NOT claimed to compile yet.
+The archive does not contain these original M7 dependency headers:
+ NSNTH.CPP: nsIEventQueueService.h (possibly NSEVQS.H),
+ nsIComponentManager.h (possibly NSICMGR.H), nsIStreamListener.h
+ (possibly NSISLIS.H), nsIInputStream.h, nsIRelatedLinks.h,
+ mkutils.h, mkstream.h, cvchunk.h, cvunzip.h, cvplugin.h,
+ fileurl.h, httpurl.h, ftpurl.h, abouturl.h, gophurl.h,
+ remoturl.h, netcache.h, cvactive.h.
+ NSSVC.CPP has additional missing headers: nsITimer.h, nsNetFile.h,
+ nsStubContext.h, prefapi.h, mkprefs.h, cookies.h,
+ nsIChromeRegistry.h.
+ Several apparent header aliases correspond to 8.3 files, but NOT all
+ original interfaces and implementation code are present. Do not invent
+ empty compatibility headers just to force a nominal compile.
+
+NEXT REQUIRED INPUT: HCOPPC error log from `nth73`, plus the original
+Mozilla M7 networking/neckolib source tree containing the listed headers.
+The goal remains executing actual MKGETURL.C and MKHTTP.C, NOT a substitute
+HTTP client. No HTTP fetch executable is delivered by Stage 73.

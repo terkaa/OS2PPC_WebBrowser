@@ -1,0 +1,47 @@
+Stage 137 Fix P - 24 November 2026
+================================
+Purpose
+-------
+Provide original June 1999 M7 nsFileSpec and nsEscape implementations,
+with OS/2 native filesystem operations adapted from historical IBM Warpzilla.
+This is NOT a JS, image, or browser substitute. It does NOT yet complete the HTML link.
+
+New objects
+-----------
+FS137.OBJ   - original M7 nsFileSpec.cpp, adapted only for OS/2 PPC
+ESC137.OBJ  - original M7 nsEscape.cpp
+
+Files
+-----
+P137/FS137.CPP    original M7 nsFileSpec implementation
+P137/FSOS2137.H   M7-compatible OS/2 native platform implementation (included)
+P137/ESC137.CPP   original M7 escape/unescape implementation
+P137/ESC137.H     original M7 escape header with DOS 8.3 include mapping
+P137.MAK          default target builds only FS137.OBJ and ESC137.OBJ
+PM137.MAK         adds two build dependencies and compiler include path
+PM137.RSP         adds two linker inputs (previous 262 retained)
+PM137.DEF         native DOSCALLS imports for new filesystem operations
+
+Installation
+------------
+Extract over the working Stage 137 directory with Fixes A through O already applied.
+Do not delete any existing OBJ files or copy the full package over newer objects.
+
+NMAKE /F P137.MAK > P137.LOG 2>&1
+NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+Status
+------
+Host-side C++98 syntax preflight passed against M7 headers with a test-only OS/2
+header. This does NOT establish HCOPPC compilation, linking, or operation.
+The previous linker log had 56 undefined references after Fix O.
+The expected primary fixes include nsFileSpec methods, nsSimpleCharString and
+ns_file_convert_result. Other missing services remain (JS, images, UI events).
+
+OS/2 notes
+----------
+Uses DosQueryPathInfo, DosCreateDir, DosDelete/Dir, DosMove, DosCopy and
+DosQueryFSInfo. No Windows API or WINSOCK source is introduced.
+The class signatures and nsDirectoryIterator layout remain June 1999 M7.
+No changes to Stage 127 HTTP code or Stage 133 PM/compositor objects.
+All filenames are DOS 8.3. Line endings are CRLF.

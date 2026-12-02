@@ -1,0 +1,9 @@
+STAGE 112 - Mozilla M7 OS/2 PPC
+Base: Stage 111. This is only a platform-guard correction.
+NET\PREFAPI.C: protect the Windows MessageBox/MB_OK use at line 277
+with XP_PC && !XP_OS2; the same guard already appears further
+down in the original M7 source.
+No Javascript declarations or implementations were replaced.
+Only PREFAPI.OBJ is affected. It previously failed compilation.
+Run: NMAKE /F NET109.MAK > LINK112.LOG 2>&1
+Do not delete the other existing OBJ files.

@@ -1,0 +1,9 @@
+STAGE 134 - LPRE134 COMPILER TYPE FIX
+=====================================
+For the current HCOPPC log: two errors at LPRE134.CPP lines 200/203.
+nsIPref::GetColorPrefDWord expects PRInt32* (HDR134/NSIPREF.H).
+Change local colorPref from PRUint32 to PRInt32; the nscolor cast remains.
+Extract this archive over Stage 134 (after the earlier M7FIX134.ZIP).
+NMAKE /F PRES134.MAK > PRES134.LOG 2>&1
+Existing compiled object files remain untouched.
+This patch has not been run with HCOPPC.

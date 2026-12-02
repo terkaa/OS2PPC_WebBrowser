@@ -1,0 +1,26 @@
+LINK114.LOG audit (151 unresolved symbols)
+=========================================
+Verified against original source archive mozilla-source-M7 (1)(1).zip.
+
+58 XP_ and MK_ error/string identifiers in original ALLXPSTR.H (including
+   XP_GetString, which itself is implemented in xp_stub.c):
+   NET/XPSTRID.C and NET/XPSTUB.C added. Counts refer to the Stage 114 log,
+   not to a measured count of symbol resolutions after recompilation.
+8 PC_* password cache functions: original lib/libpwcac/pwcacapi.c added
+   as NET/PWCAC.C. May introduce original DBM dependency (dbopen).
+2 NET_CreateFileEntryInfoStruct / NET_FreeEntryInfoStruct:
+   original network/main/mkfsort.c added as NET/MKFSORT.C.
+26 JS_* direct references from PREFAPI.OBJ:
+   PREFAPI.OBJ removed from the link. This also removes its preference APIs.
+   Reintroduce only when non-JS original preference support is resolved;
+   the M7 libpref implementation relies on SpiderMonkey.
+16 PR_* NSPR file, logging, linking and endian functions:
+   original source is included in ORIG but needs our OS/2 PPC MD layer.
+23 NET_/COOKIE_/pacf_/SSL_ network/cookie/cache/proxy functions:
+   corresponding original sources identified in ORIG (not yet compiled).
+18 other missing XPCOM/runtime/MD symbols:
+   nsXPComInit.cpp included in ORIG; it registers further subsystems.
+
+This is not a declaration that all symbols are now resolved. The default
+build compiles just 4 new genuine original-M7 modules, then attempts link.
+No rebuild of 45 known-good networking OBJs. Response-file link remains.

@@ -1,0 +1,77 @@
+--- M7/pr/src/io/prsocket.c
++++ CORE/PRSOCKET.C
+@@ -253,9 +253,9 @@
+     if (pd->out_flags & PR_POLL_NVAL) {
+         PR_SetError(PR_BAD_DESCRIPTOR_ERROR, 0);
+         return PR_FAILURE;
+     }
+-    if ((pd->out_flags & (PR_POLL_WRITE | PR_POLL_EXCEPT | PR_POLL_ERR)) == 0) {
++    if ((pd->out_flags & (PR_POLL_WRITE | PR_POLL_EXCEPT | PR_POLL_ERR | PR_POLL_HUP)) == 0) {
+         PR_ASSERT(pd->out_flags == 0);
+         PR_SetError(PR_IN_PROGRESS_ERROR, 0);
+         return PR_FAILURE;
+     }
+@@ -301,8 +301,19 @@
+ 
+     PR_ASSERT(pd->out_flags & PR_POLL_WRITE);
+     return PR_SUCCESS;
+ 
++#elif defined(NSPR_XKSOCK) && defined(XP_OS2)
++    {
++        PRInt32 len = sizeof(err);
++        if (_PR_MD_GETSOCKOPT(bottom, SOL_SOCKET, SO_ERROR, (char *)&err, &len)
++                != PR_SUCCESS) return PR_FAILURE;
++        if (err != 0) { _PR_XK_MAP_ERROR(err); return PR_FAILURE; }
++        if (!(pd->out_flags & PR_POLL_WRITE)) {
++            PR_SetError(PR_IO_ERROR, 0); return PR_FAILURE;
++        }
++        return PR_SUCCESS;
++    }
+ #elif defined(XP_OS2)
+ 
+     if (pd->out_flags & PR_POLL_EXCEPT) {
+         int len = sizeof(err);
+--- M7/pr/include/prinet.h
++++ INC/prinet.h
+@@ -38,8 +38,34 @@
+  */
+ 
+ #ifndef prinet_h__
+ #define prinet_h__
++
++/* OS/2 PowerPC uses XKSOCK, not the OS/2 x86 TCP/IP SDK.
++ * Socket constants are for the M7 NSPR machine-dependent layer only.
++ */
++#if defined(XK_MD_NATIVE)
++#include "xksock.h"
++#define AF_INET XKS_AF_INET
++#define SOCK_STREAM XKS_SOCK_STREAM
++#define SOCK_DGRAM 2
++#define IPPROTO_TCP XKS_IPPROTO_TCP
++#define SOL_SOCKET XKS_SOL_SOCKET
++#define SO_ERROR XKS_SO_ERROR
++#define SO_TYPE XKS_SO_TYPE
++#define SO_RCVBUF XKS_SO_RCVBUF
++#define SO_SNDBUF XKS_SO_SNDBUF
++#define TCP_NODELAY XKS_TCP_NODELAY
++#define INADDR_ANY 0U
++#define INADDR_LOOPBACK 0x7f000001U
++#define INADDR_BROADCAST 0xffffffffU
++/* The PowerStack is big-endian. */
++#define htonl(n) (n)
++#define ntohl(n) (n)
++#define htons(n) xks_htons((unsigned short)(n))
++#define ntohs(n) xks_htons((unsigned short)(n))
++struct linger { int l_onoff; int l_linger; };
++#else
+ 
+ #if defined(XP_UNIX) || defined(XP_OS2) || defined(XP_BEOS)
+ 
+ #include <sys/types.h>
+@@ -100,5 +126,6 @@
+ #error Unknown platform
+ 
+ #endif
+ 
++#endif /* !XK_MD_NATIVE */
+ #endif /* prinet_h__ */

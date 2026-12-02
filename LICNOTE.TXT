@@ -1,0 +1,8 @@
+LICENSING AND PROVENANCE
+
+LICENSE and LEGAL are copied unchanged from the supplied original Mozilla M7 source archive. Original notices and historical source maps are preserved. NSSLIC.TXT, NSSCOPY.TXT and NSPRLIC.TXT are retained from the supplied NSS/NSPR source packages. Original Mozilla M7 files commonly carry Netscape Public License 1.0 notices; some later source files have other license terms. Do not replace those notices with a single repository-wide license.
+
+Before public release, the maintainer must verify the redistribution rights and notices of IBM/Warpzilla-derived adaptations and local contributions, and supply any missing notices or change records. The package does not establish an independent rights audit.
+
+Historical Mozilla licensing documents: https://www.mozilla.org/en-US/MPL/historical/
+NPL 1.0: https://www-archive.mozilla.org/mpl/npl-1.0

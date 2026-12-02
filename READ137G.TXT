@@ -1,0 +1,15 @@
+Stage 137 Fix G - HTML map element HCOPPC cast
+
+Failure: EL137\E000013.CPP line 273, error 636: cannot cast away const
+Corrected only: NS_STATIC_CAST(nsIContent*, this) -> (nsIContent*)this
+No changes to layout semantics or earlier stages.
+
+Extract M7FIX137G.ZIP into existing Stage 137 build directory
+and overwrite EL137\E000013.CPP. Then run:
+
+  NMAKE /F EL137.MAK > EL137.LOG 2>&1
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+Only E000013.OBJ should recompile if the other EL137 objects are current.
+Warnings about inline iid vtables are not fatal.
+Host C++98 syntax check passed; HCOPPC compile/link still unverified.

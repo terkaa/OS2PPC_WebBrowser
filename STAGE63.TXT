@@ -1,0 +1,48 @@
+Mozilla M7 Stage 63 -- ORIGINAL HTTP NETWORKING PREREQUISITES
+=============================================================
+
+Starting point: native HCOPPC-compiled Stage 62 (M7FULL62.ZIP).
+
+Two original Mozilla M7 source implementations compiled in this stage:
+  NSSTREAM.OBJ  mozilla/network/module/nsNetStream.cpp
+     nsConnectionInfo, nsNetlibStream, nsBufferedStream,
+     nsAsyncStream, nsBlockingStream.
+  NSHFAC.OBJ   mozilla/network/module/nsHttpURLFactory.cpp
+     nsHttpURLFactory and NS_InitializeHttpURLFactory.
+
+The implementation of the two original modules is retained except:
+  - DOS 8.3 include-name remapping (necessary on target filesystem)
+  - nsNetStream.cpp includes XP_CORE.H instead of the full net.h
+    (uses XP_Bool only) and prevents windows.h inclusion on OS/2
+  - nsHttpURLFactory.cpp removes two unused includes, because
+    nsNetThread.h pulls in unavailable netlib/event machinery and
+    nsIServiceManager.h is used only in a disabled #if 0 block.
+
+Original Mozilla M7 xpcom/io IDL translated to C++ interface declarations:
+  NSIBSTR.H  nsIBaseStream.idl
+  NSIISTR.H  nsIInputStream.idl
+  NSIOSTR.H  nsIOutputStream.idl
+with original interface UUIDs, method signatures and base error values.
+These are interface declarations, NOT replacement stream implementations.
+
+Port of NSHTTP.H and NSINURL.H uses forward declarations where the
+full headers were unnecessary; nsHttpUrl.cpp itself is NOT compiled
+in this stage. The existing networking stack and NSPR socket code is
+unchanged.
+
+Native build:
+  UNZIP -o M7NET63.ZIP
+  NMAKE /F NET63.MAK
+
+Expected outputs: NSSTREAM.OBJ and NSHFAC.OBJ, not an executable.
+Compiling NET63.MAK also uses the established XPCOM.MAK and M7FIX.MAK.
+The host compile of both new source modules passed, including with
+XP_PC and XP_OS2 defined. This is not native HCOPPC verification.
+
+An HTTP fetch through the original Mozilla M7 engine does NOT yet work.
+The URL implementation (nsHttpUrl.cpp), legacy netlib engine (mkhttp.c,
+mkgeturl.c), event machinery, and complete service registration still
+must be compiled and linked. An HTTP client using a custom protocol
+implementation is deliberately NOT included.
+
+DOS 8.3 filenames and case-insensitive uniqueness are enforced.

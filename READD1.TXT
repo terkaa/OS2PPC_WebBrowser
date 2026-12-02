@@ -1,0 +1,38 @@
+Stage 138D1 -- HTTP browser fix (not NSS)
+Base: M7F138D.ZIP / tested existing 138D installation. Not 138E.
+
+Extract over 138D. Keep all existing OBJ files and M7N138.EXE.
+NMAKE /F NAV138D1.MAK > NAV138D1.LOG 2>&1
+Produces M7N138D1.EXE with four replacement OBJs only.
+
+Original M7 sources, already in port:
+ V137/SSNK13V.CPP: nsHTMLContentSink.cpp, ProcessSCRIPTTag.
+ NET/MKUTILS.C: network/main/mkutils.c, NET_URL_Type.
+ NET/MKGETURL.C: network/main/mkgeturl.c, NET_GetURL.
+ NET/MKHT127.C: network/main/mkhttp.c, original 127 HTTP state machine.
+No new browser classes, TLS implementation or replacement parser.
+The PPC guards must be reviewed when enabling real TLS or scripting.
+
+TheOldNet runtime log (loki(20261129-193318)) shows main HTTP body
+80221 bytes received successfully, then a malformed HTTPS script URL
+and parser code 0x804e03f0. NSIPAR98.H defines this as
+NS_ERROR_HTMLPARSER_BLOCK (module 9 + base 0x45, code 1008).
+This is a parser suspension, not itself an exception. The ultimate
+SYS1808 001C instruction/stack has not been identified.
+
+Test 1: M7N138D1.EXE D1TEST.HTM > SCRIPT.LOG 2>&1
+Expect Before script and After script, no SCRIPT EXECUTED, no DNS
+requests for example.invalid and no parser blocking from scripts.
+Test 2: M7N138D1.EXE > HTTP.LOG 2>&1
+Navigate to http://theoldnet.com/ using the address field.
+Expect SCRIPT ignored messages and no http://www.https:.com/ URL.
+Test 3: With a clean TCPSTACK, try http://hobbesgram.org/.
+Expect HTTPS redirect unavailable and normal HTTP error cleanup,
+not a second HTTP connection to a malformed host. If LANIO still
+fills, retain the console output and log; the stack fault is separate.
+Direct HTTPS remains intentionally unsupported.
+External CSS and other non-script resource handling are unchanged.
+
+Verification: source diff, exact response-file substitutions, ZIP
+CRC and DOS 8.3 member names checked. Isolated host URL classifier
+check is not a HCOPPC compile or PowerStack runtime test.

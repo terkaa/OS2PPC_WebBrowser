@@ -1,0 +1,47 @@
+STAGE 57 - ORIGINAL MOZILLA M7 C++ AND NSPR COMPONENTS
+======================================================
+Baseline: M7FULL56, verified on Motorola PowerStack.
+
+This release imports REAL Mozilla M7 source files, not new browser
+features or replacement implementations:
+  mozilla/xpcom/ds/nsDeque.cpp/.h   -> XPCOM/NSDEQUE.CPP/.H
+  mozilla/xpcom/ds/nsBTree.cpp/.h   -> XPCOM/NSBTREE.CPP/.H
+  mozilla/xpcom/ds/nsRBTree.cpp/.h  -> XPCOM/NSRBTREE.CPP/.H
+  mozilla/xpcom/ds/nsCRT.h         -> XPCOM/NSCRT.H
+  mozilla/xpcom/ds/nsArena.cpp/.h  -> XPCOM/NSARENA.CPP/.H
+  mozilla/xpcom/ds/nsIArena.h      -> XPCOM/NSIARENA.H
+  mozilla/nsprpub/lib/ds/plarena.c/.h /plarenas.h
+    -> CORE/PLARENA.C, INC/PLARENA.H, INC/PLARENAS.H
+
+BUILD / RUN ON OS/2 POWERPC
+  NMAKE /F DS.MAK
+  M7DS
+  NMAKE /F ARENA.MAK
+  M7ARE
+
+M7DS tests original deque, binary tree, and red-black tree operations.
+M7ARE tests original nsArena and NSPR PLArena allocations.
+The test harnesses are only verification code. No custom viewer or
+browser-function substitutes are included.
+
+PORTABILITY ADJUSTMENTS IN COPIED SOURCES
+  Header filename spelling adjusted for DOS 8.3 / case-insensitive FS.
+  NSDEQUE.H: add forward declaration of nsDequeIterator (needed for
+    old C++ source compilation).
+  NSIARENA.H: out-of-line GetIID() accessor to avoid HCOPPC inline
+    static-IID warning; definition placed in NSARENA.CPP.
+
+HOST VERIFICATION
+  sh DSHOST.SH
+  sh AREHOST.SH
+  sh HASHOST.SH
+  sh CMHOST.SH
+  sh FHOST.SH
+All passed on the host. The native HCOPPC build has not yet run.
+
+LIMITATIONS
+  The original Mozilla component manager has NOT yet been compiled
+  or substituted for the Stage 54 static registry.
+  XPIDL-generated interface dependencies for supports arrays remain.
+  Existing NSPR, IPC mutex/ACK fix, hash tables and XPCOM component
+  registry remain unmodified.

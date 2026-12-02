@@ -1,0 +1,106 @@
+STAGE 74: ORIGINAL MOZILLA M7 HEADER RECOVERY
+
+Source: user-supplied mozilla-source-M7 archive.
+Baseline: M7FULL73.ZIP. This is a header recovery / dependency build,
+not a confirmed successful HCOPPC build.
+
+Direct CPP build targets:
+ NMAKE /F NET74.MAK nth74
+ NMAKE /F NET74.MAK svc74
+
+Source headers recovered (original path => DOS 8.3 name):
+ mozilla/network/protocol/about/abouturl.h => NET\ABOUTURL.H
+ mozilla/lib/liblayer/include/cl_types.h => NET\CL_TYPES.H
+ mozilla/include/client.h => NET\CLIENT.H
+ mozilla/network/protocol/http/cookies.h => NET\COOKIES.H
+ mozilla/include/ctxtfunc.h => NET\CTXTFUNC.H
+ mozilla/network/cnvts/cvactive.h => NET\CVACTIVE.H
+ mozilla/network/cnvts/cvchunk.h => NET\CVCHUNK.H
+ mozilla/network/cnvts/cvplugin.h => NET\CVPLUGIN.H
+ mozilla/network/cnvts/cvunzip.h => NET\CVUNZIP.H
+ mozilla/include/fe_proto.h => NET\FE_PROTO.H
+ mozilla/network/protocol/file/fileurl.h => NET\FILEURL.H
+ mozilla/network/protocol/ftp/ftpurl.h => NET\FTPURL.H
+ mozilla/include/glhist.h => NET\GLHIST.H
+ mozilla/network/protocol/gopher/gophurl.h => NET\GOPHURL.H
+ mozilla/include/gui.h => NET\GUI.H
+ mozilla/network/protocol/http/httpurl.h => NET\HTTPURL.H
+ mozilla/modules/libimg/public/il_types.h => NET\IL_TYPES.H
+ mozilla/js/src/jscompat.h => NET\JSCOMPAT.H
+ mozilla/js/src/jscpucfg.h => NET\JSCPUCFG.H
+ mozilla/js/src/jslong.h => NET\JSLONG.H
+ mozilla/js/src/jsosdep.h => NET\JSOSDEP.H
+ mozilla/js/src/jsotypes.h => NET\JSOTYPES.H
+ mozilla/js/src/jspubtd.h => NET\JSPUBTD.H
+ mozilla/js/src/jstypes.h => NET\JSTYPES.H
+ mozilla/include/lo_ele.h => NET\LO_ELE.H
+ mozilla/include/merrors.h => NET\MERRORS.H
+ mozilla/include/mime.h => NET\MIME.H
+ mozilla/include/mimeenc.h => NET\MIMEENC.H
+ mozilla/include/mk_cx_fn.h => NET\MK_CX_FN.H
+ mozilla/network/main/mkprefs.h => NET\MKPREFS.H
+ mozilla/network/main/mkselect.h => NET\MKSELECT.H
+ mozilla/network/main/mkstream.h => NET\MKSTREAM.H
+ mozilla/network/main/mkutils.h => NET\MKUTILS.H
+ mozilla/network/cache/netcache.h => NET\NETCACHE.H
+ mozilla/modules/libimg/public/ni_pixmp.h => NET\NI_PIXMP.H
+ mozilla/rdf/chrome/public/nsIChromeRegistry.h => NET\NSICH125.H
+ mozilla/network/module/nsINetFile.h => NET\NSINEA6E.H
+ mozilla/network/module/nsIRelatedLinks.h => NET\NSIRE1E5.H
+ mozilla/xpcom/components/nsIServiceManager.h => NET\NSISE24C.H
+ mozilla/gfx/public/nsITimer.h => NET\NSITIMER.H
+ mozilla/network/module/nsNetFile.h => NET\NSNET62B.H
+ mozilla/network/module/nsStubContext.h => NET\NSSTUE5C.H
+ mozilla/include/platform.h => NET\PLATFORM.H
+ mozilla/modules/libpref/public/prefapi.h => NET\PREFAPI.H
+ mozilla/include/proto.h => NET\PROTO.H
+ mozilla/network/protocol/remote/remoturl.h => NET\REMOTURL.H
+ mozilla/include/shist.h => NET\SHIST.H
+ mozilla/include/structs.h => NET\STRUCTS.H
+ mozilla/include/winfile.h => NET\WINFILE.H
+ mozilla/include/xp.h => NET\XP.H
+ mozilla/include/xp_debug.h => NET\XP_DEBUG.H
+ mozilla/include/xp_file.h => NET\XP_FILE.H
+ mozilla/include/xp_mcom.h => NET\XP_MCOM.H
+ mozilla/include/xp_mem.h => NET\XP_MEM.H
+ mozilla/modules/libutil/public/xp_obs.h => NET\XP_OBS.H
+ mozilla/include/xp_path.h => NET\XP_PATH.H
+ mozilla/lib/liblayer/include/xp_rect.h => NET\XP_RECT.H
+ mozilla/include/xp_str.h => NET\XP_STR.H
+ mozilla/include/xp_trace.h => NET\XP_TRACE.H
+ mozilla/include/xpassert.h => NET\XPASSERT.H
+
+Missing after static include inspection (some may be inactive platform branches):
+ assert.h referenced by mozilla/include/xpassert.h
+ ctype.h referenced by mozilla/network/main/mkutils.h
+ dirent.h referenced by mozilla/include/xp_file.h
+ dos.h referenced by mozilla/include/winfile.h
+ files.h referenced by mozilla/include/xp_file.h
+ heapagnt.h referenced by mozilla/include/xp.h
+ inttypes.h referenced by mozilla/js/src/jsotypes.h
+ jsautocfg.h referenced by mozilla/js/src/jstypes.h
+ malloc.h referenced by mozilla/include/xp_mem.h
+ memory.h referenced by mozilla/include/xp_mcom.h, mozilla/include/xpassert.h
+ model.h referenced by mozilla/js/src/jsotypes.h
+ nsiinputstream.h referenced by NET/NSNTH.CPP
+ shmalloc.h referenced by mozilla/include/xp_mem.h
+ signal.h referenced by mozilla/network/main/mkutils.h
+ stat.h referenced by mozilla/include/winfile.h, mozilla/include/xp_file.h
+ stdarg.h referenced by mozilla/include/xp_trace.h
+ stddef.h referenced by mozilla/js/src/jsosdep.h, mozilla/js/src/jstypes.h
+ stdio.h referenced by mozilla/network/main/mkutils.h
+ stdlib.h referenced by mozilla/include/winfile.h, mozilla/include/xp_mem.h, mozilla/network/main/mkutils.h
+ string.h referenced by mozilla/include/xp_mcom.h, mozilla/include/xp_str.h, mozilla/include/xpassert.h
+ types.h referenced by mozilla/include/winfile.h, mozilla/include/xp_file.h, mozilla/js/src/jsotypes.h
+ unistd.h referenced by mozilla/network/main/mkutils.h
+ unix.h referenced by mozilla/include/xp_file.h
+ windows.h referenced by NET/NSSVC.CPP, mozilla/include/winfile.h
+
+IMPORTANT: nsIInputStream.h is absent from the M7 source ZIP.
+The M7 tree contains nsIInputStream.idl and nsIBaseStream.idl instead.
+Their original definitions are included in NET\NSIINPT.IDL and
+NET\NSIBASE.IDL. Equivalent C++ declarations were transcribed from those M7 IDLs as NET\NSIBASE.H and NET\NSIINPT.H. HCOPPC compilation is not confirmed.
+These are fully defined abstract interfaces, not empty placeholder headers.
+
+Do not treat this archive as a linked or tested networking engine.
+Please use actual HCOPPC output to resolve further dependencies.

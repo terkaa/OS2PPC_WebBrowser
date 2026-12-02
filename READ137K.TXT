@@ -1,0 +1,25 @@
+M7 Stage 137 Fix K - HCOPPC NS_EXPLICIT compatibility
+
+Error observed in loki(20261124-104922):
+  J137\IFST137.CPP -> HDR132\NSFILE06.H line 201
+  27 cascading constructor declaration/overload errors.
+
+Cause:
+  XP_PC causes NS_EXPLICIT to expand to the C++ explicit keyword.
+  HCOPPC R2.6h cannot parse these constructors on OS/2 PPC.
+
+Change:
+  In HDR132\NSFILE06.H, define NS_EXPLICIT as empty if XK_OS2PPC,
+  retaining the original behavior for other platforms. No source code,
+  networking, or PM implementation changes.
+
+Install:
+  Extract M7FIX137K.ZIP over your existing Stage 137 directory.
+  NMAKE /F J137.MAK > J137.LOG 2>&1
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+
+Only IFST137.OBJ was failing at the time of the uploaded log.
+Do not clean previously compiled objects.
+
+Validation: Header macro expansion and ZIP integrity checked locally.
+PowerStack HCOPPC build and LDPPC link not tested here.

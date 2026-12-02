@@ -1,0 +1,47 @@
+M7 Stage 133 - original M7 view compositor / OS2 PowerPC GPI region backend
+November 23, 2026
+
+Install M7UI133.ZIP over your existing, COMPILED Stage 132 directory.
+Do not delete or rebuild the working Stage 127-132 OBJs.
+The original M7 frame/layout source from Stage 132 remains available.
+
+Build with MetaWare HCOPPC and NMAKE (DEFAULT target, no suffix targets):
+  NMAKE /F PM133.MAK > PM133.LOG 2>&1
+Then run:
+  M7W133.EXE 2> M7W133.LOG
+
+SIX new objects:
+  PMRGN133.OBJ  native OS/2 PM GPI nsIRegion (union/intersect/subtract,
+                bounds, rectangles, coordinate operations)
+  PMREN133.OBJ  PM GPI clipping with nsIRenderingContext state save/restore
+  PMWID133.OBJ  recompiled PM widget for the new rendering class size
+  PMDC133.OBJ   recompiled device context for the new rendering class size
+  NSVM133.OBJ   original M7 view manager with native region construction,
+                region-based update guards removed; PM WM_PAINT refresh
+  PMUI133.OBJ   observer and native M7 view compositor test
+
+REUSED OBJs: NSVIEW.OBJ, NSRECT.OBJ, NSTRANS.OBJ, PMFMT131.OBJ,
+NSF131.OBJ, PMAPP130.OBJ, and all working network/XPCOM/NSPR objects.
+M7W132.EXE and MOZ.EXE are NOT changed.
+
+WHAT TO TEST:
+  1. PM133.LOG reports no first compiler or linker errors.
+  2. M7W133.LOG reports native GPI region subtraction (area=6400,
+     for a 100x100 region minus central 60x60) and re-union PASS.
+  3. The M7 compositor draws a dark header and a 360x92 child view
+     within the main window, through the original M7 view manager.
+  4. Resizing/uncovering repaints the views without crashes or artifacts.
+  5. On exit, M7W133.LOG shows original M7 Paint()>0.
+
+A fallback Stage 132 diagnostic drawing path remains if M7 view dispatch
+fails. Use M7W133.LOG to distinguish fallback from real compositor drawing.
+
+NO HTML DOCUMENT YET: this stage enables real nsIRegion/PM GPI clipping
+and original M7 nsViewManager compositing. Actual nsPresShell/frame tree,
+parser/style/linker dependencies are not yet connected to the GUI.
+No JavaScript, images, plugins or new HTML parser have been introduced.
+
+Local syntax checks used a host os2.h declaration stub against the
+unmodified M7 interface headers. This is NOT HCOPPC or PowerStack testing.
+If an error occurs, report the FIRST actual HCOPPC error in PM133.LOG.
+All filenames in the package obey DOS 8.3.

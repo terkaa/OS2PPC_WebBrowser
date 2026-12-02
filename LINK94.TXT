@@ -1,0 +1,15 @@
+STAGE 94 - M7 linker dependency expansion
+
+Run from the M7 build root:
+  NMAKE /F NET94.MAK > LINK94.LOG 2>&1
+
+This retains the 45 working Stage 87 networking object files.
+Ten additional ORIGINAL M7 components supply hash/string and XPCOM routines.
+This is not yet a confirmed executable: the Stage 93 log contains numerous
+missing front-end, preference, and netlib symbols that are not all solved here.
+The new file retains the existing 65-object link and adds missing objects.
+No fake stub functions and no replacement HTTP implementation.
+No full clean rebuild.
+
+Source: actual Stage 92 M7FULL tree, Stage 93 working MetaWare syntax.
+The only newly compiled sources should be the 10 missing objects.

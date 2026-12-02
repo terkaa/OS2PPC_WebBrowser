@@ -1,0 +1,9 @@
+Stage 137AO, apply over AN.
+Original IBM Warpzilla nsRenderingContextOS2.cpp SetupFontAndColor and DrawString, nsGfxFactoryOS2.cpp ExtTextOut/GetTextExtentPoint32 adapted to existing PMRender.
+Original Stage 127 TEST/NTST127.CPP NS_OpenURL synchronous read sequence adapted to existing HTML input buffer. No changes to network stack.
+Default HTTP URL http://www.os2site.com/sw/; HTTPS is not implemented and explicit HTTPS URLs are rejected. Server reachability and redirects not verified. Max response 524287 bytes.
+NMAKE /F PM137.MAK > PM137.LOG 2>&1
+M7W137.EXE SAMPLE.HTM > LOCAL.LOG 2>&1
+M7W137.EXE > HTTP.LOG 2>&1
+Two replacement objects: REN137AO.OBJ and PMUI13O.OBJ. No clean.
+HCOPPC and hardware testing required.

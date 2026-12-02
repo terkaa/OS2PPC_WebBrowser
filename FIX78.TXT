@@ -1,0 +1,14 @@
+M7 Stage 78 - NSIPROT.H include correction
+
+Copy NET\NSIPROT.H over the file in your Stage 77 source tree.
+Correct header path: XPCOM\NSISUP.H
+
+The M7FULL77.ZIP archive already had the corrected NET\NSIPROT.H,
+but the incremental M7NET77.ZIP omitted this file. This patch
+ensures installations upgraded incrementally receive the correction.
+
+Compile the previously failing service object again:
+NMAKE /F NET75.MAK
+
+Only a local include reference was changed; no XPCOM interface
+implementations or other source units were modified.

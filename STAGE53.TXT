@@ -1,0 +1,23 @@
+Stage 53: original Mozilla M7 generic factory and first component header import.
+
+Verified milestone (FACT.MAK):
+ - Original nsGenericFactory.cpp/h, nsIFactory.h and nsIGenericFactory.h.
+ - A simple NSPR-backed factory smoke program M7FACT.CPP.
+ - Out-of-line GetIID() and CID() to avoid HCOPPC per-TU static warnings.
+ - Original nsGenericFactory CreateInstance, QI, refcount, destroy callback.
+ - Test for no-aggregation and unsupported IID.
+ - No modification to any Stage 52 file.
+
+Preliminary source only, NOT built in FACT.MAK:
+ - Original nsComponentManager and service manager sources and interfaces.
+ - Their substantial dependencies (nsHashtable, string, registry, DLL loader,
+   time and PRLog) must be ported before the original manager can link.
+ - These headers are included as reference, not falsely claimed working.
+
+Build:
+   NMAKE /F FACT.MAK
+   M7FACT
+Existing stage 52: NMAKE /F XPCOM.MAK && M7XPC
+
+Run host sanity: sh FHOST.SH
+All filenames are DOS 8.3 and case-insensitively unique.

@@ -1,0 +1,116 @@
+STAGE 75 -- Mozilla M7 original source provenance
+NET/CACHE36B.H <= mozilla/network/cache/nu/public/CacheStubs.h
+NET/CDEFS.H <= mozilla/dbm/include/cdefs.h
+NET/CNETINIT.H <= mozilla/network/client/cnetinit.h
+NET/CSID.H <= mozilla/include/csid.h
+NET/CVCHUNK.C <= mozilla/network/cnvts/cvchunk.c
+NET/CVDISK.H <= mozilla/network/cnvts/cvdisk.h
+NET/CVEXTCON.H <= mozilla/network/cnvts/cvextcon.h
+NET/CVPROXY.H <= mozilla/network/cnvts/cvproxy.h
+NET/CVSIMPLE.C <= mozilla/network/cnvts/cvsimple.c
+NET/CVSIMPLE.H <= mozilla/network/cnvts/cvsimple.h
+NET/CVVIEW.H <= mozilla/network/cnvts/cvview.h
+NET/DUMMY_NC.H <= mozilla/modules/libimg/public/dummy_nc.h
+NET/EDT.H <= mozilla/include/edt.h
+NET/EXTCACHE.H <= mozilla/network/cache/extcache.h
+NET/HTMLDLGS.H <= mozilla/network/protocol/http/htmldlgs.h
+NET/HTTPAUTH.H <= mozilla/network/protocol/http/httpauth.h
+NET/ILIIM39F.H <= mozilla/modules/libimg/public/ilIImageRenderer.h
+NET/ILISYB37.H <= mozilla/modules/libimg/public/ilISystemServices.h
+NET/IL_STRM.H <= mozilla/modules/libimg/public/il_strm.h
+NET/INTL_CSI.H <= mozilla/include/intl_csi.h
+NET/JNI.H <= mozilla/sun-java/stubs/include/jni.h
+NET/JNI_MD.H <= mozilla/sun-java/stubs/include/jni_md.h
+NET/JRI.H <= mozilla/sun-java/stubs/include/jri.h
+NET/JRITYPES.H <= mozilla/sun-java/stubs/include/jritypes.h
+NET/JRI_MD.H <= mozilla/sun-java/stubs/include/jri_md.h
+NET/JSAPI.H <= mozilla/js/src/jsapi.h
+NET/JSCOOKIE.H <= mozilla/include/jscookie.h
+NET/LIBEVENT.H <= mozilla/include/libevent.h
+NET/LIBI18N.H <= mozilla/include/libi18n.h
+NET/LIBIMG.H <= mozilla/modules/libimg/public/libimg.h
+NET/LIBMIME.H <= mozilla/include/libmime.h
+NET/LIBMOCHA.H <= mozilla/include/libmocha.h
+NET/MACBI13F.H <= mozilla/network/main/MacBinSupport.h
+NET/MCOM_DB.H <= mozilla/dbm/include/mcom_db.h
+NET/MKABOOK.H <= mozilla/network/main/mkabook.h
+NET/MKABOUT.C <= mozilla/network/protocol/about/mkabout.c
+NET/MKACCESS.C <= mozilla/network/protocol/http/mkaccess.c
+NET/MKACCESS.H <= mozilla/network/protocol/http/mkaccess.h
+NET/MKAUTOCF.H <= mozilla/network/main/mkautocf.h
+NET/MKCACHE.C <= mozilla/network/cache/mkcache.c
+NET/MKCACHE.H <= mozilla/network/cache/mkcache.h
+NET/MKCERTLD.H <= mozilla/network/protocol/certld/mkcertld.h
+NET/MKCONCT.C <= mozilla/network/main/mkconect.c
+NET/MKEXTCAC.H <= mozilla/network/cache/mkextcac.h
+NET/MKFILE.C <= mozilla/network/protocol/file/mkfile.c
+NET/MKFILE.H <= mozilla/network/protocol/file/mkfile.h
+NET/MKFORMAT.C <= mozilla/network/mimetype/mkformat.c
+NET/MKFORMAT.H <= mozilla/network/mimetype/mkformat.h
+NET/MKFSORT.H <= mozilla/network/main/mkfsort.h
+NET/MKGETURL.C <= mozilla/network/main/mkgeturl.c
+NET/MKHELP.H <= mozilla/network/main/mkhelp.h
+NET/MKHTTP.C <= mozilla/network/protocol/http/mkhttp.c
+NET/MKIMAP4.H <= mozilla/network/protocol/imap4/mkimap4.h
+NET/MKINIT.C <= mozilla/network/main/mkinit.c
+NET/MKLDAP.H <= mozilla/network/main/mkldap.h
+NET/MKMAILBX.H <= mozilla/network/protocol/mailbox/mkmailbx.h
+NET/MKMEMCAC.C <= mozilla/network/cache/mkmemcac.c
+NET/MKMEMCAC.H <= mozilla/network/cache/mkmemcac.h
+NET/MKNEWS.H <= mozilla/network/protocol/nntp/mknews.h
+NET/MKNEWSGR.H <= mozilla/network/protocol/nntp/mknewsgr.h
+NET/MKPADPAC.C <= mozilla/network/main/mkpadpac.c
+NET/MKPADPAC.H <= mozilla/network/main/mkpadpac.h
+NET/MKPARSE.C <= mozilla/network/main/mkparse.c
+NET/MKPARSE.H <= mozilla/network/main/mkparse.h
+NET/MKPOP3.H <= mozilla/network/protocol/pop3/mkpop3.h
+NET/MKSELECT.C <= mozilla/network/main/mkselect.c
+NET/MKSMTP.H <= mozilla/network/protocol/smtp/mksmtp.h
+NET/MKSOCKRW.C <= mozilla/network/main/mksockrw.c
+NET/MKSORT.H <= mozilla/network/main/mksort.h
+NET/MKSTREAM.C <= mozilla/network/main/mkstream.c
+NET/MKTRACE.C <= mozilla/network/main/mktrace.c
+NET/MKUTILS.C <= mozilla/network/main/mkutils.c
+NET/MSGCOM.H <= mozilla/include/msgcom.h
+NET/NETSTDF4.H <= mozilla/network/main/netstream.h
+NET/NETUTILS.H <= mozilla/network/main/netutils.h
+NET/NET_X844.H <= mozilla/network/main/net_xp_file.h
+NET/NGTYPES.H <= mozilla/network/mimetype/ngtypes.h
+NET/NP.H <= mozilla/include/np.h
+NET/NPAPI.H <= mozilla/include/npapi.h
+NET/NSLOCKS.H <= mozilla/include/nslocks.h
+NET/OS2FILE.H <= mozilla/include/os2file.h
+NET/OS2SOCK.H <= mozilla/include/os2sock.h
+NET/PICS.H <= mozilla/include/pics.h
+NET/PPRIO.H <= mozilla/nsprpub/pr/include/private/pprio.h
+NET/PREENC.H <= mozilla/modules/security/freenav/preenc.h
+NET/PREFETCH.H <= mozilla/include/prefetch.h
+NET/PRPRIV.H <= mozilla/nsprpub/pr/include/private/prpriv.h
+NET/PWCACAPI.H <= mozilla/include/pwcacapi.h
+NET/SECCOMON.H <= mozilla/modules/security/freenav/seccomon.h
+NET/SECHASH.H <= mozilla/modules/security/freenav/sechash.h
+NET/SECNAV.H <= mozilla/modules/security/freenav/secnav.h
+NET/SECRNG.H <= mozilla/modules/security/freenav/secrng.h
+NET/SECSTUBN.H <= mozilla/modules/security/freenav/secstubn.h
+NET/SECSTUBS.H <= mozilla/modules/security/freenav/secstubs.h
+NET/SECSTUBT.H <= mozilla/modules/security/freenav/secstubt.h
+NET/SSL.H <= mozilla/modules/security/freenav/ssl.h
+NET/SSLERR.H <= mozilla/modules/security/freenav/sslerr.h
+NET/TIMING.H <= mozilla/include/timing.h
+NET/TXVIEW.H <= mozilla/network/cnvts/txview.h
+NET/XLATE.H <= mozilla/include/xlate.h
+NET/XPGETSTR.H <= mozilla/include/xpgetstr.h
+NET/XPLOCALE.H <= mozilla/include/xplocale.h
+NET/XP_ERROR.H <= mozilla/include/xp_error.h
+NET/XP_HASH.H <= mozilla/include/xp_hash.h
+NET/XP_TIME.H <= mozilla/include/xp_time.h
+NET/_WIN95.H <= mozilla/nsprpub/pr/include/md/_win95.h
+
+UNRESOLVED DIRECT QUOTED INCLUDES (may be in disabled platform branches):
+NET/ILIIM39F.H: nsISupports.h
+NET/ILISYB37.H: nsISupports.h
+NET/MKCONCT.C: progress.h
+NET/MKFILE.C: progress.h
+NET/MKGETURL.C: mkdaturl.h, mkftp.h, mkgopher.h, mkhttp.h, mkmarimb.h, mkmocha.h, mkremote.h, nf.h, progress.h
+NET/MKHTTP.C: progress.h
+NET/MKINIT.C: pa_parse.h

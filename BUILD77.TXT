@@ -1,0 +1,11 @@
+M7 STAGE 77 - OS/2 PPC SpiderMonkey public typedef repair
+
+NSNTH.OBJ compiles JSPUBTD.H, which used x86 _Optlink for
+all XP_OS2 builds. Suppress _Optlink only for XK_OS2PPC.
+Also fix JS_STATIC_DLL_CALLBACK and give JSCPUCFG.H a
+32-bit big-endian PPC configuration instead of Windows x86.
+No other source files or makefile rules changed.
+
+Rebuild: NMAKE /F NET75.MAK
+Delete any failed NSNTH.OBJ first if it exists.
+The object count target remains 45. Compilation unverified.

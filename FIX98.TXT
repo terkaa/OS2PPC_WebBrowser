@@ -1,0 +1,2 @@
+Stage 98: Correct MKStreamWriteReadyFunc return type to unsigned int in TEST\MOZMAIN.C.
+Use NMAKE /F NET96.MAK. Existing OBJ files are retained; MOZMAIN.OBJ must be recompiled.

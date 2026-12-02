@@ -1,0 +1,38 @@
+Stage 137 Fix Z - inspect the crash in CTokenRecycler::RecycleToken
+
+Observed on PowerStack: M7DTD Y25 is the last checkpoint, just before
+  gRecycler->RecycleToken(theToken);
+The exact fault is not yet known. It may occur at the virtual call, when
+reading the token type, when indexing the token cache, during FirstThat,
+or when pushing the token to a cache deque.
+
+This archive replaces ONLY the HTML DTD and original M7 DTD utility OBJ
+implementations with new named objects. It does not change working PM,
+networking, HTML parser, or stage 127/133 binaries.
+
+Extract over your Stage 137 source directory (with Y and prior fixes).
+Then build using ONLY default make targets:
+
+  NMAKE /F Z137.MAK > Z137.LOG 2>&1
+  NMAKE /F PM137.MAK > PM137.LOG 2>&1
+  M7W137.EXE SAMPLE.HTM 2> M7W137.LOG
+
+PM137.RSP has TDTD13Z.OBJ and DTD13Z.OBJ instead of TDTD13Y.OBJ
+and DTD137.OBJ. These replacements must NOT be linked together with the
+old versions: they define the same CNavDTD and CTokenRecycler methods.
+
+Expected checkpoints:
+  M7DTD Z25 = immediately before recycler call
+  M7REC Z01 = recycler method entered; Z02 = about to get token type
+  M7REC Z03 = token type value; Z04 = cache pointer
+  M7REC Z05/Z06 = before/after FirstThat
+  M7REC Z07/Z08 = before/after Push
+  M7DTD Z26 = returned from recycler
+
+ZERR detects invalid token-type index or null cache without dereferencing
+it. ZWARN detects attempted double insertion and avoids duplicate ownership.
+These exceptional guards are for diagnosis; do not consider parsing proven
+if ZERR or ZWARN appears. For valid tokens, the original cache behavior is
+preserved. Share the last M7REC Z## or M7DTD Z## lines before SYS1808.
+
+Source/package checked locally but not compiled/tested with HCOPPC.

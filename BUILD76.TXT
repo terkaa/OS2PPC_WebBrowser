@@ -1,0 +1,6 @@
+STAGE 76: Fix duplicate XPCOM stream interfaces in Stage 75.
+NET/NSIBASE.H delegates to XPCOM/NSIBSTR.H.
+NET/NSIINPT.H delegates to XPCOM/NSIISTR.H.
+Do not add a second nsIBaseStream or nsIInputStream class.
+Use: NMAKE /F NET75.MAK
+HCOPPC compilation and PowerStack operation untested.

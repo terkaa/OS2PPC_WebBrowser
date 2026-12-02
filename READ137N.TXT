@@ -1,0 +1,9 @@
+AN: Native font selection adaptation from IBM nsFontMetricsOS2.cpp
+(getMetrics, RealizeFont, SelectIntoPS), nsRenderingContextOS2.cpp
+(SetupFontAndColor), and os2pref.js western generic family defaults.
+Use AM baseline; corrected AL HTML.CSS included.
+Outline font selection, requested size, synthesized bold/italic, native widths.
+Fallback to installed raster fonts or default PM font when selection fails.
+Not a complete port of font cache, Unicode fallback, or spacing arrays.
+DC rebuilt because PMFontMetrics object size changed.
+NMAKE /F PM137.MAK. Three new objects. Not HCOPPC tested.

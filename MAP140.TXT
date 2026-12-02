@@ -1,0 +1,123 @@
+Candidate original NSS source locations (source-level search).
+Includes possible call sites as well as definitions; not a closed linker set.
+
+CERT_CacheOCSPResponseFromSideChannel : certhigh/ocsp.c, ssl/sslauth.c
+CERT_CertChainFromCert : certhigh/certhigh.c, ssl/sslsecur.c
+CERT_CheckCertValidTimes : certdb/certdb.c, certdb/stanpcertdb.c
+CERT_DestroyCertificate : certdb/certdb.c, certdb/certv3.c, certdb/crl.c, certdb/stanpcertdb.c, certhigh/certhigh.c, certhigh/certreq.c, certhigh/certvfy.c, certhigh/certvfypkix.c, certhigh/ocsp.c, crmf/cmmfrec.c, crmf/cmmfresp.c, crmf/respcmn.c, cryptohi/seckey.c, jar/jar.c, jar/jarver.c, libpkix/pkix/top/pkix_validate.c, libpkix/pkix_pl_nss/module/pkix_pl_pk11certstore.c, libpkix/pkix_pl_nss/pki/pkix_pl_cert.c, libpkix/pkix_pl_nss/pki/pkix_pl_ocspresponse.c, pk11wrap/pk11akey.c, pk11wrap/pk11cert.c, pk11wrap/pk11merge.c, pk11wrap/pk11nobj.c, pkcs12/p12d.c, pkcs12/p12e.c, pkcs12/p12exp.c, pkcs7/p7common.c, pkcs7/p7create.c, pki/pki3hack.c, pki/pkibase.c, smime/cmspubkey.c, smime/cmsrecinfo.c, smime/cmsreclist.c, smime/cmssigdata.c, smime/cmssiginfo.c, ssl/authcert.c, ssl/cmpcert.c, ssl/ssl3con.c, ssl/ssl3ext.c, ssl/sslcon.c, ssl/sslnonce.c, ssl/sslsecur.c, ssl/sslsock.c
+CERT_DestroyCertificateList : certhigh/certhigh.c, pkcs12/p12e.c, pkcs7/p7common.c, pkcs7/p7create.c, smime/cmssigdata.c, smime/cmssiginfo.c, ssl/ssl3con.c, ssl/sslsecur.c, ssl/sslsock.c
+CERT_DistNamesFromCertList : certhigh/certhigh.c
+CERT_DupCertList : certhigh/certhigh.c
+CERT_DupCertificate : certdb/certdb.c, certhigh/certvfypkix.c, libpkix/pkix_pl_nss/pki/pkix_pl_ocspresponse.c, pk11wrap/pk11cert.c, ssl/ssl3con.c, ssl/sslauth.c
+CERT_DupDistNames : certhigh/certhigh.c
+CERT_ExtractPublicKey : cryptohi/seckey.c
+CERT_FindCertByName : certdb/stanpcertdb.c
+CERT_FindUserCertByUsage : certhigh/certhigh.c
+CERT_FreeDistNames : certhigh/certhigh.c, ssl/sslsecur.c, ssl/sslsock.c
+CERT_FreeNicknames : certhigh/certhigh.c, ssl/authcert.c
+CERT_GetCertNicknames : certhigh/certhigh.c
+CERT_GetDefaultCertDB : certdb/certdb.c, jar/jarver.c
+CERT_GetSSLCACerts : certhigh/certhigh.c
+CERT_NameToAscii : certdb/alg1485.c
+CERT_NewTempCertificate : certdb/stanpcertdb.c, crmf/cmmfrec.c, crmf/respcmn.c
+CERT_VerifyCert : certhigh/certvfy.c
+CERT_VerifyCertName : certdb/certdb.c, ssl/sslnonce.c
+DSAU_DecodeDerSig : cryptohi/dsautil.c
+DSAU_EncodeDerSigWithLen : cryptohi/dsautil.c
+HASH_GetHashObject : cryptohi/sechash.c
+HASH_ResultLenByOidTag : cryptohi/sechash.c
+NSS_RegisterShutdown : nss/nssinit.c
+NSS_VersionCheck : nss/nssinit.c, smime/smimeutil.c, ssl/sslcon.c
+PK11_CipherOp : pk11wrap/pk11cxt.c
+PK11_CopyTokenPrivKeyToSessionPrivKey : pk11wrap/pk11akey.c
+PK11_CreateContextBySymKey : pk11wrap/pk11cxt.c
+PK11_CreateDigestContext : pk11wrap/pk11cxt.c
+PK11_Decrypt : pk11wrap/pk11obj.c
+PK11_Derive : pk11wrap/pk11skey.c
+PK11_DeriveWithFlags : pk11wrap/pk11skey.c
+PK11_DestroyContext : jar/jarsign.c, pk11wrap/pk11akey.c, pk11wrap/pk11cxt.c, pk11wrap/pk11merge.c, pkcs12/p12d.c, pkcs12/p12e.c, pkcs12/p12local.c, pkcs7/p7common.c, ssl/ssl3con.c, ssl/ssl3ext.c, ssl/sslcon.c
+PK11_DigestBegin : jar/jarsign.c, pk11wrap/pk11cxt.c
+PK11_DigestFinal : jar/jarsign.c, pk11wrap/pk11cxt.c
+PK11_DigestKey : pk11wrap/pk11cxt.c
+PK11_DigestOp : jar/jarsign.c, pk11wrap/pk11cxt.c, pkcs12/p12e.c
+PK11_Encrypt : pk11wrap/pk11obj.c
+PK11_ExtractKeyValue : pk11wrap/pk11pbe.c, pk11wrap/pk11skey.c
+PK11_Finalize : pk11wrap/pk11cxt.c, pk11wrap/pk11merge.c, pk11wrap/pk11sdr.c, ssl/ssl3ext.c
+PK11_FindKeyByAnyCert : pk11wrap/pk11cert.c
+PK11_FreeSlot : certdb/crl.c, certdb/stanpcertdb.c, certhigh/certhigh.c, crmf/cmmfchal.c, cryptohi/seckey.c, dev/devtoken.c, pk11wrap/pk11akey.c, pk11wrap/pk11auth.c, pk11wrap/pk11cert.c, pk11wrap/pk11cxt.c, pk11wrap/pk11kea.c, pk11wrap/pk11load.c, pk11wrap/pk11mech.c, pk11wrap/pk11nobj.c, pk11wrap/pk11obj.c, pk11wrap/pk11pbe.c, pk11wrap/pk11pqg.c, pk11wrap/pk11skey.c, pk11wrap/pk11slot.c, pk11wrap/pk11util.c, pkcs12/p12d.c, pkcs12/p12e.c, pkcs12/p12exp.c, pkcs7/p7common.c, pkcs7/p7decode.c, pkcs7/p7encode.c, pkcs7/p7local.c, pki/pki3hack.c, smime/cmscipher.c, smime/cmsenvdata.c, smime/cmsreclist.c, ssl/derive.c, ssl/ssl3con.c, ssl/ssl3ecc.c, ssl/sslcon.c, ssl/sslsecur.c, ssl/sslsnce.c
+PK11_FreeSymKey : crmf/cmmfchal.c, crmf/crmfcont.c, pk11wrap/pk11akey.c, pk11wrap/pk11cxt.c, pk11wrap/pk11kea.c, pk11wrap/pk11mech.c, pk11wrap/pk11merge.c, pk11wrap/pk11obj.c, pk11wrap/pk11pbe.c, pk11wrap/pk11sdr.c, pk11wrap/pk11skey.c, pkcs12/p12d.c, pkcs12/p12e.c, pkcs7/p7common.c, pkcs7/p7decode.c, smime/cmscinfo.c, smime/cmsencdata.c, smime/cmsenvdata.c, smime/cmspubkey.c, ssl/derive.c, ssl/ssl3con.c, ssl/ssl3ecc.c, ssl/ssl3ext.c, ssl/sslsnce.c
+PK11_GenerateRandom : pk11wrap/pk11slot.c, pkcs12/p12local.c, ssl/ssl3con.c, ssl/sslcon.c
+PK11_GetBestKeyLength : pk11wrap/pk11slot.c
+PK11_GetBestSlot : pk11wrap/pk11slot.c
+PK11_GetBestSlotMultiple : pk11wrap/pk11slot.c
+PK11_GetBestSlotWithAttributes : pk11wrap/pk11slot.c, ssl/ssl3ecc.c
+PK11_GetBestWrapMechanism : pk11wrap/pk11mech.c
+PK11_GetCurrentWrapIndex : pk11wrap/pk11slot.c, ssl/ssl3con.c
+PK11_GetInternalSlot : pk11wrap/pk11slot.c
+PK11_GetKeyData : pk11wrap/pk11skey.c, ssl/ssl3con.c
+PK11_GetMechanism : pk11wrap/pk11skey.c
+PK11_GetModuleID : pk11wrap/pk11slot.c
+PK11_GetPrivateModulusLen : pk11wrap/pk11akey.c
+PK11_GetSlotFromKey : pk11wrap/pk11skey.c
+PK11_GetSlotFromPrivateKey : pk11wrap/pk11akey.c
+PK11_GetSlotID : pk11wrap/pk11slot.c
+PK11_GetSlotSeries : pk11wrap/pk11cert.c, pk11wrap/pk11slot.c, ssl/ssl3con.c
+PK11_GetWrapKey : pk11wrap/pk11skey.c
+PK11_HashBuf : pk11wrap/pk11cxt.c, pk11wrap/pk11nobj.c
+PK11_IVFromParam : pk11wrap/pk11mech.c
+PK11_ImportSymKey : pk11wrap/pk11skey.c, ssl/ssl3con.c
+PK11_IsLoggedIn : pk11wrap/dev3hack.c, pk11wrap/pk11auth.c
+PK11_IsPresent : pk11wrap/pk11slot.c
+PK11_KeyGen : pk11wrap/pk11skey.c
+PK11_MapSignKeyType : pk11wrap/pk11mech.c
+PK11_NeedLogin : pk11wrap/pk11slot.c
+PK11_ParamFromIV : pk11wrap/pk11mech.c
+PK11_PubDecryptRaw : pk11wrap/pk11obj.c
+PK11_PubDerive : pk11wrap/pk11skey.c
+PK11_PubDeriveWithKDF : pk11wrap/pk11skey.c
+PK11_PubEncryptRaw : pk11wrap/pk11obj.c
+PK11_PubUnwrapSymKey : pk11wrap/pk11skey.c, smime/cmspubkey.c, ssl/ssl3con.c
+PK11_PubWrapSymKey : pk11wrap/pk11skey.c
+PK11_ReferenceSlot : pk11wrap/pk11cxt.c, pk11wrap/pk11obj.c, pk11wrap/pk11skey.c, pk11wrap/pk11slot.c, pk11wrap/pk11util.c
+PK11_ReferenceSymKey : pk11wrap/pk11cxt.c, pk11wrap/pk11skey.c, smime/cmscinfo.c
+PK11_RestoreContext : pk11wrap/pk11cxt.c
+PK11_SaveContextAlloc : pk11wrap/pk11cxt.c
+PK11_SetWrapKey : pk11wrap/pk11skey.c, ssl/ssl3con.c
+PK11_Sign : pk11wrap/pk11obj.c
+PK11_SignWithSymKey : pk11wrap/pk11obj.c
+PK11_SignatureLen : pk11wrap/pk11obj.c
+PK11_SymKeyFromHandle : pk11wrap/pk11skey.c, ssl/ssl3con.c
+PK11_TokenExists : pk11wrap/pk11slot.c, ssl/ssl3con.c
+PK11_UnwrapSymKey : pk11wrap/pk11skey.c
+PK11_UnwrapSymKeyWithFlags : pk11wrap/pk11skey.c, ssl/ssl3con.c
+PK11_Verify : pk11wrap/pk11obj.c
+PK11_VerifyKeyOK : pk11wrap/pk11skey.c
+PK11_WrapSymKey : pk11wrap/pk11skey.c
+SECKEY_CacheStaticFlags : cryptohi/seckey.c, ssl/sslsecur.c
+SECKEY_CopyPrivateKey : cryptohi/seckey.c
+SECKEY_CreateDHPrivateKey : cryptohi/seckey.c
+SECKEY_CreateECPrivateKey : cryptohi/seckey.c
+SECKEY_CreateRSAPrivateKey : cryptohi/seckey.c
+SECKEY_DestroyPrivateKey : certhigh/ocspsig.c, cryptohi/seckey.c, pk11wrap/pk11akey.c, pk11wrap/pk11merge.c, pk11wrap/pk11obj.c, pkcs12/p12d.c, pkcs7/p7decode.c, pkcs7/p7encode.c, smime/cmspubkey.c, smime/cmsrecinfo.c, smime/cmsreclist.c, smime/cmssiginfo.c, ssl/derive.c, ssl/ssl3con.c, ssl/ssl3ecc.c, ssl/sslcon.c, ssl/sslsecur.c
+SECKEY_DestroyPublicKey : certhigh/certvfy.c, certhigh/ocsp.c, crmf/cmmfrec.c, crmf/crmfcont.c, cryptohi/seckey.c, cryptohi/secvfy.c, libpkix/pkix_pl_nss/pki/pkix_pl_cert.c, libpkix/pkix_pl_nss/pki/pkix_pl_crl.c, pk11wrap/pk11akey.c, pk11wrap/pk11cert.c, pk11wrap/pk11merge.c, pkcs12/p12d.c, pkcs7/p7decode.c, pkcs7/p7encode.c, pkcs7/secmime.c, smime/cmspubkey.c, smime/cmsrecinfo.c, smime/cmssiginfo.c, smime/smimeutil.c, ssl/derive.c, ssl/ssl3con.c, ssl/ssl3ecc.c, ssl/sslcon.c, ssl/sslsecur.c
+SECKEY_PublicKeyStrength : cryptohi/seckey.c
+SECKEY_PublicKeyStrengthInBits : cryptohi/seckey.c, ssl/ssl3con.c
+SECKEY_SignatureLen : cryptohi/seckey.c
+SECKEY_UpdateCertPQG : certdb/certdb.c, cryptohi/seckey.c, ssl/ssl3con.c
+SECMOD_LookupSlot : pk11wrap/pk11util.c
+SGN_Begin : cryptohi/secsign.c
+SGN_DestroyContext : cryptohi/secsign.c, ssl/sslcon.c
+SGN_Digest : cryptohi/secsign.c
+SGN_End : cryptohi/secsign.c
+SGN_NewContext : cryptohi/secsign.c
+SGN_Update : cryptohi/secsign.c
+VFY_Begin : cryptohi/secvfy.c
+VFY_CreateContext : cryptohi/secvfy.c
+VFY_DestroyContext : cryptohi/secvfy.c, ssl/sslcon.c
+VFY_End : cryptohi/secvfy.c
+VFY_Update : cryptohi/secvfy.c
+VFY_VerifyDigestDirect : cryptohi/secvfy.c, smime/cmssiginfo.c
+__PK11_CreateContextByRawKey : pk11wrap/pk11cxt.c
+ssl_GetSessionTicketKeysPKCS11 : ssl/sslsnce.c
+NSS_Init : nss/nssinit.c
+NSS_IsInitialized : nss/nssinit.c

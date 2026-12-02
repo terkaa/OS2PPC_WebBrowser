@@ -1,0 +1,25 @@
+Stage 137 Fix Y — trace SYS1808 inside original CNavDTD::BuildModel
+
+The last confirmed PowerStack trace is M7PARS X29, before the DTD BuildModel call.
+Tokenize() returned success and the per-document HTML DTD was created. The
+crash might occur at sink AddRef, recycler lookup, PopToken, token dispatch
+or during HTML element processing. None has been proven yet.
+
+This patch replaces TDTD137.OBJ with TDTD13Y.OBJ using the original M7
+CNavDTD implementation plus numbered diagnostic checkpoints. It does NOT
+change HTML parsing behavior except for returning an error on a null
+content sink or null recycler instead of dereferencing them. The working
+M7 Stage 127 networking, PM widget, original parser and content sink are kept.
+
+Extract over the current compiled Stage 137 tree with Fix X already in place.
+Preserve working objects and executables. Run default targets only:
+
+NMAKE /F Y137.MAK > Y137.LOG 2>&1
+NMAKE /F PM137.MAK > PM137.LOG 2>&1
+M7W137.EXE SAMPLE.HTM 2> M7W137.LOG
+
+Send the last M7DTD Y## line and the subsequent exception.
+Y01-Y14 trace DTD BuildModel and token queue; Y20-Y26 trace HandleToken;
+Y30-Y31 trace token dispatch; Y40-Y44 trace StartToken processing.
+Only the new TDTD13Y.OBJ should compile. This archive has not been
+compiled with HCOPPC or tested on PowerStack.

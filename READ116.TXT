@@ -1,0 +1,24 @@
+M7 OS/2 PPC STAGE 116 - original M7 password-cache include fix
+================================================================
+Apply M7NET116.ZIP on Stage 115 (or use M7FULL116.ZIP).
+NMAKE /F NET116.MAK > LINK116.LOG 2>&1
+
+Latest HCOPPC log stopped at NET/PWCAC.C with 7 errors.
+Root cause: NET/NET.H intentionally forward-declares "DB" on OS/2 PPC,
+but the original M7 password-cache implementation needs full DB, DBT,
+DBTYPE and HASHINFO definitions to compile.  All are in the original
+NET/MCOM_DB.H, which was already included in Stage 115 packages.
+PWCAC.C now includes that header for XK_OS2PPC, preserving other ports.
+No substitute interfaces, no new password-cache implementation.
+
+Only PWCAC.OBJ is changed and has an explicit source/header dependency.
+Do NOT delete any other OBJs.  Existing 45 networking objects are reused.
+All source filenames and makefile names obey DOS 8.3.
+
+KNOWN NEXT BOUNDARY: Original PWCAC uses dbopen() and the DBM backend.
+The original M7 DBM source is in mozilla/dbm/src/; if the resulting
+link reports unresolved DBM symbols, we must port/link those genuine
+modules or exclude persistent-password handling from this HTTP-only
+configuration.  This package does not pretend that DBM is linked.
+
+This change has been inspected and packaged but not compiled with HCOPPC.

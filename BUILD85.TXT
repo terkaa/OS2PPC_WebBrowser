@@ -1,0 +1,7 @@
+Stage 85: fix MKGETURL.C headless HTTP compilation.
+EVENT_XFER_DONE is defined in LIBEVENT.H, included only under MOZILLA_CLIENT.
+Guard ET_SendLoadEvent under MOZILLA_CLIENT.
+Keep FE_AllConnectionsComplete unchanged.
+Extract over Stage 84 then NMAKE /F NET75.MAK > BUILD.LOG 2>&1
+No clean rebuild; only MKGETURL.OBJ must be recompiled.
+Not verified with HCOPPC.

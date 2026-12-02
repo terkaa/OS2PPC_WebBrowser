@@ -1,0 +1,15 @@
+Stage 137AH, extract over AG.
+Original source: IBMWebBrowserSource.zip / mozilla/layout/html/document/src/html.css
+HTML.CSS is identical byte-for-byte to IBM original, from IWBSource(1).zip.
+M7 source: S137/SPR137.CPP DocumentViewerImpl::CreateStyleSet,
+HTML134/CSSLO7FF.CPP CSSLoaderImpl::DidLoadStyle, existing CSS parser.
+Only existing local startup adapted for file input. Original renderer unchanged
+except GpiQueryClipBox diagnostics from IBM nsRenderingContextOS2::GetClipRect.
+No new browser classes, parser, or drawing algorithms.
+NMAKE /F PM137.MAK > PM137.LOG 2>&1
+M7W137.EXE SAMPLE.HTM > LOKI 2>&1
+Run from directory containing HTML.CSS. Expected new objects PMUI13H.OBJ and
+REN137AH.OBJ, provided other AG objects are up to date.
+Check AH UA rule count and AH GPI clipbox values. IBM CSS is from 2000, not
+exact M7 June 1999, so CSS rule compatibility is not guaranteed.
+No HCOPPC compile or hardware runtime test performed.

@@ -1,0 +1,16 @@
+STAGE82: Exclude NPAPI from OS/2 PowerPC HTTP build.
+
+Observed error: NPAPI.H, unexpected end of file with #if.
+The packaged Stage81 NET/NPAPI.H has 575 lines and balanced
+preprocessor conditionals, so that error is not reproduced
+from the original archive.
+
+MKGETURL.C included NP.H twice. Both includes and the
+three NPL_* plugin calls are excluded on XK_OS2PPC.
+Other platforms retain original behavior. No plugin stubs.
+
+Extract M7NET82.ZIP over Stage81; then:
+  NMAKE /F NET75.MAK > BUILD.LOG 2>&1
+
+Check that XK_OS2PPC is defined by your NET75 build flags.
+No change to NSPR, XPCOM, or prior built OBJ files.

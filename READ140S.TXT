@@ -1,0 +1,9 @@
+Stage 140S - incremental over proven 140R
+NMAKE /F RES140S.MAK creates M7N140S.EXE (three new OBJs).
+Keep TCP49 and 140R unchanged. Supply fresh SEED140.BIN and existing CERT140.
+The primordial NSPR thread now returns its permanent record without taking
+and releasing the registry mutex. Worker threads still use the registry.
+Certificate import and verification timings report the actual internal
+operations. No certificate, trust, name, CRL or signature checks removed.
+Compare the overall 140R IMPORT and 140Q AUTH times with LOKI4.
+No claim of a completed TLS handshake or speedup before PPC testing.

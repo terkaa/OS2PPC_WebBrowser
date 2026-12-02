@@ -1,0 +1,53 @@
+M7N144 - Mozilla M7 / OS/2 PPC, static GIF support
+==================================================
+Base: Stage 143, confirmed working by the user. Extract over that tree.
+Keep existing objects and executables. No global clean.
+
+Build: NMAKE /F RES144.MAK > LOKI144 2>&1
+Run:   M7N144.EXE
+Do not enable verbose logging for HTTPS on the PowerStack.
+
+Exactly four new OBJ filenames (two additional, two replacements):
+ GIF144.OBJ   - original M7 GIF87a/GIF89a state machine and LZW decoder
+ GIFDC144.OBJ - static decoder factory, adapted from the working PNG factory
+ ILIF144.OBJ  - allow GIF and attach original ImageLib container
+ PMIMG144.OBJ - register original M7 GIF component CID (bitmap code unchanged)
+The response file has 566 objects, plus existing PM142.OBJ on the command line.
+No changes to JPEG/PNG libraries, TLS, NSPR, NSS, TCPSTACK or native rendering.
+The old stage 143 source/OBJ files are preserved. No new DLLs.
+
+GIF source is from Mozilla M7 modules/libimg/gifcom/gif.cpp and gif.h;
+GIFCID.H is the original nsGIFDecoder.h. The adapted factory uses the original
+M7 nsIImgDecoder interface and CID. The generic M7 ImgDCallbk is reused.
+The original state machine and LZW dictionary code are retained, with bounds
+checks and a fixed 768-byte gather buffer. Palette indices are expanded to RGB
+before passing scanlines to ImageLib. No native alpha mask is requested.
+Transparent pixels and uncovered logical-screen areas are flattened against
+the requested background colour, or white if none was requested. GIF animation
+and looping extensions are ignored: only the first complete frame is decoded.
+Remaining animation bytes may still be downloaded by the existing stream.
+Limits: 4096 pixels per dimension; 4194304 pixels total; 16 MiB input before
+first frame completion. The existing destination bitmap limit is unchanged.
+Malformed first-frame data is rejected in tested cases; trailing animation
+content is not validated. This is not a security audit of the historical code.
+
+Serve GIFTST/INDEX.HTM via local HTTP. The test includes a static GIF,
+interlaced GIF, transparent GIF, animated GIF (first frame only), JPEG and PNG.
+The static/interlaced GIF should show all four coloured rectangles and the
+black bottom stripe. Existing image clipping issues are not addressed here.
+
+Host verification: actual M7 headers used for GCC C++98 syntax checks of
+GIF144.CPP, GIFDC144.CPP and ILIF144.CPP (host-only case aliases and removal of
+conflicting strcasestr declaration). The host mock of nsIImgDCallbk and original
+M7 structures was linked with GIF144.CPP and undefined-behaviour sanitizer.
+60 first-frame decoder runs passed (20 GIF fixtures, 3 input chunk sizes),
+including global/local palette, transparency, interlace, frame offsets,
+small images, large image, GIF animation and the four included test GIFs.
+All decoded RGB pixels matched reference outputs. Six malformed inputs
+were rejected (bad signature, truncation, missing frame, oversized and zero
+width, invalid LZW code size). Native PM, HCOPPC, actual remote image fetching
+and browser rendering remain untested. Do not treat host tests as native proof.
+
+Original source license notices are preserved. The Graphics Interchange
+Format is the copyright property of CompuServe Incorporated. GIF is a
+Service Mark property of CompuServe Incorporated (original source notice).

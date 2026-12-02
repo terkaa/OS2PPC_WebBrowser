@@ -1,0 +1,18 @@
+STAGE 100 - ORIGINAL MOZILLA M7 NETTEST
+Source: mozilla/network/module/tests/nettest.cpp from user-provided M7 archive.
+Replaces generated TEST\MOZMAIN.C. No invented HTTP implementation.
+Source edits: DOS 8.3 include names; exclude Win32 windows.h and MSG pump
+when XP_OS2 is defined (XP_PC also defined for this build).
+
+Build on PowerStack:
+  NMAKE /F NET100.MAK > LINK100.LOG 2>&1
+No global OBJ deletion needed; only NETTEST.OBJ is new.
+
+If it links, original M7 test prints received bytes to standard output.
+Try synchronous mode first, because original async pump relies on Win32:
+  MOZ.EXE -sync http://example.com/ > PAGE.HTM
+WARNING: Original test registers netlib.dll/xpcom32.dll through
+nsComponentManager, and this monolithic link does not establish that
+the M7 module loading and unresolved dependencies will work on PPC.
+Do not interpret successful compilation as successful HTTP retrieval.
+Link errors should be supplied via LINK100.LOG for targeted fixes.

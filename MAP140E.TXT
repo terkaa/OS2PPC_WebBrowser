@@ -1,0 +1,156 @@
+Stage 140E selected original NSS sources:
+E140030.OBJ = freebl/alg2268.c -> N140E/ALG2268.C
+E140031.OBJ = freebl/arcfour.c -> N140E/ARCFOUR.C
+E140033.OBJ = freebl/desblapi.c -> N140E/DESBLAPI.C
+E140034.OBJ = freebl/des.c -> N140E/DES.C
+E140035.OBJ = freebl/drbg.c -> N140E/DRBG.C
+E140036.OBJ = freebl/hmacct.c -> N140E/HMACCT.C
+E140037.OBJ = freebl/aeskeywrap.c -> N140E/AESKF730.C
+E140038.OBJ = freebl/camellia.c -> N140E/CAMELLIA.C
+E140039.OBJ = freebl/dh.c -> N140E/DH.C
+E140040.OBJ = freebl/ec.c -> N140E/EC.C
+E140041.OBJ = freebl/pqg.c -> N140E/PQG.C
+E140042.OBJ = freebl/dsa.c -> N140E/DSA.C
+E140043.OBJ = freebl/rsa.c -> N140E/RSA.C
+E140044.OBJ = freebl/shvfy.c -> N140E/SHVFY.C
+E140045.OBJ = freebl/seed.c -> N140E/SEED.C
+E140046.OBJ = freebl/jpake.c -> N140E/JPAKE.C
+E140047.OBJ = freebl/ecl/ecl.c -> N140E/ECL.C
+E140048.OBJ = freebl/ecl/ecl_curve.c -> N140E/ECL_CDEC.C
+E140049.OBJ = freebl/ecl/ecl_mult.c -> N140E/ECL_MULT.C
+E140050.OBJ = freebl/ecl/ecl_gf.c -> N140E/ECL_GF.C
+E140051.OBJ = freebl/ecl/ecp_aff.c -> N140E/ECP_AFF.C
+E140052.OBJ = freebl/ecl/ecp_jac.c -> N140E/ECP_JAC.C
+E140053.OBJ = freebl/ecl/ecp_mont.c -> N140E/ECP_MONT.C
+E140054.OBJ = freebl/ecl/ec_naf.c -> N140E/EC_NAF.C
+E140055.OBJ = freebl/ecl/ecp_jm.c -> N140E/ECP_JM.C
+E140056.OBJ = freebl/ecl/ecp_256.c -> N140E/ECP_256.C
+E140058.OBJ = freebl/ecl/ecp_521.c -> N140E/ECP_521.C
+E140059.OBJ = base/arena.c -> N140E/ARENA.C
+E140060.OBJ = base/error.c -> N140E/ERROR.C
+E140061.OBJ = base/errorval.c -> N140E/ERRORVAL.C
+E140062.OBJ = base/hashops.c -> N140E/HASHOPS.C
+E140063.OBJ = base/libc.c -> N140E/LIBC.C
+E140065.OBJ = base/item.c -> N140E/ITEM.C
+E140066.OBJ = base/utf8.c -> N140E/UTF8.C
+E140067.OBJ = base/list.c -> N140E/LIST.C
+E140068.OBJ = base/hash.c -> N140E/HASH.C
+E140069.OBJ = dev/devslot.c -> N140E/DEVSLOT.C
+E140070.OBJ = dev/devtoken.c -> N140E/DEVTOKEN.C
+E140071.OBJ = dev/devutil.c -> N140E/DEVUTIL.C
+E140072.OBJ = dev/ckhelper.c -> N140E/CKHELPER.C
+E140074.OBJ = pki/certificate.c -> N140E/CERTB29B.C
+E140075.OBJ = pki/cryptocontext.c -> N140E/CRYPC65C.C
+E140077.OBJ = pki/trustdomain.c -> N140E/TRUSA470.C
+E140078.OBJ = pki/tdcache.c -> N140E/TDCACHE.C
+E140079.OBJ = pki/certdecode.c -> N140E/CERTBD44.C
+E140080.OBJ = pki/pkistore.c -> N140E/PKISTORE.C
+E140081.OBJ = pki/pkibase.c -> N140E/PKIBASE.C
+E140082.OBJ = pki/pki3hack.c -> N140E/PKI3HACK.C
+E140083.OBJ = certdb/alg1485.c -> N140E/ALG1485.C
+E140084.OBJ = certdb/certdb.c -> N140E/CERTDB.C
+E140085.OBJ = certdb/certv3.c -> N140E/CERTV3.C
+E140086.OBJ = certdb/certxutl.c -> N140E/CERTXUTL.C
+E140087.OBJ = certdb/crl.c -> N140E/CRL.C
+E140088.OBJ = certdb/genname.c -> N140E/GENNAME.C
+E140089.OBJ = certdb/stanpcertdb.c -> N140E/STANFF4D.C
+E140090.OBJ = certdb/polcyxtn.c -> N140E/POLCYXTN.C
+E140091.OBJ = certdb/secname.c -> N140E/SECNAME.C
+E140092.OBJ = certdb/xauthkid.c -> N140E/XAUTHKID.C
+E140093.OBJ = certdb/xbsconst.c -> N140E/XBSCONST.C
+E140094.OBJ = certdb/xconst.c -> N140E/XCONST.C
+E140095.OBJ = certhigh/certhtml.c -> N140E/CERTHTML.C
+E140097.OBJ = certhigh/crlv2.c -> N140E/CRLV2.C
+E140098.OBJ = certhigh/ocsp.c -> N140E/OCSP.C
+E140100.OBJ = certhigh/certhigh.c -> N140E/CERTHIGH.C
+E140101.OBJ = certhigh/certvfy.c -> N140E/CERTVFY.C
+E140104.OBJ = certhigh/xcrldist.c -> N140E/XCRLDIST.C
+E140105.OBJ = pk11wrap/dev3hack.c -> N140E/DEV3HACK.C
+E140106.OBJ = pk11wrap/pk11akey.c -> N140E/PK11AKEY.C
+E140107.OBJ = pk11wrap/pk11auth.c -> N140E/PK11AUTH.C
+E140108.OBJ = pk11wrap/pk11cert.c -> N140E/PK11CERT.C
+E140109.OBJ = pk11wrap/pk11cxt.c -> N140E/PK11CXT.C
+E140110.OBJ = pk11wrap/pk11err.c -> N140E/PK11ERR.C
+E140111.OBJ = pk11wrap/pk11kea.c -> N140E/PK11KEA.C
+E140112.OBJ = pk11wrap/pk11list.c -> N140E/PK11LIST.C
+E140113.OBJ = pk11wrap/pk11load.c -> N140E/PK11LOAD.C
+E140114.OBJ = pk11wrap/pk11mech.c -> N140E/PK11MECH.C
+E140116.OBJ = pk11wrap/pk11nobj.c -> N140E/PK11NOBJ.C
+E140117.OBJ = pk11wrap/pk11obj.c -> N140E/PK11OBJ.C
+E140118.OBJ = pk11wrap/pk11pars.c -> N140E/PK11PARS.C
+E140119.OBJ = pk11wrap/pk11pbe.c -> N140E/PK11PBE.C
+E140122.OBJ = pk11wrap/pk11sdr.c -> N140E/PK11SDR.C
+E140123.OBJ = pk11wrap/pk11skey.c -> N140E/PK11SKEY.C
+E140124.OBJ = pk11wrap/pk11slot.c -> N140E/PK11SLOT.C
+E140125.OBJ = pk11wrap/pk11util.c -> N140E/PK11UTIL.C
+E140126.OBJ = cryptohi/sechash.c -> N140E/SECHASH.C
+E140127.OBJ = cryptohi/seckey.c -> N140E/SECKEY.C
+E140128.OBJ = cryptohi/secsign.c -> N140E/SECSIGN.C
+E140129.OBJ = cryptohi/secvfy.c -> N140E/SECVFY.C
+E140130.OBJ = cryptohi/dsautil.c -> N140E/DSAUTIL.C
+E140131.OBJ = nss/nssinit.c -> N140E/NSSINIT.C
+E140132.OBJ = nss/nssver.c -> N140E/NSSVER.C
+E140160.OBJ = softoken/ecdecode.c -> N140E/ECDECODE.C
+E140161.OBJ = softoken/fipsaudt.c -> N140E/FIPSAUDT.C
+E140162.OBJ = softoken/fipstest.c -> N140E/FIPSTEST.C
+E140163.OBJ = softoken/fipstokn.c -> N140E/FIPSTOKN.C
+E140164.OBJ = softoken/lgglue.c -> N140E/LGGLUE.C
+E140165.OBJ = softoken/lowkey.c -> N140E/LOWK268F.C
+E140166.OBJ = softoken/lowpbe.c -> N140E/LOWPBE.C
+E140167.OBJ = softoken/padbuf.c -> N140E/PADBUF.C
+E140168.OBJ = softoken/pkcs11.c -> N140E/PKCS11.C
+E140169.OBJ = softoken/pkcs11c.c -> N140E/PKCS11C.C
+E140170.OBJ = softoken/pkcs11u.c -> N140E/PKCS11U.C
+E140171.OBJ = softoken/rsawrapr.c -> N140E/RSAWRAPR.C
+E140173.OBJ = softoken/sftkdb.c -> N140E/SFTKDB.C
+E140174.OBJ = softoken/sftkhmac.c -> N140E/SFTKHMAC.C
+E140175.OBJ = softoken/sftkpars.c -> N140E/SFTKPARS.C
+E140176.OBJ = softoken/sftkpwd.c -> N140E/SFTKPWD.C
+E140177.OBJ = softoken/softkver.c -> N140E/SOFTKVER.C
+E140178.OBJ = softoken/tlsprf.c -> N140E/TLSPRF.C
+E140179.OBJ = softoken/jpakesftk.c -> N140E/JPAK5ADB.C
+E140180.OBJ = softoken/legacydb/dbmshim.c -> N140E/DBMSHIM.C
+E140181.OBJ = softoken/legacydb/keydb.c -> N140E/KEYDB.C
+E140182.OBJ = softoken/legacydb/lgattr.c -> N140E/LGATTR.C
+E140183.OBJ = softoken/legacydb/lgcreate.c -> N140E/LGCREATE.C
+E140184.OBJ = softoken/legacydb/lgdestroy.c -> N140E/LGDEEC5E.C
+E140185.OBJ = softoken/legacydb/lgfind.c -> N140E/LGFIND.C
+E140186.OBJ = softoken/legacydb/lginit.c -> N140E/LGINIT.C
+E140187.OBJ = softoken/legacydb/lgutil.c -> N140E/LGUTIL.C
+E140188.OBJ = softoken/legacydb/lowcert.c -> N140E/LOWCERT.C
+E140189.OBJ = softoken/legacydb/lowkey.c -> N140E/LOWKEY.C
+E140190.OBJ = softoken/legacydb/pcertdb.c -> N140E/PCERTDB.C
+E140191.OBJ = softoken/legacydb/pk11db.c -> N140E/PK11DB.C
+E140192.OBJ = dbm/src/db.c -> N140E/DB933D.C
+E140193.OBJ = dbm/src/h_bigkey.c -> N140E/H_BIGKEY.C
+E140194.OBJ = dbm/src/h_func.c -> N140E/H_FUNC.C
+E140195.OBJ = dbm/src/h_log2.c -> N140E/H_LOG2.C
+E140196.OBJ = dbm/src/h_page.c -> N140E/H_PAGE.C
+E140197.OBJ = dbm/src/hash.c -> N140E/HASH46FF.C
+E140198.OBJ = dbm/src/hash_buf.c -> N140E/HASH_BUF.C
+E140199.OBJ = dbm/src/mktemp.c -> N140E/MKTEMP.C
+
+Reused crypto objects:
+N1391.OBJ
+N1392.OBJ
+N1393.OBJ
+N1394.OBJ
+N1395.OBJ
+N1396.OBJ
+N139B1.OBJ
+N139B2.OBJ
+N139B3.OBJ
+N139B4.OBJ
+N139B5.OBJ
+N139B6.OBJ
+N139C1.OBJ
+N139C2.OBJ
+N139C3.OBJ
+N139C4.OBJ
+N139C5.OBJ
+
+New TLS browser objects: PMU140, MKG140, MKH140, TLS140.
+New platform adapters: PR140, SEED140.
+New SSL3EXT client-only build: SX140C.
+Link-only substitutions: PH139G replaces LE000076; ON139G replaces LE000070.
+The previous objects and executable are not deleted or overwritten.
