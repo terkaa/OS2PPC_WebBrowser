@@ -1,8 +1,28 @@
-LICENSING AND PROVENANCE
+LICENSING AND PROVENANCE — 2026-12-02
 
-LICENSE and LEGAL are copied unchanged from the supplied original Mozilla M7 source archive. Original notices and historical source maps are preserved. NSSLIC.TXT, NSSCOPY.TXT and NSPRLIC.TXT are retained from the supplied NSS/NSPR source packages. Original Mozilla M7 files commonly carry Netscape Public License 1.0 notices; some later source files have other license terms. Do not replace those notices with a single repository-wide license.
+This is a mixed-licence source snapshot. No repository-wide relicensing is
+intended. Original source-specific terms and copyright notices control.
 
-Before public release, the maintainer must verify the redistribution rights and notices of IBM/Warpzilla-derived adaptations and local contributions, and supply any missing notices or change records. The package does not establish an independent rights audit.
+LICENSE and LEGAL: original Mozilla M7 NPL 1.0 and legal notices.
+MPL11.TXT: MPL 1.1 from the supplied IBM Web Browser source kit.
+NPL11.TXT: complete MPL 1.1 plus NPL amendments from that same kit.
+MPL.TXT, NSSLIC.TXT, NSSCOPY.TXT, NSPRLIC.TXT: existing NSS/NSPR terms.
+JPG142/README: IJG 6b terms; preserve README and attribution.
+PNG143/PNG.H and PNGREADM.TXT: libpng 1.0.2 terms.
+PNG143/ZLIB.H and other zlib headers: applicable version-specific terms.
+GIF decoder: original M7 source notices; no separate blanket licence.
+NOTICE.TXT: upstream IBM/Fairhurst/Pierre Phaneuf/Netscape notices.
+MOD144.TXT: archive-based modification inventory; CHANGES.TXT preserved.
+LICSCAN.TSV: heuristic source inventory; LICOPEN.TXT: outstanding checks.
 
-Historical Mozilla licensing documents: https://www.mozilla.org/en-US/MPL/historical/
-NPL 1.0: https://www-archive.mozilla.org/mpl/npl-1.0
+No new licence is granted for independently authored contributions by this
+packaging operation. Confirm those rights and satisfy applicable source-level
+notice and modification documentation requirements before public upload.
+Original source and build files are byte-for-byte unchanged. No proprietary
+compiler or SDK binaries are supplied. Do not publish private TLS seeds.
+
+Official historical references:
+https://www.mozilla.org/en-US/MPL/historical/
+https://www.mozilla.org/en-US/MPL/1.1/
+https://www-archive.mozilla.org/mpl/npl-1.1
+https://www-archive.mozilla.org/mpl/npl-1.0
