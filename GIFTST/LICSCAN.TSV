@@ -1,0 +1,3186 @@
+Path	Header markers (heuristic only)	Exact upstream matches (CRLF normalized)
+AB137/DTD13A.CPP	NPL-1.0	No exact normalized match
+AB137/SPAR13A.CPP	NPL-1.0	No exact normalized match
+AB137/TDTD13A.CPP	NPL-1.0	No exact normalized match
+AB137/XIF13A.CPP	NPL-1.0	No exact normalized match
+CORE/MO140T.C	No recognized marker	No exact normalized match
+CORE/PLARENA.C	NPL-1.1	No exact normalized match
+CORE/PLBASE64.C	NPL-1.1	No exact normalized match
+CORE/PLEVENT.C	NPL-1.1	No exact normalized match
+CORE/PLGETOPT.C	NPL-1.1	No exact normalized match
+CORE/PLHASH.C	NPL-1.1	No exact normalized match
+CORE/PLSCAT.C	NPL-1.1	No exact normalized match
+CORE/PLSCCMP.C	NPL-1.1	No exact normalized match
+CORE/PLSCHR.C	NPL-1.1	No exact normalized match
+CORE/PLSCMP.C	NPL-1.1	No exact normalized match
+CORE/PLSCPY.C	NPL-1.1	No exact normalized match
+CORE/PLSCSTR.C	NPL-1.1	No exact normalized match
+CORE/PLSDUP.C	NPL-1.1	No exact normalized match
+CORE/PLSLEN.C	NPL-1.1	No exact normalized match
+CORE/PLSPBRK.C	NPL-1.1	No exact normalized match
+CORE/PLSSTR.C	NPL-1.1	No exact normalized match
+CORE/PRATOM.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/misc/pratom.c
+CORE/PRBYTES.C	No recognized marker	No exact normalized match
+CORE/PRCMON.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/threads/prcmon.c
+CORE/PRERR.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/misc/prerr.c
+CORE/PRERRTAB.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/misc/prerrortable.c
+CORE/PRFDCACH.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/io/prfdcach.c
+CORE/PRFOS2.C	No recognized marker	No exact normalized match
+CORE/PRIOMETH.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/io/priometh.c
+CORE/PRL140A.C	MPL-2.0	No exact normalized match
+CORE/PRLAYER.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/io/prlayer.c
+CORE/PRLOG2.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/misc/prlog2.c
+CORE/PRLOG3.C	No recognized marker	No exact normalized match
+CORE/PRSOCKET.C	NPL-1.1	No exact normalized match
+CORE/PRSYS.C	No recognized marker	No exact normalized match
+CORE/PRTIME.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/misc/prtime.c
+CORE/XB48.C	No recognized marker	No exact normalized match
+CORE/XKBASE.C	No recognized marker	No exact normalized match
+CORE/XKMON.C	No recognized marker	No exact normalized match
+CORE/XKNETDB.C	No recognized marker	No exact normalized match
+CORE/XKONCE.C	No recognized marker	No exact normalized match
+CORE/XKSYNC.C	No recognized marker	No exact normalized match
+CORE/XKTHRED.C	No recognized marker	No exact normalized match
+CORE/XT140S.C	No recognized marker	No exact normalized match
+DOC134/COMME8E0.CPP	NPL-1.0	No exact normalized match
+DOC134/CONTE00C.CPP	NPL-1.0	No exact normalized match
+DOC134/CONTEDC9.CPP	NPL-1.0	No exact normalized match
+DOC134/DOCUM245.CPP	NPL-1.0	No exact normalized match
+DOC134/DOCUM4E8.CPP	NPL-1.0	No exact normalized match
+DOC134/DOCUME2C.CPP	NPL-1.0	No exact normalized match
+DOC134/DOMAT2F2.CPP	NPL-1.0	No exact normalized match
+DOC134/DOMATB09.CPP	NPL-1.0	No exact normalized match
+DOC134/GENER540.CPP	NPL-1.0	No exact normalized match
+DOC134/GENERAC3.CPP	NPL-1.0	No exact normalized match
+DOC134/GENERC45.CPP	NPL-1.0	No exact normalized match
+DOC134/HTMLF892.CPP	NPL-1.0	No exact normalized match
+DOC134/MARKU52A.CPP	NPL-1.0	No exact normalized match
+DOC134/NAMES921.CPP	NPL-1.0	No exact normalized match
+DOC134/TEXTNBA4.CPP	NPL-1.0	No exact normalized match
+E137/CNAME137.CPP	No recognized marker	No exact normalized match
+E137/COL137.CPP	NPL-1.0	No exact normalized match
+E137/COLID137.H	No recognized marker	M7:mozilla/gfx/public/nsColorNameIDs.h
+E137/COLNM137.H	NPL-1.0	No exact normalized match
+E137/CRGB137.CPP	No recognized marker	No exact normalized match
+E137/DTD137.CPP	NPL-1.0	No exact normalized match
+E137/XIF137.CPP	NPL-1.0	No exact normalized match
+EL137/E000001.CPP	NPL-1.0	No exact normalized match
+EL137/E000002.CPP	NPL-1.0	No exact normalized match
+EL137/E000004.CPP	NPL-1.0	No exact normalized match
+EL137/E000005.CPP	NPL-1.0	No exact normalized match
+EL137/E000006.CPP	NPL-1.0	No exact normalized match
+EL137/E000007.CPP	NPL-1.0	No exact normalized match
+EL137/E000008.CPP	NPL-1.0	No exact normalized match
+EL137/E000009.CPP	NPL-1.0	No exact normalized match
+EL137/E000010.CPP	NPL-1.0	No exact normalized match
+EL137/E000011.CPP	NPL-1.0	No exact normalized match
+EL137/E000012.CPP	NPL-1.0	No exact normalized match
+EL137/E000013.CPP	NPL-1.0	No exact normalized match
+EL137/E000014.CPP	NPL-1.0	No exact normalized match
+EL137/E000015.CPP	NPL-1.0	No exact normalized match
+EL137/E000016.CPP	NPL-1.0	No exact normalized match
+EL137/E000017.CPP	NPL-1.0	No exact normalized match
+EL137/E000018.CPP	NPL-1.0	No exact normalized match
+EL137/E000019.CPP	NPL-1.0	No exact normalized match
+EL137/E000024.CPP	NPL-1.0	No exact normalized match
+EL137/E000030.CPP	NPL-1.0	No exact normalized match
+EL137/E000031.CPP	NPL-1.0	No exact normalized match
+EL137/E000032.CPP	NPL-1.0	No exact normalized match
+EL137/E000033.CPP	NPL-1.0	No exact normalized match
+EL137/E000038.CPP	NPL-1.0	No exact normalized match
+EL137/E000039.CPP	NPL-1.0	No exact normalized match
+H137/ECOL137.CPP	NPL-1.0	No exact normalized match
+H137/EVIID137.CPP	NPL-1.0	No exact normalized match
+H137/GCOL137.CPP	NPL-1.0	No exact normalized match
+H137/ITER137.CPP	NPL-1.0	No exact normalized match
+HDR132/CDEFSX11.H	NPL-1.0	M7:mozilla/dbm/include/cdefs.h
+HDR132/CLTYPE86.H	NPL-1.0	M7:mozilla/lib/liblayer/include/cl_types.h
+HDR132/CNAVDT3B.H	NPL-1.0	No exact normalized match
+HDR132/CPARSE50.H	NPL-1.0	No exact normalized match
+HDR132/CRTFDTDA.H	NPL-1.0	No exact normalized match
+HDR132/EDTTYP1D.H	NPL-1.0	No exact normalized match
+HDR132/ILTYPEE0.H	NPL-1.0	No exact normalized match
+HDR132/JSAPIXD5.H	NPL-1.0	No exact normalized match
+HDR132/JSCOMPC7.H	No recognized marker	No exact normalized match
+HDR132/JSCPUC6E.H	NPL-1.0	No exact normalized match
+HDR132/JSLONG74.H	NPL-1.0	No exact normalized match
+HDR132/JSOSDEF1.H	NPL-1.0	No exact normalized match
+HDR132/JSOTYPB6.H	NPL-1.0	M7:mozilla/js/src/jsotypes.h
+HDR132/JSPUBT9B.H	NPL-1.0	No exact normalized match
+HDR132/JSTYPE44.H	NPL-1.0	No exact normalized match
+HDR132/LOELEX28.H	NPL-1.0	No exact normalized match
+HDR132/MACSOCDD.H	NPL-1.1	No exact normalized match
+HDR132/MCOMDB4D.H	NPL-1.0	No exact normalized match
+HDR132/MSGTYP53.H	NPL-1.0	M7:mozilla/include/msgtypes.h
+HDR132/NETXXXB0.H	NPL-1.0	No exact normalized match
+HDR132/NIPIXM89.H	NPL-1.0	No exact normalized match
+HDR132/NSCOMX91.H	NPL-1.0	No exact normalized match
+HDR132/NSCONT69.H	NPL-1.0	No exact normalized match
+HDR132/NSCONT9E.H	NPL-1.0	No exact normalized match
+HDR132/NSCSSAAE.H	NPL-1.0	No exact normalized match
+HDR132/NSCSSK32.H	NPL-1.0	No exact normalized match
+HDR132/NSCSSK3D.H	No recognized marker	M7:mozilla/layout/html/style/src/nsCSSKeywordIDs.h
+HDR132/NSCSSP49.H	NPL-1.0	No exact normalized match
+HDR132/NSCSSPCA.H	No recognized marker	M7:mozilla/layout/html/style/src/nsCSSPropIDs.h
+HDR132/NSCSSRA5.H	NPL-1.0	No exact normalized match
+HDR132/NSCSSRFE.H	NPL-1.0	No exact normalized match
+HDR132/NSCSSS4B.H	NPL-1.0	No exact normalized match
+HDR132/NSCSSVDC.H	NPL-1.0	No exact normalized match
+HDR132/NSDEBUFC.H	NPL-1.0	No exact normalized match
+HDR132/NSDEQU71.H	NPL-1.0	No exact normalized match
+HDR132/NSDOCU45.H	NPL-1.0	No exact normalized match
+HDR132/NSDOMC4B.H	NPL-1.0	No exact normalized match
+HDR132/NSDOME90.H	NPL-1.0	No exact normalized match
+HDR132/NSDTDU26.H	NPL-1.0	No exact normalized match
+HDR132/NSELEM02.H	NPL-1.0	No exact normalized match
+HDR132/NSEVEN42.H	NPL-1.0	No exact normalized match
+HDR132/NSFILE06.H	NPL-1.0	No exact normalized match
+HDR132/NSFILE70.H	NPL-1.0	No exact normalized match
+HDR132/NSFRAM3D.H	NPL-1.0	No exact normalized match
+HDR132/NSFRAM56.H	NPL-1.0	No exact normalized match
+HDR132/NSFRAME6.H	NPL-1.0	No exact normalized match
+HDR132/NSFRAME9.H	NPL-1.0	No exact normalized match
+HDR132/NSGENE73.H	NPL-1.0	No exact normalized match
+HDR132/NSGFXC35.H	NPL-1.0	No exact normalized match
+HDR132/NSHTML17.H	NPL-1.0	No exact normalized match
+HDR132/NSHTML40.H	NPL-1.0	No exact normalized match
+HDR132/NSHTML4B.H	NPL-1.0	No exact normalized match
+HDR132/NSHTML55.H	NPL-1.0	No exact normalized match
+HDR132/NSHTML56.H	NPL-1.0	No exact normalized match
+HDR132/NSHTML57.H	NPL-1.0	No exact normalized match
+HDR132/NSHTML5A.H	NPL-1.0	No exact normalized match
+HDR132/NSHTML7E.H	NPL-1.0	No exact normalized match
+HDR132/NSHTMLC2.H	NPL-1.0	No exact normalized match
+HDR132/NSHTMLE8.H	NPL-1.0	No exact normalized match
+HDR132/NSHTMLE9.H	NPL-1.0	No exact normalized match
+HDR132/NSHTMLFA.H	NPL-1.0	No exact normalized match
+HDR132/NSIARE5D.H	NPL-1.0	No exact normalized match
+HDR132/NSIAREBB.H	NPL-1.0	No exact normalized match
+HDR132/NSIATODA.H	NPL-1.0	No exact normalized match
+HDR132/NSIBLE83.H	NPL-1.0	No exact normalized match
+HDR132/NSIBRE3B.H	NPL-1.0	No exact normalized match
+HDR132/NSIBUT4B.H	NPL-1.0	No exact normalized match
+HDR132/NSICAR77.H	NPL-1.0	M7:mozilla/layout/base/public/nsICaret.h
+HDR132/NSICAS92.H	NPL-1.0	No exact normalized match
+HDR132/NSICHA3D.H	NPL-1.0	No exact normalized match
+HDR132/NSICHA96.H	NPL-1.0	No exact normalized match
+HDR132/NSICLI34.H	NPL-1.0	No exact normalized match
+HDR132/NSICOME3.H	NPL-1.0	No exact normalized match
+HDR132/NSICON02.H	NPL-1.0	No exact normalized match
+HDR132/NSICON26.H	NPL-1.0	No exact normalized match
+HDR132/NSICON55.H	NPL-1.0	No exact normalized match
+HDR132/NSICONE2.H	NPL-1.0	No exact normalized match
+HDR132/NSICSS08.H	NPL-1.0	No exact normalized match
+HDR132/NSICSS30.H	NPL-1.0	No exact normalized match
+HDR132/NSICSS38.H	NPL-1.0	No exact normalized match
+HDR132/NSICSS3F.H	NPL-1.0	No exact normalized match
+HDR132/NSICSS4F.H	NPL-1.0	No exact normalized match
+HDR132/NSICSS66.H	NPL-1.0	No exact normalized match
+HDR132/NSICSS7C.H	NPL-1.0	No exact normalized match
+HDR132/NSICSS7D.H	NPL-1.0	No exact normalized match
+HDR132/NSICSSCE.H	NPL-1.0	No exact normalized match
+HDR132/NSICSSEB.H	NPL-1.0	No exact normalized match
+HDR132/NSICSSFC.H	NPL-1.0	No exact normalized match
+HDR132/NSIDIS5C.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOC3F.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOC8D.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOCD1.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM00.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM07.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM10.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM18.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM1A.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM1B.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM20.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM22.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM33.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM39.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM3C.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM3D.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM41.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM5C.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM71.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM76.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM7D.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM88.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM9A.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOM9F.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOMA2.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOMA3.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOMAD.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOMB2.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOMC3.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOMC8.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOMCD.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOMCF.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOMD1.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOMDB.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOME8.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOMEA.H	NPL-1.0	No exact normalized match
+HDR132/NSIDOMFF.H	NPL-1.0	No exact normalized match
+HDR132/NSIDRA66.H	NPL-1.0	No exact normalized match
+HDR132/NSIDRAE4.H	NPL-1.0	No exact normalized match
+HDR132/NSIDTDF9.H	NPL-1.0	No exact normalized match
+HDR132/NSIDXXD1.H	NPL-1.0	No exact normalized match
+HDR132/NSIELE1B.H	NPL-1.0	No exact normalized match
+HDR132/NSIEVE49.H	NPL-1.0	No exact normalized match
+HDR132/NSIFAC70.H	No recognized marker	No exact normalized match
+HDR132/NSIFIL7E.H	NPL-1.0	No exact normalized match
+HDR132/NSIFOCA6.H	NPL-1.0	No exact normalized match
+HDR132/NSIFOR69.H	NPL-1.0	No exact normalized match
+HDR132/NSIFOR78.H	NPL-1.0	No exact normalized match
+HDR132/NSIFRA59.H	NPL-1.0	No exact normalized match
+HDR132/NSIFRA71.H	NPL-1.0	No exact normalized match
+HDR132/NSIFRA7D.H	NPL-1.0	No exact normalized match
+HDR132/NSIFRAF1.H	NPL-1.0	No exact normalized match
+HDR132/NSIHTM54.H	NPL-1.0	No exact normalized match
+HDR132/NSIHTM6B.H	NPL-1.0	No exact normalized match
+HDR132/NSIHTM96.H	NPL-1.0	No exact normalized match
+HDR132/NSIHTMBE.H	NPL-1.0	No exact normalized match
+HDR132/NSIHTMD7.H	NPL-1.0	No exact normalized match
+HDR132/NSIHTMEA.H	NPL-1.0	No exact normalized match
+HDR132/NSIHTMF2.H	NPL-1.0	No exact normalized match
+HDR132/NSIHTMF9.H	NPL-1.0	No exact normalized match
+HDR132/NSIHTTA8.H	NPL-1.0	No exact normalized match
+HDR132/NSIIMAA7.H	NPL-1.0	No exact normalized match
+HDR132/NSIIMAFD.H	NPL-1.0	No exact normalized match
+HDR132/NSIJSSCA.H	NPL-1.0	No exact normalized match
+HDR132/NSILIN64.H	NPL-1.0	No exact normalized match
+HDR132/NSILINCE.H	NPL-1.0	No exact normalized match
+HDR132/NSILINE4.H	NPL-1.0	No exact normalized match
+HDR132/NSILOAA1.H	NPL-1.0	No exact normalized match
+HDR132/NSILOO88.H	NPL-1.0	No exact normalized match
+HDR132/NSINAM0C.H	NPL-1.0	No exact normalized match
+HDR132/NSINAME4.H	NPL-1.0	No exact normalized match
+HDR132/NSINET73.H	NPL-1.0	No exact normalized match
+HDR132/NSIPAR54.H	NPL-1.0	No exact normalized match
+HDR132/NSIPAR6B.H	NPL-1.0	No exact normalized match
+HDR132/NSIPAR98.H	NPL-1.0	No exact normalized match
+HDR132/NSIPOS50.H	NPL-1.0	No exact normalized match
+HDR132/NSIPRE49.H	NPL-1.0	No exact normalized match
+HDR132/NSIPRE4D.H	NPL-1.0	No exact normalized match
+HDR132/NSIPRI69.H	NPL-1.0	No exact normalized match
+HDR132/NSIPRO20.H	NPL-1.0	No exact normalized match
+HDR132/NSIPTR26.H	NPL-1.0	No exact normalized match
+HDR132/NSIREF59.H	NPL-1.0	No exact normalized match
+HDR132/NSIREGC2.H	NPL-1.0	No exact normalized match
+HDR132/NSISCR00.H	NPL-1.0	No exact normalized match
+HDR132/NSISCR03.H	NPL-1.0	No exact normalized match
+HDR132/NSISCR17.H	NPL-1.0	No exact normalized match
+HDR132/NSISCR5C.H	NPL-1.0	No exact normalized match
+HDR132/NSISCRD8.H	NPL-1.0	No exact normalized match
+HDR132/NSISCRE9.H	NPL-1.0	No exact normalized match
+HDR132/NSISERF0.H	NPL-1.0	No exact normalized match
+HDR132/NSISES4C.H	NPL-1.0	No exact normalized match
+HDR132/NSISIZ08.H	NPL-1.0	No exact normalized match
+HDR132/NSISPA63.H	NPL-1.0	No exact normalized match
+HDR132/NSISTR09.H	NPL-1.0	No exact normalized match
+HDR132/NSISTR33.H	NPL-1.0	No exact normalized match
+HDR132/NSISTR84.H	NPL-1.0	No exact normalized match
+HDR132/NSISTY1B.H	NPL-1.0	No exact normalized match
+HDR132/NSISTY48.H	NPL-1.0	No exact normalized match
+HDR132/NSISTY70.H	NPL-1.0	No exact normalized match
+HDR132/NSISTYC7.H	NPL-1.0	No exact normalized match
+HDR132/NSISTYDA.H	NPL-1.0	No exact normalized match
+HDR132/NSISTYE2.H	NPL-1.0	No exact normalized match
+HDR132/NSISTYF7.H	NPL-1.0	No exact normalized match
+HDR132/NSISUP07.H	No recognized marker	No exact normalized match
+HDR132/NSITEXF4.H	NPL-1.0	No exact normalized match
+HDR132/NSITIMB2.H	NPL-1.0	No exact normalized match
+HDR132/NSITIMFB.H	NPL-1.0	No exact normalized match
+HDR132/NSITOKD5.H	NPL-1.0	No exact normalized match
+HDR132/NSITRA11.H	NPL-1.0	No exact normalized match
+HDR132/NSITRA3E.H	NPL-1.0	No exact normalized match
+HDR132/NSIUNI95.H	NPL-1.0	No exact normalized match
+HDR132/NSIUNI97.H	NPL-1.0	No exact normalized match
+HDR132/NSIUNICA.H	NPL-1.0	No exact normalized match
+HDR132/NSIUNIFF.H	NPL-1.0	No exact normalized match
+HDR132/NSIURL02.H	NPL-1.0	No exact normalized match
+HDR132/NSIURL2E.H	NPL-1.0	No exact normalized match
+HDR132/NSIVIE8F.H	NPL-1.0	No exact normalized match
+HDR132/NSIVIE9F.H	NPL-1.0	No exact normalized match
+HDR132/NSIWEBC6.H	NPL-1.0	No exact normalized match
+HDR132/NSIWOR8F.H	NPL-1.0	No exact normalized match
+HDR132/NSLAYOA8.H	NPL-1.0	No exact normalized match
+HDR132/NSLAYOE4.H	NPL-1.0	No exact normalized match
+HDR132/NSLINE4F.H	NPL-1.0	No exact normalized match
+HDR132/NSLINEA8.H	NPL-1.0	No exact normalized match
+HDR132/NSMARKC8.H	NPL-1.0	No exact normalized match
+HDR132/NSPAGED7.H	NPL-1.0	No exact normalized match
+HDR132/NSPARS01.H	NPL-1.0	No exact normalized match
+HDR132/NSPARS3D.H	NPL-1.0	No exact normalized match
+HDR132/NSPARS74.H	NPL-1.0	No exact normalized match
+HDR132/NSPARSBC.H	NPL-1.0	No exact normalized match
+HDR132/NSPLACBE.H	NPL-1.0	No exact normalized match
+HDR132/NSPRES1E.H	NPL-1.0	No exact normalized match
+HDR132/NSPRXXB0.H	NPL-1.1	No exact normalized match
+HDR132/NSSCAN89.H	NPL-1.0	No exact normalized match
+HDR132/NSSCROD2.H	NPL-1.0	No exact normalized match
+HDR132/NSSPLI7B.H	NPL-1.0	No exact normalized match
+HDR132/NSSTYL18.H	NPL-1.0	No exact normalized match
+HDR132/NSSTYL4C.H	NPL-1.0	M7:mozilla/layout/base/public/nsStyleStruct.h
+HDR132/NSSTYLA3.H	NPL-1.0	No exact normalized match
+HDR132/NSSTYLC2.H	NPL-1.0	No exact normalized match
+HDR132/NSSTYLC9.H	NPL-1.0	No exact normalized match
+HDR132/NSTEXT18.H	NPL-1.0	No exact normalized match
+HDR132/NSTEXT29.H	NPL-1.0	No exact normalized match
+HDR132/NSTEXTB7.H	NPL-1.0	No exact normalized match
+HDR132/NSTOKE5C.H	NPL-1.0	No exact normalized match
+HDR132/NSTRAN94.H	NPL-1.0	No exact normalized match
+HDR132/NSUNIC28.H	NPL-1.0	No exact normalized match
+HDR132/NSVIEW0F.H	NPL-1.0	No exact normalized match
+HDR132/NSVIEW3B.H	NPL-1.0	No exact normalized match
+HDR132/NSVIEW7C.H	NPL-1.0	No exact normalized match
+HDR132/NSVIEW81.H	NPL-1.0	No exact normalized match
+HDR132/NSVOIDC2.H	NPL-1.0	No exact normalized match
+HDR132/NSWEBX34.H	NPL-1.0	No exact normalized match
+HDR132/NSWELL91.H	NPL-1.0	No exact normalized match
+HDR132/NSWIDGC8.H	NPL-1.0	M7:mozilla/widget/public/nsWidgetsCID.h
+HDR132/NSXIFC5C.H	NPL-1.0	No exact normalized match
+HDR132/NTYPESF5.H	NPL-1.0	No exact normalized match
+HDR132/OS2FILC0.H	NPL-1.0	M7:mozilla/include/os2file.h
+HDR132/PLATFOF2.H	No recognized marker	M7:mozilla/include/platform.h
+HDR132/PLHASHE7.H	NPL-1.1	No exact normalized match
+HDR132/PLSTRXC2.H	NPL-1.1	No exact normalized match
+HDR132/PPRIOX1F.H	NPL-1.1	No exact normalized match
+HDR132/PRATOMC3.H	NPL-1.1	No exact normalized match
+HDR132/PRBITX68.H	NPL-1.1	No exact normalized match
+HDR132/PRCLISD3.H	NPL-1.1	No exact normalized match
+HDR132/PRCMON40.H	NPL-1.1	No exact normalized match
+HDR132/PRCPUC67.H	NPL-1.1	No exact normalized match
+HDR132/PRCVARDD.H	NPL-1.1	No exact normalized match
+HDR132/PRDTOA4D.H	NPL-1.1	No exact normalized match
+HDR132/PRENVX53.H	NPL-1.1	No exact normalized match
+HDR132/PRERROD7.H	NPL-1.1	No exact normalized match
+HDR132/PRERRX96.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prerr.h
+HDR132/PRINETDD.H	No recognized marker	No exact normalized match
+HDR132/PRINIT8E.H	NPL-1.1	No exact normalized match
+HDR132/PRINRV09.H	NPL-1.1	No exact normalized match
+HDR132/PRIOXX76.H	NPL-1.1	No exact normalized match
+HDR132/PRLINKDC.H	NPL-1.1	No exact normalized match
+HDR132/PRLOCKDE.H	NPL-1.1	No exact normalized match
+HDR132/PRLOGXFF.H	NPL-1.1	No exact normalized match
+HDR132/PRLONGDA.H	NPL-1.1	No exact normalized match
+HDR132/PRMEMXE8.H	NPL-1.1	No exact normalized match
+HDR132/PRMONX71.H	NPL-1.1	No exact normalized match
+HDR132/PRMWAI04.H	NPL-1.1	No exact normalized match
+HDR132/PRNETD90.H	NPL-1.1	No exact normalized match
+HDR132/PROTYPD0.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/obsolete/protypes.h
+HDR132/PRPRFX12.H	NPL-1.1	No exact normalized match
+HDR132/PRPROCB7.H	NPL-1.1	No exact normalized match
+HDR132/PRRWLOEA.H	NPL-1.1	No exact normalized match
+HDR132/PRSYST94.H	NPL-1.1	No exact normalized match
+HDR132/PRTHRE88.H	NPL-1.1	No exact normalized match
+HDR132/PRTIME6A.H	NPL-1.1	No exact normalized match
+HDR132/PRTYPE30.H	NPL-1.1	No exact normalized match
+HDR132/PRWIN1CF.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prwin16.h
+HDR132/SHISTE2F.H	NPL-1.0	No exact normalized match
+HDR132/WINFIL27.H	NPL-1.0	M7:mozilla/include/winfile.h
+HDR132/XPASSEA0.H	NPL-1.0	No exact normalized match
+HDR132/XPCOREA4.H	NPL-1.0	No exact normalized match
+HDR132/XPDEBUDD.H	NPL-1.0	No exact normalized match
+HDR132/XPFILE5B.H	NPL-1.0	No exact normalized match
+HDR132/XPLISTE0.H	NPL-1.0	No exact normalized match
+HDR132/XPMCOM01.H	NPL-1.0	No exact normalized match
+HDR132/XPMEMXDE.H	NPL-1.0	No exact normalized match
+HDR132/XPPATH4A.H	NPL-1.0	M7:mozilla/include/xp_path.h
+HDR132/XPRECTAF.H	NPL-1.0	No exact normalized match
+HDR132/XPSTRX74.H	NPL-1.0	No exact normalized match
+HDR132/XPTRAC0E.H	NPL-1.0	M7:mozilla/include/xp_trace.h
+HDR134/CTXTFU44.H	NPL-1.0	No exact normalized match
+HDR134/FEPROT7A.H	NPL-1.0	No exact normalized match
+HDR134/JSCPUC6E.H	NPL-1.0	No exact normalized match
+HDR134/MKCXFN17.H	NPL-1.0	M7:mozilla/include/mk_cx_fn.h
+HDR134/NSABSO05.H	NPL-1.0	No exact normalized match
+HDR134/NSAREA9C.H	NPL-1.0	No exact normalized match
+HDR134/NSBLOC69.H	NPL-1.0	No exact normalized match
+HDR134/NSBLOC7D.H	NPL-1.0	No exact normalized match
+HDR134/NSBLOC9B.H	NPL-1.0	No exact normalized match
+HDR134/NSBOXF01.H	NPL-1.0	No exact normalized match
+HDR134/NSBULLD9.H	NPL-1.0	No exact normalized match
+HDR134/NSCARE9A.H	NPL-1.0	No exact normalized match
+HDR134/NSCSSF61.H	NPL-1.0	No exact normalized match
+HDR134/NSDOMA6B.H	NPL-1.0	No exact normalized match
+HDR134/NSDOMAA6.H	NPL-1.0	No exact normalized match
+HDR134/NSDOMC4A.H	NPL-1.0	No exact normalized match
+HDR134/NSDOMED9.H	NPL-1.0	No exact normalized match
+HDR134/NSEVEN2C.H	NPL-1.0	No exact normalized match
+HDR134/NSFRAME6.H	NPL-1.0	No exact normalized match
+HDR134/NSGENE3B.H	NPL-1.0	No exact normalized match
+HDR134/NSGENE7C.H	NPL-1.0	No exact normalized match
+HDR134/NSGENE9F.H	NPL-1.0	No exact normalized match
+HDR134/NSHASHFB.H	NPL-1.0	No exact normalized match
+HDR134/NSHTML03.H	NPL-1.0	No exact normalized match
+HDR134/NSHTML64.H	NPL-1.0	No exact normalized match
+HDR134/NSHTMLA6.H	NPL-1.0	No exact normalized match
+HDR134/NSIBOX90.H	NPL-1.0	M7:mozilla/layout/xul/base/src/nsIBox.h
+HDR134/NSICLI5B.H	NPL-1.0	No exact normalized match
+HDR134/NSICOLL.H	No recognized marker	No exact normalized match
+HDR134/NSICOM3D.H	NPL-1.0	No exact normalized match
+HDR134/NSICON74.H	NPL-1.0	No exact normalized match
+HDR134/NSIDEV36.H	NPL-1.0	No exact normalized match
+HDR134/NSIDEVC8.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOC67.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM08.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM11.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM2E.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM30.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM55.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM5B.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM6F.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM79.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM8C.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM91.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM92.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM94.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM98.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOM9C.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOMA1.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOMAA.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOMC6.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOMCC.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOMD8.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOME3.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOMEF.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOMF0.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOMFC.H	NPL-1.0	No exact normalized match
+HDR134/NSIDOMFE.H	NPL-1.0	No exact normalized match
+HDR134/NSIDTD1F.H	NPL-1.0	No exact normalized match
+HDR134/NSIENUM.H	No recognized marker	No exact normalized match
+HDR134/NSIEVE07.H	NPL-1.0	No exact normalized match
+HDR134/NSIEVE8A.H	NPL-1.0	No exact normalized match
+HDR134/NSIEVED5.H	NPL-1.0	No exact normalized match
+HDR134/NSIFOC20.H	NPL-1.0	No exact normalized match
+HDR134/NSIFOR36.H	NPL-1.0	No exact normalized match
+HDR134/NSIFOR9B.H	NPL-1.0	No exact normalized match
+HDR134/NSIFRA9D.H	NPL-1.0	No exact normalized match
+HDR134/NSIHTM17.H	NPL-1.0	No exact normalized match
+HDR134/NSIHTMB6.H	NPL-1.0	No exact normalized match
+HDR134/NSIHTMFF.H	NPL-1.0	No exact normalized match
+HDR134/NSILIN0E.H	NPL-1.0	No exact normalized match
+HDR134/NSILIS26.H	NPL-1.0	No exact normalized match
+HDR134/NSILOG60.H	NPL-1.0	No exact normalized match
+HDR134/NSINLIE8.H	NPL-1.0	No exact normalized match
+HDR134/NSINT642.H	NPL-1.0	No exact normalized match
+HDR134/NSIPAG87.H	NPL-1.0	No exact normalized match
+HDR134/NSIPREF.H	No recognized marker	No exact normalized match
+HDR134/NSISCR60.H	NPL-1.0	No exact normalized match
+HDR134/NSISUP07.H	No recognized marker	No exact normalized match
+HDR134/NSITAB4E.H	NPL-1.0	No exact normalized match
+HDR134/NSITOKF2.H	NPL-1.0	No exact normalized match
+HDR134/NSIWOR4E.H	NPL-1.0	No exact normalized match
+HDR134/NSIXMLB2.H	NPL-1.0	No exact normalized match
+HDR134/NSIXMLE4.H	NPL-1.0	No exact normalized match
+HDR134/NSLAYOFF.H	NPL-1.0	No exact normalized match
+HDR134/NSLEAFD5.H	NPL-1.0	No exact normalized match
+HDR134/NSLWBR45.H	NPL-1.0	M7:mozilla/intl/lwbrk/public/nsLWBrkCIID.h
+HDR134/NSRANG62.H	NPL-1.0	No exact normalized match
+HDR134/NSSPAC7E.H	NPL-1.0	No exact normalized match
+HDR134/NSTABL01.H	NPL-1.0	No exact normalized match
+HDR134/NSTABL1F.H	NPL-1.0	No exact normalized match
+HDR134/NSTABL27.H	NPL-1.0	No exact normalized match
+HDR134/NSTABL8A.H	NPL-1.0	No exact normalized match
+HDR134/NSTABL8C.H	NPL-1.0	No exact normalized match
+HDR134/NSTABLE8.H	NPL-1.0	No exact normalized match
+HDR134/NSTAGH83.H	NPL-1.0	No exact normalized match
+HDR134/NSTIME15.H	NPL-1.0	No exact normalized match
+HDR134/NSTOKE09.H	NPL-1.0	No exact normalized match
+HDR134/NSTOOL70.H	NPL-1.0	No exact normalized match
+HDR134/NSTOOLAB.H	NPL-1.0	No exact normalized match
+HDR134/NSTREEAA.H	NPL-1.0	M7:mozilla/layout/xul/base/src/nsTreeIndentationFrame.h
+HDR134/NSTREEC8.H	NPL-1.0	No exact normalized match
+HDR134/NSTREEFE.H	NPL-1.0	No exact normalized match
+HDR134/NSVALI4B.H	NPL-1.0	No exact normalized match
+HDR134/NSXIFDC9.H	NPL-1.0	No exact normalized match
+HDR134/NSXMLT9A.H	NPL-1.0	No exact normalized match
+HDR134/NSXULA86.H	NPL-1.0	No exact normalized match
+HDR134/PLEVEN12.H	NPL-1.1	No exact normalized match
+HDR134/XPOBSX7D.H	NPL-1.0	No exact normalized match
+HF137/H000001.H	NPL-1.0	No exact normalized match
+HF137/H000002.H	NPL-1.0	No exact normalized match
+HF137/H000003.H	NPL-1.0	No exact normalized match
+HF137/H000004.H	NPL-1.0	No exact normalized match
+HF137/H000005.H	NPL-1.0	No exact normalized match
+HF137/H000006.H	NPL-1.0	No exact normalized match
+HF137/H000007.H	NPL-1.0	No exact normalized match
+HF137/H000008.H	NPL-1.0	No exact normalized match
+HF137/H000009.H	NPL-1.0	No exact normalized match
+HF137/H000010.H	NPL-1.0	No exact normalized match
+HF137/H000011.H	NPL-1.0	No exact normalized match
+HF137/H000012.H	NPL-1.0	No exact normalized match
+HF137/H000013.H	NPL-1.0	No exact normalized match
+HF137/H000014.H	NPL-1.0	No exact normalized match
+HF137/H000015.H	NPL-1.0	No exact normalized match
+HF137/H000016.H	NPL-1.0	No exact normalized match
+HF137/H000017.H	NPL-1.0	No exact normalized match
+HF137/H000018.H	NPL-1.0	No exact normalized match
+HF137/H000019.H	NPL-1.0	No exact normalized match
+HF137/H000020.H	NPL-1.0	No exact normalized match
+HF137/H000021.H	NPL-1.0	No exact normalized match
+HF137/H000022.H	NPL-1.0	No exact normalized match
+HF137/H000023.H	NPL-1.0	No exact normalized match
+HF137/H000024.H	NPL-1.0	No exact normalized match
+HF137/H000025.H	NPL-1.0	No exact normalized match
+HF137/H000026.H	NPL-1.0	No exact normalized match
+HF137/H000027.H	NPL-1.0	No exact normalized match
+HF137/H000028.H	NPL-1.0	No exact normalized match
+HF137/H000029.H	NPL-1.0	No exact normalized match
+HF137/H000030.H	NPL-1.0	No exact normalized match
+HF137/H000031.H	NPL-1.0	No exact normalized match
+HF137/H000032.H	NPL-1.0	No exact normalized match
+HF137/H000033.H	NPL-1.0	No exact normalized match
+HF137/H000034.H	NPL-1.0	No exact normalized match
+HF137/H000035.H	NPL-1.0	No exact normalized match
+HF137/H000036.H	NPL-1.0	No exact normalized match
+HF137/H000037.H	NPL-1.0	No exact normalized match
+HF137/H000038.H	NPL-1.0	No exact normalized match
+HF137/H000039.H	NPL-1.0	No exact normalized match
+HF137/H000040.H	NPL-1.0	No exact normalized match
+HF137/H000041.H	NPL-1.0	No exact normalized match
+HF137/H000042.H	NPL-1.0	No exact normalized match
+HF137/H000043.H	NPL-1.0	No exact normalized match
+HF137/H000044.H	NPL-1.0	No exact normalized match
+HF137/H000045.H	NPL-1.0	No exact normalized match
+HF137/H000046.H	NPL-1.0	M7:mozilla/modules/plugin/public/nsplugindefs.h
+HF137/H000047.H	NPL-1.0	No exact normalized match
+HF137/H000048.H	NPL-1.0	No exact normalized match
+HTML134/CSSDE51F.CPP	NPL-1.0	No exact normalized match
+HTML134/CSSFR7EF.CPP	NPL-1.0	No exact normalized match
+HTML134/CSSLA3D7.CPP	NPL-1.0	No exact normalized match
+HTML134/CSSLO7FF.CPP	NPL-1.0	No exact normalized match
+HTML134/CSSRE784.CPP	NPL-1.0	No exact normalized match
+HTML134/CSSSTAD9.CPP	NPL-1.0	No exact normalized match
+HTML134/GENERBA9.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLA1D1.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLAE8F.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLB13F.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLB2E2.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLC3D0.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLD2DB.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLFE85.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLH92B.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLH9EA.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLHC37.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLHE29.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLL7AA.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLMCCD.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLPD98.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLPDC4.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLS6F0.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLSE88.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLTD97.CPP	NPL-1.0	No exact normalized match
+HTML134/HTMLV1CD.CPP	NPL-1.0	No exact normalized match
+HTML134/STYLEBEC.CPP	NPL-1.0	No exact normalized match
+HTML136/CSF136.CPP	NPL-1.0	No exact normalized match
+IDL136/ENUM.IDL	NPL-1.0	M7:mozilla/xpcom/ds/nsIEnumerator.idl
+IDL136/OBS.IDL	NPL-1.0	M7:mozilla/xpcom/ds/nsIObserver.idl
+IDL136/OBSRV.IDL	NPL-1.0	M7:mozilla/xpcom/ds/nsIObserverService.idl
+IDLPREF/ICOLL.IDL	NPL-1.0	M7:mozilla/xpcom/ds/nsICollection.idl
+IDLPREF/IENUM.IDL	NPL-1.0	M7:mozilla/xpcom/ds/nsIEnumerator.idl
+IDLPREF/IOBSER.IDL	NPL-1.0	M7:mozilla/xpcom/ds/nsIObserverService.idl
+IDLPREF/IPREF.IDL	NPL-1.0	M7:mozilla/modules/libpref/public/nsIPref.idl
+IMG142/DLLCFD1A.H	NPL-1.0	No exact normalized match
+IMG142/FRIMG142.CPP	NPL-1.0	No exact normalized match
+IMG142/GIF.H	NPL-1.0	No exact normalized match
+IMG142/GIF144.CPP	NPL-1.0	No exact normalized match
+IMG142/GIFCID.H	NPL-1.0	M7:mozilla/modules/libimg/gifcom/nsGIFDecoder.h
+IMG142/GIFDC144.CPP	NPL-1.0	No exact normalized match
+IMG142/HTIML142.CPP	NPL-1.0	No exact normalized match
+IMG142/IF.H	NPL-1.0	No exact normalized match
+IMG142/IF_S8A7D.H	NPL-1.0	No exact normalized match
+IMG142/IL.H	NPL-1.0	No exact normalized match
+IMG142/ILCLI142.CPP	NPL-1.0	No exact normalized match
+IMG142/ILCOL142.CPP	NPL-1.0	No exact normalized match
+IMG142/ILDTH142.CPP	NPL-1.0	No exact normalized match
+IMG142/ILIF142.CPP	NPL-1.0	No exact normalized match
+IMG142/ILIF143.CPP	NPL-1.0	No exact normalized match
+IMG142/ILIF144.CPP	NPL-1.0	No exact normalized match
+IMG142/ILIN5E84.H	NPL-1.0	No exact normalized match
+IMG142/ILINAF25.H	NPL-1.0	No exact normalized match
+IMG142/ILIURL.H	NPL-1.0	No exact normalized match
+IMG142/ILJPG142.CPP	NPL-1.0; IJG mention	No exact normalized match
+IMG142/ILMAP142.CPP	NPL-1.0	No exact normalized match
+IMG142/ILNET142.CPP	NPL-1.0	No exact normalized match
+IMG142/ILOBS142.C	NPL-1.0	M7:mozilla/modules/libutil/src/obs.c
+IMG142/ILSCL142.CPP	NPL-1.0	No exact normalized match
+IMG142/ILUTL142.CPP	NPL-1.0	No exact normalized match
+IMG142/ILXP142.CPP	NPL-1.0	No exact normalized match
+IMG142/IL_ICONS.H	NPL-1.0	M7:mozilla/modules/libimg/public/il_icons.h
+IMG142/IL_UTIL.H	NPL-1.0	No exact normalized match
+IMG142/IL_UTILP.H	NPL-1.0	M7:mozilla/modules/libimg/public_com/il_utilp.h
+IMG142/IMGEL142.CPP	NPL-1.0	No exact normalized match
+IMG142/IMGFR142.CPP	NPL-1.0	No exact normalized match
+IMG142/IMGGR142.CPP	NPL-1.0	No exact normalized match
+IMG142/IMGM142.CPP	NPL-1.0	No exact normalized match
+IMG142/IMGMA142.CPP	NPL-1.0	No exact normalized match
+IMG142/IMGNA142.CPP	NPL-1.0	No exact normalized match
+IMG142/IMGNA143.CPP	NPL-1.0	No exact normalized match
+IMG142/IMGNS142.CPP	NPL-1.0	No exact normalized match
+IMG142/IMGNS143.CPP	NPL-1.0	No exact normalized match
+IMG142/IMGRE142.CPP	NPL-1.0	No exact normalized match
+IMG142/IMGRQ142.CPP	NPL-1.0	No exact normalized match
+IMG142/IMGSS142.CPP	NPL-1.0	No exact normalized match
+IMG142/IMGUR142.CPP	NPL-1.0	No exact normalized match
+IMG142/JPEG.H	NPL-1.0	M7:mozilla/modules/libimg/jpgcom/jpeg.h
+IMG142/JPGCB142.CPP	NPL-1.0	No exact normalized match
+IMG142/JPGDC142.CPP	NPL-1.0	No exact normalized match
+IMG142/NSII3D12.H	NPL-1.0	No exact normalized match
+IMG142/NSII9562.H	NPL-1.0	No exact normalized match
+IMG142/NSIIA451.H	NPL-1.0	No exact normalized match
+IMG142/NSIM04C5.H	NPL-1.0	No exact normalized match
+IMG142/NSIM1FC2.H	NPL-1.0	No exact normalized match
+IMG142/NSIM4EB7.H	NPL-1.0	No exact normalized match
+IMG142/NSIMA7AA.H	NPL-1.0	No exact normalized match
+IMG142/NSIMC866.H	NPL-1.0	No exact normalized match
+IMG142/NSIMCA34.H	NPL-1.0	No exact normalized match
+IMG142/NSIMF3E6.H	NPL-1.0	No exact normalized match
+IMG142/NSJP0788.H	NPL-1.0	M7:mozilla/modules/libimg/jpgcom/nsJPGDecoder.h
+IMG142/NSJPB3DF.H	NPL-1.0	No exact normalized match
+IMG142/PMIMG142.CPP	No recognized marker	No exact normalized match
+IMG142/PMIMG143.CPP	No recognized marker	No exact normalized match
+IMG142/PMIMG144.CPP	No recognized marker	No exact normalized match
+IMG142/PMTIM142.CPP	No recognized marker	No exact normalized match
+IMG142/XPCOMPAT.H	NPL-1.0	No exact normalized match
+INC/EDTTYPES.H	NPL-1.0	M7:mozilla/include/edttypes.h
+INC/MSGTYPES.H	NPL-1.0	M7:mozilla/include/msgtypes.h
+INC/NSPR.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/nspr.h
+INC/OBSOLETE/PRALARM.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/obsolete/pralarm.h
+INC/OBSOLETE/PROBSLET.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/obsolete/probslet.h
+INC/OBSOLETE/PROTYPES.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/obsolete/protypes.h
+INC/OBSOLETE/PRSEM.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/obsolete/prsem.h
+INC/PLARENA.H	NPL-1.1	No exact normalized match
+INC/PLARENAS.H	NPL-1.1	M7:mozilla/nsprpub/lib/ds/plarenas.h
+INC/PLBASE64.H	NPL-1.1	M7:mozilla/nsprpub/lib/libc/include/plbase64.h
+INC/PLEVENT.H	NPL-1.1	No exact normalized match
+INC/PLGETOPT.H	NPL-1.1	M7:mozilla/nsprpub/lib/libc/include/plgetopt.h
+INC/PLHASH.H	NPL-1.1	M7:mozilla/nsprpub/lib/ds/plhash.h
+INC/PLSTR.H	NPL-1.1	M7:mozilla/nsprpub/lib/libc/include/plstr.h
+INC/PPRTHRED.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/private/pprthred.h
+INC/PRATOM.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/pratom.h
+INC/PRBIT.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prbit.h
+INC/PRCLIST.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prclist.h
+INC/PRCMON.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prcmon.h
+INC/PRCOUNTR.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prcountr.h
+INC/PRCPUCFG.H	NPL-1.1	No exact normalized match
+INC/PRCVAR.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prcvar.h
+INC/PRDTOA.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prdtoa.h
+INC/PRENV.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prenv.h
+INC/PRERR.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prerr.h
+INC/PRERROR.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prerror.h
+INC/PRINET.H	NPL-1.1	No exact normalized match
+INC/PRINIT.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prinit.h
+INC/PRINRVAL.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prinrval.h
+INC/PRIO.H	NPL-1.1	No exact normalized match
+INC/PRLINK.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prlink.h
+INC/PRLOCK.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prlock.h
+INC/PRLOG.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prlog.h
+INC/PRLONG.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prlong.h
+INC/PRMEM.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prmem.h
+INC/PRMON.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prmon.h
+INC/PRMWAIT.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prmwait.h
+INC/PRNETDB.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prnetdb.h
+INC/PROLOCK.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prolock.h
+INC/PRPDCE.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prpdce.h
+INC/PRPRF.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prprf.h
+INC/PRPROCES.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prproces.h
+INC/PRRWLOCK.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prrwlock.h
+INC/PRSYSTEM.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prsystem.h
+INC/PRTHREAD.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prthread.h
+INC/PRTIME.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prtime.h
+INC/PRTRACE.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prtrace.h
+INC/PRTYPES.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prtypes.h
+INC/PRVRSION.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prvrsion.h
+INC/PRWIN16.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prwin16.h
+INC/SHISTELE.H	NPL-1.0	M7:mozilla/include/shistele.h
+INC/XP_CORE.H	NPL-1.0	No exact normalized match
+INC/XP_LIST.H	NPL-1.0	M7:mozilla/include/xp_list.h
+J137/FSTR137.CPP	NPL-1.0	No exact normalized match
+J137/IFST137.CPP	NPL-1.0	No exact normalized match
+J137/XRNG137.CPP	NPL-1.0	No exact normalized match
+J137/XTO137.CPP	NPL-1.0	No exact normalized match
+JPG142/JCHUFF.H	IJG mention	M7:mozilla/jpeg/jchuff.h
+JPG142/JCOMAPI.C	IJG mention	M7:mozilla/jpeg/jcomapi.c
+JPG142/JCONFIG.H	NPL-1.0	No exact normalized match
+JPG142/JDAPIMIN.C	IJG mention	No exact normalized match
+JPG142/JDAPISTD.C	IJG mention	M7:mozilla/jpeg/jdapistd.c
+JPG142/JDATADST.C	IJG mention	M7:mozilla/jpeg/jdatadst.c
+JPG142/JDATASRC.C	IJG mention	M7:mozilla/jpeg/jdatasrc.c
+JPG142/JDCOEFCT.C	IJG mention	M7:mozilla/jpeg/jdcoefct.c
+JPG142/JDCOLOR.C	IJG mention	M7:mozilla/jpeg/jdcolor.c
+JPG142/JDCT.H	IJG mention	M7:mozilla/jpeg/jdct.h
+JPG142/JDDCTMGR.C	IJG mention	M7:mozilla/jpeg/jddctmgr.c
+JPG142/JDHUFF.C	IJG mention	M7:mozilla/jpeg/jdhuff.c
+JPG142/JDHUFF.H	IJG mention	M7:mozilla/jpeg/jdhuff.h
+JPG142/JDINPUT.C	IJG mention	M7:mozilla/jpeg/jdinput.c
+JPG142/JDMAINCT.C	IJG mention	M7:mozilla/jpeg/jdmainct.c
+JPG142/JDMARKER.C	IJG mention	M7:mozilla/jpeg/jdmarker.c
+JPG142/JDMASTER.C	IJG mention	M7:mozilla/jpeg/jdmaster.c
+JPG142/JDMERGE.C	IJG mention	No exact normalized match
+JPG142/JDPHUFF.C	IJG mention	M7:mozilla/jpeg/jdphuff.c
+JPG142/JDPOSTCT.C	IJG mention	M7:mozilla/jpeg/jdpostct.c
+JPG142/JDSAMPLE.C	IJG mention	M7:mozilla/jpeg/jdsample.c
+JPG142/JERROR.C	IJG mention	M7:mozilla/jpeg/jerror.c
+JPG142/JERROR.H	IJG mention	M7:mozilla/jpeg/jerror.h
+JPG142/JFDCTFLT.C	IJG mention	M7:mozilla/jpeg/jfdctflt.c
+JPG142/JFDCTFST.C	IJG mention	M7:mozilla/jpeg/jfdctfst.c
+JPG142/JFDCTINT.C	IJG mention	M7:mozilla/jpeg/jfdctint.c
+JPG142/JIDCTFLT.C	IJG mention	M7:mozilla/jpeg/jidctflt.c
+JPG142/JIDCTFST.C	IJG mention	No exact normalized match
+JPG142/JIDCTINT.C	IJG mention	M7:mozilla/jpeg/jidctint.c
+JPG142/JINCLUDE.H	IJG mention	M7:mozilla/jpeg/jinclude.h
+JPG142/JMEMMGR.C	IJG mention	M7:mozilla/jpeg/jmemmgr.c
+JPG142/JMEMNOBS.C	IJG mention	M7:mozilla/jpeg/jmemnobs.c
+JPG142/JMEMSYS.H	IJG mention	M7:mozilla/jpeg/jmemsys.h
+JPG142/JMORECFG.H	IJG mention	No exact normalized match
+JPG142/JOS2FIG.H	NPL-1.0	M7:mozilla/jpeg/jos2fig.h
+JPG142/JPEGINT.H	IJG mention	M7:mozilla/jpeg/jpegint.h
+JPG142/JPEGLIB.H	IJG mention	No exact normalized match
+JPG142/JQUANT1.C	IJG mention	M7:mozilla/jpeg/jquant1.c
+JPG142/JQUANT2.C	IJG mention	M7:mozilla/jpeg/jquant2.c
+JPG142/JUTILS.C	IJG mention	M7:mozilla/jpeg/jutils.c
+JPG142/JVERSION.H	IJG mention	M7:mozilla/jpeg/jversion.h
+JPG142/JWINFIG.H	No recognized marker	M7:mozilla/jpeg/jwinfig.h
+LAYOUT/LATOMS.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LCSSATM.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LCSSKEY.CPP	No recognized marker	No exact normalized match
+LAYOUT/LCSSPRO.CPP	No recognized marker	No exact normalized match
+LAYOUT/LCSSPRS.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LCSSRUL.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LCSSSCN.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LCSSSTY.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LCSSVAL.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LFRAME.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LFRLIST.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LHATOMS.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LHFRAME.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LHTMLDOC.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LHTMLSNK.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LLINE.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LPRES.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LREFLOW.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LSTCOORD.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LSTCTX.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LSTSET.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LTFRAG.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LTXTFR.CPP	NPL-1.0	No exact normalized match
+LAYOUT/LTXTTR.CPP	NPL-1.0	No exact normalized match
+LAYOUT/PENTITY.CPP	NPL-1.0	No exact normalized match
+LAYOUT/PHTAGS.CPP	NPL-1.0	No exact normalized match
+LAYOUT/PHTOK.CPP	NPL-1.0	No exact normalized match
+LAYOUT/PHTOKEN.CPP	NPL-1.0	No exact normalized match
+LAYOUT/PPARSER.CPP	NPL-1.0	No exact normalized match
+LAYOUT/PPNODE.CPP	NPL-1.0	No exact normalized match
+LAYOUT/PSCAN.CPP	NPL-1.0	No exact normalized match
+N137/CSF13N.CPP	NPL-1.0	No exact normalized match
+N137/HSNK13N.CPP	NPL-1.0	No exact normalized match
+N139/LOGTAB.H	MPL-2.0	No exact normalized match
+N139/MONTMULF.H	MPL-2.0	No exact normalized match
+N139/MPCACHE.C	MPL-2.0	No exact normalized match
+N139/MPGF2M.C	MPL-2.0	No exact normalized match
+N139/MPGF2M.H	MPL-2.0	No exact normalized match
+N139/MPGFPRIV.H	MPL-2.0	No exact normalized match
+N139/MPI.C	MPL-2.0	No exact normalized match
+N139/MPI.H	MPL-2.0	No exact normalized match
+N139/MPICFG.H	MPL-2.0	No exact normalized match
+N139/MPIPRIV.H	MPL-2.0	No exact normalized match
+N139/MPITEST.C	No recognized marker	No exact normalized match
+N139/MPLOGIC.C	MPL-2.0	No exact normalized match
+N139/MPLOGIC.H	MPL-2.0	No exact normalized match
+N139/MPMONTG.C	MPL-2.0	No exact normalized match
+N139/MPPRIME.C	MPL-2.0	No exact normalized match
+N139/MPPRIME.H	MPL-2.0	No exact normalized match
+N139/PRIMES.C	MPL-2.0	No exact normalized match
+N139B/ALGHMAC.H	MPL-2.0	No exact normalized match
+N139B/BLAPI.H	MPL-2.0	No exact normalized match
+N139B/BLAPII.H	MPL-2.0	No exact normalized match
+N139B/BLAPIT.H	MPL-2.0	No exact normalized match
+N139B/CRYPTST.C	No recognized marker	No exact normalized match
+N139B/CTR.C	MPL-2.0	No exact normalized match
+N139B/CTR.H	MPL-2.0	No exact normalized match
+N139B/CTS.C	MPL-2.0	No exact normalized match
+N139B/CTS.H	MPL-2.0	No exact normalized match
+N139B/ECLEXP.H	MPL-2.0	No exact normalized match
+N139B/GCM.C	MPL-2.0	No exact normalized match
+N139B/GCM.H	MPL-2.0	No exact normalized match
+N139B/HASHT.H	MPL-2.0	No exact normalized match
+N139B/PKCS11N.H	MPL-2.0	No exact normalized match
+N139B/PKCS11P.H	MPL-2.0	No exact normalized match
+N139B/PKCS11T.H	MPL-2.0	No exact normalized match
+N139B/PKCS11U.H	MPL-2.0	No exact normalized match
+N139B/RIJNDAEL.C	MPL-2.0	No exact normalized match
+N139B/RIJNDAEL.H	MPL-2.0	No exact normalized match
+N139B/SECCOMON.H	MPL-2.0	No exact normalized match
+N139B/SECERR.H	MPL-2.0	No exact normalized match
+N139B/SECMPI.H	MPL-2.0	No exact normalized match
+N139B/SECPORT.H	MPL-2.0	No exact normalized match
+N139B/SHA256.H	MPL-2.0	No exact normalized match
+N139B/SHA512.C	MPL-2.0	No exact normalized match
+N139B/SHAFAST.C	MPL-2.0	No exact normalized match
+N139B/SHAFAST.H	MPL-2.0	No exact normalized match
+N139B/TESTPORT.C	No recognized marker	No exact normalized match
+N139B/UTILREN.H	MPL-2.0	No exact normalized match
+N139C/ALGHMAC.C	MPL-2.0	No exact normalized match
+N139C/MD2.C	MPL-2.0	No exact normalized match
+N139C/MD5.C	MPL-2.0	No exact normalized match
+N139C/PORTC.C	No recognized marker	No exact normalized match
+N139C/RAWHASH.C	MPL-2.0	No exact normalized match
+N139C/RSAPUB.C	MPL-2.0	No exact normalized match
+N139C/TESTC.C	No recognized marker	No exact normalized match
+N139C/TLSPRF.C	MPL-2.0	No exact normalized match
+N139C/VECTORS.H	No recognized marker	No exact normalized match
+N139D/ALGHMAC.H	MPL-2.0	No exact normalized match
+N139D/AUTHCERT.C	MPL-2.0	No exact normalized match
+N139D/BASE64.H	MPL-2.0	No exact normalized match
+N139D/BLAPI.H	MPL-2.0	No exact normalized match
+N139D/BLAPIT.H	MPL-2.0	No exact normalized match
+N139D/CERT.H	MPL-2.0	No exact normalized match
+N139D/CERTT.H	MPL-2.0	No exact normalized match
+N139D/CMPCERT.C	MPL-2.0	No exact normalized match
+N139D/CMSRE001.H	MPL-2.0	No exact normalized match
+N139D/CRYPTOHI.H	MPL-2.0	No exact normalized match
+N139D/CRYPTOHT.H	MPL-2.0	No exact normalized match
+N139D/DERDEC.C	MPL-2.0	No exact normalized match
+N139D/DERENC.C	MPL-2.0	No exact normalized match
+N139D/DERIVE.C	MPL-2.0	No exact normalized match
+N139D/DERSUBR.C	MPL-2.0	No exact normalized match
+N139D/DERTIME.C	MPL-2.0	No exact normalized match
+N139D/DTLSCON.C	MPL-2.0	No exact normalized match
+N139D/ECL-EXP.H	MPL-2.0	No exact normalized match
+N139D/ERRSTRS.C	MPL-2.0	No exact normalized match
+N139D/HASHT.H	MPL-2.0	No exact normalized match
+N139D/KEY.H	MPL-2.0	No exact normalized match
+N139D/KEYHI.H	MPL-2.0	No exact normalized match
+N139D/KEYT.H	MPL-2.0	No exact normalized match
+N139D/KEYTHI.H	MPL-2.0	No exact normalized match
+N139D/NSS.H	MPL-2.0	No exact normalized match
+N139D/NSSB64.H	MPL-2.0	No exact normalized match
+N139D/NSSB64D.C	MPL-2.0	No exact normalized match
+N139D/NSSB64E.C	MPL-2.0	No exact normalized match
+N139D/NSSB64T.H	MPL-2.0	No exact normalized match
+N139D/NSSILCKT.H	MPL-2.0	No exact normalized match
+N139D/NSSILOCK.C	MPL-2.0	No exact normalized match
+N139D/NSSILOCK.H	MPL-2.0	No exact normalized match
+N139D/NSSRENAM.H	MPL-2.0	No exact normalized match
+N139D/NSSRWLK.C	MPL-2.0	No exact normalized match
+N139D/NSSRWLK.H	MPL-2.0	No exact normalized match
+N139D/NSSRWLKT.H	MPL-2.0	No exact normalized match
+N139D/NSSUTIL.H	MPL-2.0	No exact normalized match
+N139D/OCSP.H	MPL-2.0	No exact normalized match
+N139D/OCSPT.H	MPL-2.0	No exact normalized match
+N139D/OIDST001.C	MPL-2.0	No exact normalized match
+N139D/PK11FUNC.H	MPL-2.0	No exact normalized match
+N139D/PK11PRIV.H	MPL-2.0	No exact normalized match
+N139D/PK11PUB.H	MPL-2.0	No exact normalized match
+N139D/PKCS11N.H	MPL-2.0	No exact normalized match
+N139D/PKCS11P.H	MPL-2.0	No exact normalized match
+N139D/PKCS11T.H	MPL-2.0	No exact normalized match
+N139D/PKCS11U.H	MPL-2.0	No exact normalized match
+N139D/PKCS7T.H	MPL-2.0	No exact normalized match
+N139D/PLH139D.C	NPL-1.1	No exact normalized match
+N139D/PORTREG.C	MPL-2.0	No exact normalized match
+N139D/PORTREG.H	MPL-2.0	No exact normalized match
+N139D/PPRIO.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/private/pprio.h
+N139D/PREENC.H	MPL-2.0	No exact normalized match
+N139D/PRELIB.C	MPL-2.0	No exact normalized match
+N139D/QUICKDER.C	MPL-2.0	No exact normalized match
+N139D/SC140R.C	MPL-2.0; zlib mention	No exact normalized match
+N139D/SD140P.C	MPL-2.0	No exact normalized match
+N139D/SD140Q.C	MPL-2.0	No exact normalized match
+N139D/SD140T.C	MPL-2.0	No exact normalized match
+N139D/SECALGID.C	MPL-2.0	No exact normalized match
+N139D/SECASN1.H	MPL-2.0	No exact normalized match
+N139D/SECASN1D.C	MPL-2.0	No exact normalized match
+N139D/SECASN1E.C	MPL-2.0	No exact normalized match
+N139D/SECASN1T.H	MPL-2.0	No exact normalized match
+N139D/SECASN1U.C	MPL-2.0	No exact normalized match
+N139D/SECCOMON.H	MPL-2.0	No exact normalized match
+N139D/SECDER.H	MPL-2.0	No exact normalized match
+N139D/SECDERT.H	MPL-2.0	No exact normalized match
+N139D/SECDIG.C	MPL-2.0	No exact normalized match
+N139D/SECDIG.H	MPL-2.0	No exact normalized match
+N139D/SECDIGT.H	MPL-2.0	No exact normalized match
+N139D/SECERR.H	MPL-2.0	No exact normalized match
+N139D/SECERRS.H	MPL-2.0	No exact normalized match
+N139D/SECHASH.H	MPL-2.0	No exact normalized match
+N139D/SECITEM.C	MPL-2.0	No exact normalized match
+N139D/SECITEM.H	MPL-2.0	No exact normalized match
+N139D/SECMOD.H	MPL-2.0	No exact normalized match
+N139D/SECMODT.H	MPL-2.0	No exact normalized match
+N139D/SECOID.C	MPL-2.0	No exact normalized match
+N139D/SECOID.H	MPL-2.0	No exact normalized match
+N139D/SECOIDT.H	MPL-2.0	No exact normalized match
+N139D/SECPORT.C	MPL-2.0	No exact normalized match
+N139D/SECPORT.H	MPL-2.0	No exact normalized match
+N139D/SECTIME.C	MPL-2.0	No exact normalized match
+N139D/SSL.H	MPL-2.0	No exact normalized match
+N139D/SSL3CON.C	MPL-2.0; zlib mention	No exact normalized match
+N139D/SSL3ECC.C	MPL-2.0	No exact normalized match
+N139D/SSL3EXT.C	MPL-2.0	No exact normalized match
+N139D/SSL3GTHR.C	MPL-2.0	No exact normalized match
+N139D/SSL3PROT.H	MPL-2.0	No exact normalized match
+N139D/SSLAUTH.C	MPL-2.0	No exact normalized match
+N139D/SSLCON.C	MPL-2.0	No exact normalized match
+N139D/SSLDEF.C	MPL-2.0	No exact normalized match
+N139D/SSLENUM.C	MPL-2.0	No exact normalized match
+N139D/SSLER001.C	MPL-2.0	No exact normalized match
+N139D/SSLERR.C	MPL-2.0	No exact normalized match
+N139D/SSLERR.H	MPL-2.0	No exact normalized match
+N139D/SSLERRS.H	MPL-2.0	No exact normalized match
+N139D/SSLGATHR.C	MPL-2.0	No exact normalized match
+N139D/SSLIMPL.H	MPL-2.0	No exact normalized match
+N139D/SSLINFO.C	MPL-2.0; zlib mention	No exact normalized match
+N139D/SSLINIT.C	MPL-2.0	No exact normalized match
+N139D/SSLMUTEX.C	MPL-2.0	No exact normalized match
+N139D/SSLMUTEX.H	MPL-2.0	No exact normalized match
+N139D/SSLNONCE.C	MPL-2.0	No exact normalized match
+N139D/SSLPROTO.H	MPL-2.0	No exact normalized match
+N139D/SSLRE001.C	MPL-2.0	No exact normalized match
+N139D/SSLSECUR.C	MPL-2.0	No exact normalized match
+N139D/SSLSNCE.C	MPL-2.0	No exact normalized match
+N139D/SSLSOCK.C	MPL-2.0	No exact normalized match
+N139D/SSLT.H	MPL-2.0	No exact normalized match
+N139D/SSLTRACE.C	MPL-2.0	No exact normalized match
+N139D/SSLVER.C	MPL-2.0	No exact normalized match
+N139D/SX140C.C	MPL-2.0	No exact normalized match
+N139D/TEMPL001.C	MPL-2.0	No exact normalized match
+N139D/UNIX_ERR.H	MPL-2.0	No exact normalized match
+N139D/UTF8.C	MPL-2.0	No exact normalized match
+N139D/UTILMOD.C	MPL-2.0	No exact normalized match
+N139D/UTILMODT.H	MPL-2.0	No exact normalized match
+N139D/UTILP001.H	MPL-2.0	No exact normalized match
+N139D/UTILPARS.C	MPL-2.0	No exact normalized match
+N139D/UTILPARS.H	MPL-2.0	No exact normalized match
+N139D/UTILR001.H	MPL-2.0	No exact normalized match
+N139D/WIN32ERR.H	MPL-2.0	No exact normalized match
+N139D/XKON139D.C	No recognized marker	No exact normalized match
+N139D/ZCONF.H	zlib mention	No exact normalized match
+N139D/ZLIB.H	zlib mention	No exact normalized match
+N140/NSPR/EDTTYPES.H	NPL-1.0	M7:mozilla/include/edttypes.h
+N140/NSPR/MSGTYPES.H	NPL-1.0	M7:mozilla/include/msgtypes.h
+N140/NSPR/NSPR.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/nspr.h
+N140/NSPR/OBSOLETE/PRALARM.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/obsolete/pralarm.h
+N140/NSPR/OBSOLETE/PROBSLET.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/obsolete/probslet.h
+N140/NSPR/OBSOLETE/PROTYPES.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/obsolete/protypes.h
+N140/NSPR/OBSOLETE/PRSEM.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/obsolete/prsem.h
+N140/NSPR/PLARENA.H	NPL-1.1	No exact normalized match
+N140/NSPR/PLARENAS.H	NPL-1.1	M7:mozilla/nsprpub/lib/ds/plarenas.h
+N140/NSPR/PLBASE64.H	NPL-1.1	M7:mozilla/nsprpub/lib/libc/include/plbase64.h
+N140/NSPR/PLEVENT.H	NPL-1.1	No exact normalized match
+N140/NSPR/PLGETOPT.H	NPL-1.1	M7:mozilla/nsprpub/lib/libc/include/plgetopt.h
+N140/NSPR/PLHASH.H	NPL-1.1	M7:mozilla/nsprpub/lib/ds/plhash.h
+N140/NSPR/PLSTR.H	NPL-1.1	M7:mozilla/nsprpub/lib/libc/include/plstr.h
+N140/NSPR/PPRTHRED.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/private/pprthred.h
+N140/NSPR/PRATOM.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/pratom.h
+N140/NSPR/PRBIT.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prbit.h
+N140/NSPR/PRCLIST.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prclist.h
+N140/NSPR/PRCMON.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prcmon.h
+N140/NSPR/PRCOUNTR.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prcountr.h
+N140/NSPR/PRCPUCFG.H	NPL-1.1	No exact normalized match
+N140/NSPR/PRCVAR.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prcvar.h
+N140/NSPR/PRDTOA.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prdtoa.h
+N140/NSPR/PRENV.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prenv.h
+N140/NSPR/PRERR.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prerr.h
+N140/NSPR/PRERROR.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prerror.h
+N140/NSPR/PRINET.H	NPL-1.1	No exact normalized match
+N140/NSPR/PRINIT.H	NPL-1.1	No exact normalized match
+N140/NSPR/PRINRVAL.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prinrval.h
+N140/NSPR/PRIO.H	NPL-1.1	No exact normalized match
+N140/NSPR/PRIPCSEM.H	MPL-2.0	No exact normalized match
+N140/NSPR/PRLINK.H	MPL-2.0	No exact normalized match
+N140/NSPR/PRLOCK.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prlock.h
+N140/NSPR/PRLOG.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prlog.h
+N140/NSPR/PRLONG.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prlong.h
+N140/NSPR/PRMEM.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prmem.h
+N140/NSPR/PRMON.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prmon.h
+N140/NSPR/PRMWAIT.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prmwait.h
+N140/NSPR/PRNETDB.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prnetdb.h
+N140/NSPR/PROLOCK.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prolock.h
+N140/NSPR/PRPDCE.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prpdce.h
+N140/NSPR/PRPRF.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prprf.h
+N140/NSPR/PRPROCES.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prproces.h
+N140/NSPR/PRRNG.H	MPL-2.0	No exact normalized match
+N140/NSPR/PRRWLOCK.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prrwlock.h
+N140/NSPR/PRSHM.H	MPL-2.0	No exact normalized match
+N140/NSPR/PRSHMA.H	MPL-2.0	No exact normalized match
+N140/NSPR/PRSYSTEM.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prsystem.h
+N140/NSPR/PRTHREAD.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prthread.h
+N140/NSPR/PRTIME.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prtime.h
+N140/NSPR/PRTPOOL.H	MPL-2.0	No exact normalized match
+N140/NSPR/PRTRACE.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prtrace.h
+N140/NSPR/PRTYPES.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prtypes.h
+N140/NSPR/PRVRSION.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prvrsion.h
+N140/NSPR/PRWIN16.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/prwin16.h
+N140/NSPR/SHISTELE.H	NPL-1.0	M7:mozilla/include/shistele.h
+N140/NSPR/XP_CORE.H	NPL-1.0	No exact normalized match
+N140/NSPR/XP_LIST.H	NPL-1.0	M7:mozilla/include/xp_list.h
+N140/NSS/ADLER32.C	zlib mention	No exact normalized match
+N140/NSS/AESKF730.C	MPL-2.0	No exact normalized match
+N140/NSS/ALG1485.C	MPL-2.0	No exact normalized match
+N140/NSS/ALG2268.C	MPL-2.0	No exact normalized match
+N140/NSS/ALGHMAC.C	MPL-2.0	No exact normalized match
+N140/NSS/ALGHMAC.H	MPL-2.0	No exact normalized match
+N140/NSS/ANCH01C1.C	MPL-2.0	No exact normalized match
+N140/NSS/ANCHD158.C	MPL-2.0	No exact normalized match
+N140/NSS/ANCHOR.C	MPL-2.0	No exact normalized match
+N140/NSS/ARCFIVE.C	MPL-2.0	No exact normalized match
+N140/NSS/ARCFOUR.C	MPL-2.0	No exact normalized match
+N140/NSS/ARENA.C	MPL-2.0	No exact normalized match
+N140/NSS/ASN1CMN.C	MPL-2.0	No exact normalized match
+N140/NSS/ASYMMKEY.C	MPL-2.0	No exact normalized match
+N140/NSS/AUTHCERT.C	MPL-2.0	No exact normalized match
+N140/NSS/BASE.H	MPL-2.0	No exact normalized match
+N140/NSS/BASE64.H	MPL-2.0	No exact normalized match
+N140/NSS/BASECVT.C	MPL-2.0	No exact normalized match
+N140/NSS/BASET.H	MPL-2.0	No exact normalized match
+N140/NSS/BBSRAND.C	MPL-2.0	No exact normalized match
+N140/NSS/BBS_RAND.C	MPL-2.0	No exact normalized match
+N140/NSS/BBS_RAND.H	MPL-2.0	No exact normalized match
+N140/NSS/BFIND.C	MPL-2.0	No exact normalized match
+N140/NSS/BINST.C	MPL-2.0	No exact normalized match
+N140/NSS/BLAPI.H	MPL-2.0	No exact normalized match
+N140/NSS/BLAPII.H	MPL-2.0	No exact normalized match
+N140/NSS/BLAPIT.H	MPL-2.0	No exact normalized match
+N140/NSS/BOBJECT.C	MPL-2.0	No exact normalized match
+N140/NSS/BSESSION.C	MPL-2.0	No exact normalized match
+N140/NSS/BSLOT.C	MPL-2.0	No exact normalized match
+N140/NSS/BTOKEN.C	MPL-2.0	No exact normalized match
+N140/NSS/BUILTINS.H	MPL-2.0	No exact normalized match
+N140/NSS/CAMELLIA.C	MPL-2.0	No exact normalized match
+N140/NSS/CAMELLIA.H	MPL-2.0	No exact normalized match
+N140/NSS/CDBHDL.H	MPL-2.0	No exact normalized match
+N140/NSS/CDEFS.H	No recognized marker	No exact normalized match
+N140/NSS/CERT.H	MPL-2.0	No exact normalized match
+N140/NSS/CERT73C4.C	MPL-2.0	No exact normalized match
+N140/NSS/CERTB29B.C	MPL-2.0	No exact normalized match
+N140/NSS/CERTBD44.C	MPL-2.0	No exact normalized match
+N140/NSS/CERTDATA.C	MPL-2.0	No exact normalized match
+N140/NSS/CERTDB.C	MPL-2.0	No exact normalized match
+N140/NSS/CERTDB.H	MPL-2.0	No exact normalized match
+N140/NSS/CERTF3C1.C	MPL-2.0	No exact normalized match
+N140/NSS/CERTHIGH.C	MPL-2.0	No exact normalized match
+N140/NSS/CERTHTML.C	MPL-2.0	No exact normalized match
+N140/NSS/CERTI.H	MPL-2.0	No exact normalized match
+N140/NSS/CERTREAD.C	MPL-2.0	No exact normalized match
+N140/NSS/CERTREQ.C	MPL-2.0	No exact normalized match
+N140/NSS/CERTT.H	MPL-2.0	No exact normalized match
+N140/NSS/CERTV3.C	MPL-2.0	No exact normalized match
+N140/NSS/CERTVFY.C	MPL-2.0	No exact normalized match
+N140/NSS/CERTXUTL.C	MPL-2.0	No exact normalized match
+N140/NSS/CERTXUTL.H	MPL-2.0	No exact normalized match
+N140/NSS/CFIND.C	MPL-2.0	No exact normalized match
+N140/NSS/CHALLCLI.C	MPL-2.0	No exact normalized match
+N140/NSS/CIFERFAM.H	MPL-2.0	No exact normalized match
+N140/NSS/CINST.C	MPL-2.0	No exact normalized match
+N140/NSS/CK.H	MPL-2.0	No exact normalized match
+N140/NSS/CKBIVER.C	MPL-2.0	No exact normalized match
+N140/NSS/CKCAFCD6.C	MPL-2.0	No exact normalized match
+N140/NSS/CKCAPI.H	MPL-2.0	No exact normalized match
+N140/NSS/CKDBM.H	MPL-2.0	No exact normalized match
+N140/NSS/CKFW.H	MPL-2.0	No exact normalized match
+N140/NSS/CKFWM.H	MPL-2.0	No exact normalized match
+N140/NSS/CKFWTM.H	MPL-2.0	No exact normalized match
+N140/NSS/CKHELPER.C	MPL-2.0	No exact normalized match
+N140/NSS/CKHELPER.H	MPL-2.0	No exact normalized match
+N140/NSS/CKMD.H	MPL-2.0	No exact normalized match
+N140/NSS/CKMK.H	MPL-2.0	No exact normalized match
+N140/NSS/CKMKVER.C	MPL-2.0	No exact normalized match
+N140/NSS/CKT.H	MPL-2.0	No exact normalized match
+N140/NSS/CMMF.H	MPL-2.0	No exact normalized match
+N140/NSS/CMMFASN1.C	MPL-2.0	No exact normalized match
+N140/NSS/CMMFCHAL.C	MPL-2.0	No exact normalized match
+N140/NSS/CMMFI.H	MPL-2.0	No exact normalized match
+N140/NSS/CMMFIT.H	MPL-2.0	No exact normalized match
+N140/NSS/CMMFREC.C	MPL-2.0	No exact normalized match
+N140/NSS/CMMFRESP.C	MPL-2.0	No exact normalized match
+N140/NSS/CMMFT.H	MPL-2.0	No exact normalized match
+N140/NSS/CMPCERT.C	MPL-2.0	No exact normalized match
+N140/NSS/CMS.H	MPL-2.0	No exact normalized match
+N140/NSS/CMSARRAY.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSASN1.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSATTR.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSCFCD4.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSCINFO.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSD1655.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSDD5A2.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSDD5CC.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSE58E0.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSE5CC4.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSE6C61.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSLOCAL.H	MPL-2.0	No exact normalized match
+N140/NSS/CMSMEA6C.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSP4F9B.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSR028B.H	MPL-2.0	No exact normalized match
+N140/NSS/CMSRD88F.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSRFFC4.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSS31DA.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSSE844.C	MPL-2.0	No exact normalized match
+N140/NSS/CMST.H	MPL-2.0	No exact normalized match
+N140/NSS/CMSUDF.C	MPL-2.0	No exact normalized match
+N140/NSS/CMSUTIL.C	MPL-2.0	No exact normalized match
+N140/NSS/COBJECT.C	MPL-2.0	No exact normalized match
+N140/NSS/COMPRESS.C	zlib mention	No exact normalized match
+N140/NSS/CONS3BDF.C	MPL-2.0	No exact normalized match
+N140/NSS/CONSA0AB.C	MPL-2.0	No exact normalized match
+N140/NSS/CRC32.C	zlib mention	No exact normalized match
+N140/NSS/CRC32.H	MPL-2.0	No exact normalized match
+N140/NSS/CRL.C	MPL-2.0	No exact normalized match
+N140/NSS/CRLV2.C	MPL-2.0	No exact normalized match
+N140/NSS/CRMF.H	MPL-2.0	No exact normalized match
+N140/NSS/CRMFCONT.C	MPL-2.0	No exact normalized match
+N140/NSS/CRMFDEC.C	MPL-2.0	No exact normalized match
+N140/NSS/CRMFENC.C	MPL-2.0	No exact normalized match
+N140/NSS/CRMFFUT.H	MPL-2.0	No exact normalized match
+N140/NSS/CRMFGET.C	MPL-2.0	No exact normalized match
+N140/NSS/CRMFI.H	MPL-2.0	No exact normalized match
+N140/NSS/CRMFIT.H	MPL-2.0	No exact normalized match
+N140/NSS/CRMFPOP.C	MPL-2.0	No exact normalized match
+N140/NSS/CRMFREQ.C	MPL-2.0	No exact normalized match
+N140/NSS/CRMFT.H	MPL-2.0	No exact normalized match
+N140/NSS/CRMFTMPL.C	MPL-2.0	No exact normalized match
+N140/NSS/CRSA.C	MPL-2.0	No exact normalized match
+N140/NSS/CRYPC65C.C	MPL-2.0	No exact normalized match
+N140/NSS/CRYPTO.C	MPL-2.0	No exact normalized match
+N140/NSS/CRYPTOHI.H	MPL-2.0	No exact normalized match
+N140/NSS/CRYPTOHT.H	MPL-2.0	No exact normalized match
+N140/NSS/CSESSION.C	MPL-2.0	No exact normalized match
+N140/NSS/CSLOT.C	MPL-2.0	No exact normalized match
+N140/NSS/CTOKEN.C	MPL-2.0	No exact normalized match
+N140/NSS/CTR.C	MPL-2.0	No exact normalized match
+N140/NSS/CTR.H	MPL-2.0	No exact normalized match
+N140/NSS/CTS.C	MPL-2.0	No exact normalized match
+N140/NSS/CTS.H	MPL-2.0	No exact normalized match
+N140/NSS/DB.C	MPL-2.0	No exact normalized match
+N140/NSS/DB933D.C	No recognized marker	No exact normalized match
+N140/NSS/DBMSHIM.C	MPL-2.0	No exact normalized match
+N140/NSS/DEBU518A.C	MPL-2.0	No exact normalized match
+N140/NSS/DEC2HEX.C	MPL-2.0	No exact normalized match
+N140/NSS/DEFLATE.C	zlib mention	No exact normalized match
+N140/NSS/DEFLATE.H	zlib mention	No exact normalized match
+N140/NSS/DERDEC.C	MPL-2.0	No exact normalized match
+N140/NSS/DERENC.C	MPL-2.0	No exact normalized match
+N140/NSS/DERIVE.C	MPL-2.0	No exact normalized match
+N140/NSS/DERSUBR.C	MPL-2.0	No exact normalized match
+N140/NSS/DERTIME.C	MPL-2.0	No exact normalized match
+N140/NSS/DES.C	MPL-2.0	No exact normalized match
+N140/NSS/DES.H	MPL-2.0	No exact normalized match
+N140/NSS/DESBLAPI.C	MPL-2.0	No exact normalized match
+N140/NSS/DEV.H	MPL-2.0	No exact normalized match
+N140/NSS/DEV3HACK.C	MPL-2.0	No exact normalized match
+N140/NSS/DEV3HACK.H	MPL-2.0	No exact normalized match
+N140/NSS/DEVM.H	MPL-2.0	No exact normalized match
+N140/NSS/DEVSLOT.C	MPL-2.0	No exact normalized match
+N140/NSS/DEVT.H	MPL-2.0	No exact normalized match
+N140/NSS/DEVTM.H	MPL-2.0	No exact normalized match
+N140/NSS/DEVTOKEN.C	MPL-2.0	No exact normalized match
+N140/NSS/DEVUTIL.C	MPL-2.0	No exact normalized match
+N140/NSS/DH.C	MPL-2.0	No exact normalized match
+N140/NSS/DIRENT.C	No recognized marker	No exact normalized match
+N140/NSS/DIRENT.H	public domain mention	No exact normalized match
+N140/NSS/DRBG.C	MPL-2.0	No exact normalized match
+N140/NSS/DSA.C	MPL-2.0	No exact normalized match
+N140/NSS/DSAUTIL.C	MPL-2.0	No exact normalized match
+N140/NSS/DTLSCON.C	MPL-2.0	No exact normalized match
+N140/NSS/EC.C	MPL-2.0	No exact normalized match
+N140/NSS/EC.H	MPL-2.0	No exact normalized match
+N140/NSS/EC2.H	MPL-2.0	No exact normalized match
+N140/NSS/EC2_163.C	MPL-2.0	No exact normalized match
+N140/NSS/EC2_193.C	MPL-2.0	No exact normalized match
+N140/NSS/EC2_233.C	MPL-2.0	No exact normalized match
+N140/NSS/EC2_AFF.C	MPL-2.0	No exact normalized match
+N140/NSS/EC2_MONT.C	MPL-2.0	No exact normalized match
+N140/NSS/EC2_PROJ.C	MPL-2.0	No exact normalized match
+N140/NSS/EC2_TEST.C	MPL-2.0	No exact normalized match
+N140/NSS/ECDECODE.C	MPL-2.0	No exact normalized match
+N140/NSS/ECL.C	MPL-2.0	No exact normalized match
+N140/NSS/ECL.H	MPL-2.0	No exact normalized match
+N140/NSS/ECLCURVE.H	MPL-2.0	No exact normalized match
+N140/NSS/ECLEXP.H	MPL-2.0	No exact normalized match
+N140/NSS/ECLPRIV.H	MPL-2.0	No exact normalized match
+N140/NSS/ECL_CDEC.C	MPL-2.0	No exact normalized match
+N140/NSS/ECL_GF.C	MPL-2.0	No exact normalized match
+N140/NSS/ECL_MULT.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP.H	MPL-2.0	No exact normalized match
+N140/NSS/ECP_192.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_224.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_256.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_2DAC.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_384.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_521.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_82F1.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_8750.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_AFF.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_C3A0.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_FF08.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_FP.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_FP.H	MPL-2.0	No exact normalized match
+N140/NSS/ECP_FPT.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_JAC.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_JM.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_MONT.C	MPL-2.0	No exact normalized match
+N140/NSS/ECP_TEST.C	MPL-2.0	No exact normalized match
+N140/NSS/EC_NAF.C	MPL-2.0	No exact normalized match
+N140/NSS/EC_NAFT.C	MPL-2.0	No exact normalized match
+N140/NSS/ENCUTIL.C	MPL-2.0	No exact normalized match
+N140/NSS/ERROR.C	MPL-2.0	No exact normalized match
+N140/NSS/ERRORVAL.C	MPL-2.0	No exact normalized match
+N140/NSS/ERRSTRS.C	MPL-2.0	No exact normalized match
+N140/NSS/EXAMPLE.C	zlib mention	No exact normalized match
+N140/NSS/EXPTMOD.C	MPL-2.0	No exact normalized match
+N140/NSS/EXTERN.H	No recognized marker	No exact normalized match
+N140/NSS/FACT.C	MPL-2.0	No exact normalized match
+N140/NSS/FIND.C	MPL-2.0	No exact normalized match
+N140/NSS/FIND24D9.C	MPL-2.0	No exact normalized match
+N140/NSS/FIPSAUDT.C	MPL-2.0	No exact normalized match
+N140/NSS/FIPSTEST.C	MPL-2.0	No exact normalized match
+N140/NSS/FIPSTOKN.C	MPL-2.0	No exact normalized match
+N140/NSS/FREE7EB5.C	MPL-2.0	No exact normalized match
+N140/NSS/GCD.C	MPL-2.0	No exact normalized match
+N140/NSS/GCM.C	MPL-2.0	No exact normalized match
+N140/NSS/GCM.H	MPL-2.0	No exact normalized match
+N140/NSS/GENLOAD.C	MPL-2.0	No exact normalized match
+N140/NSS/GENNAME.C	MPL-2.0	No exact normalized match
+N140/NSS/GENNAME.H	MPL-2.0	No exact normalized match
+N140/NSS/GZCLOSE.C	zlib mention	No exact normalized match
+N140/NSS/GZGUTS.H	zlib mention	No exact normalized match
+N140/NSS/GZLIB.C	zlib mention	No exact normalized match
+N140/NSS/GZREAD.C	zlib mention	No exact normalized match
+N140/NSS/GZWRITE.C	zlib mention	No exact normalized match
+N140/NSS/HASH.C	MPL-2.0	No exact normalized match
+N140/NSS/HASH.H	No recognized marker	No exact normalized match
+N140/NSS/HASH46FF.C	No recognized marker	No exact normalized match
+N140/NSS/HASHFD73.C	MPL-2.0	No exact normalized match
+N140/NSS/HASHOPS.C	MPL-2.0	No exact normalized match
+N140/NSS/HASHT.H	MPL-2.0	No exact normalized match
+N140/NSS/HASH_BUF.C	No recognized marker	No exact normalized match
+N140/NSS/HEX2DEC.C	MPL-2.0	No exact normalized match
+N140/NSS/HMACCT.C	MPL-2.0	No exact normalized match
+N140/NSS/HMACCT.H	MPL-2.0	No exact normalized match
+N140/NSS/HSEARCH.H	No recognized marker	No exact normalized match
+N140/NSS/H_BIGKEY.C	No recognized marker	No exact normalized match
+N140/NSS/H_FUNC.C	No recognized marker	No exact normalized match
+N140/NSS/H_LOG2.C	No recognized marker	No exact normalized match
+N140/NSS/H_PAGE.C	No recognized marker	No exact normalized match
+N140/NSS/IDENTEST.C	MPL-2.0	No exact normalized match
+N140/NSS/INFBACK.C	zlib mention	No exact normalized match
+N140/NSS/INFFAST.C	zlib mention	No exact normalized match
+N140/NSS/INFFAST.H	zlib mention	No exact normalized match
+N140/NSS/INFFIXED.H	MPL-2.0; zlib mention	No exact normalized match
+N140/NSS/INFLATE.C	zlib mention	No exact normalized match
+N140/NSS/INFLATE.H	zlib mention	No exact normalized match
+N140/NSS/INFTREES.C	zlib mention	No exact normalized match
+N140/NSS/INFTREES.H	zlib mention	No exact normalized match
+N140/NSS/INSTA856.C	MPL-2.0	No exact normalized match
+N140/NSS/INSTANCE.C	MPL-2.0	No exact normalized match
+N140/NSS/INTE497B.C	MPL-2.0	No exact normalized match
+N140/NSS/INTELAES.H	MPL-2.0	No exact normalized match
+N140/NSS/INTELGCM.H	MPL-2.0	No exact normalized match
+N140/NSS/INVMOD.C	MPL-2.0	No exact normalized match
+N140/NSS/ISPRIME.C	MPL-2.0	No exact normalized match
+N140/NSS/ITEM.C	MPL-2.0	No exact normalized match
+N140/NSS/JAR.C	MPL-2.0	No exact normalized match
+N140/NSS/JAR.H	MPL-2.0	No exact normalized match
+N140/NSS/JARDS.C	MPL-2.0	No exact normalized match
+N140/NSS/JARDS.H	MPL-2.0	No exact normalized match
+N140/NSS/JARFILE.C	MPL-2.0; zlib mention	No exact normalized match
+N140/NSS/JARFILE.H	MPL-2.0	No exact normalized match
+N140/NSS/JARINT.C	MPL-2.0	No exact normalized match
+N140/NSS/JARINT.H	MPL-2.0	No exact normalized match
+N140/NSS/JARNAV.C	MPL-2.0	No exact normalized match
+N140/NSS/JARSIGN.C	MPL-2.0	No exact normalized match
+N140/NSS/JARVER.C	MPL-2.0	No exact normalized match
+N140/NSS/JPAK5ADB.C	MPL-2.0	No exact normalized match
+N140/NSS/JPAKE.C	MPL-2.0	No exact normalized match
+N140/NSS/JZCONF.H	zlib mention	No exact normalized match
+N140/NSS/JZLIB.H	zlib mention	No exact normalized match
+N140/NSS/KEY.H	MPL-2.0	No exact normalized match
+N140/NSS/KEYDB.C	MPL-2.0	No exact normalized match
+N140/NSS/KEYDBI.H	MPL-2.0	No exact normalized match
+N140/NSS/KEYHI.H	MPL-2.0	No exact normalized match
+N140/NSS/KEYI.H	MPL-2.0	No exact normalized match
+N140/NSS/KEYT.H	MPL-2.0	No exact normalized match
+N140/NSS/KEYTHI.H	MPL-2.0	No exact normalized match
+N140/NSS/LAP.C	MPL-2.0	No exact normalized match
+N140/NSS/LDVECTOR.C	MPL-2.0	No exact normalized match
+N140/NSS/LGATTR.C	MPL-2.0	No exact normalized match
+N140/NSS/LGCREATE.C	MPL-2.0	No exact normalized match
+N140/NSS/LGDB.H	MPL-2.0	No exact normalized match
+N140/NSS/LGDEEC5E.C	MPL-2.0	No exact normalized match
+N140/NSS/LGFIND.C	MPL-2.0	No exact normalized match
+N140/NSS/LGGLUE.C	MPL-2.0	No exact normalized match
+N140/NSS/LGGLUE.H	MPL-2.0	No exact normalized match
+N140/NSS/LGINIT.C	MPL-2.0	No exact normalized match
+N140/NSS/LGUTIL.C	MPL-2.0	No exact normalized match
+N140/NSS/LIBC.C	MPL-2.0	No exact normalized match
+N140/NSS/LIST.C	MPL-2.0	No exact normalized match
+N140/NSS/LOADER.C	MPL-2.0	No exact normalized match
+N140/NSS/LOADER.H	MPL-2.0	No exact normalized match
+N140/NSS/LOGTAB.H	MPL-2.0	No exact normalized match
+N140/NSS/LOTS.C	MPL-2.0	No exact normalized match
+N140/NSS/LOWCERT.C	MPL-2.0	No exact normalized match
+N140/NSS/LOWK268F.C	MPL-2.0	No exact normalized match
+N140/NSS/LOWKE482.H	MPL-2.0	No exact normalized match
+N140/NSS/LOWKEY.C	MPL-2.0	No exact normalized match
+N140/NSS/LOWKEYI.H	MPL-2.0	No exact normalized match
+N140/NSS/LOWKEYTI.H	MPL-2.0	No exact normalized match
+N140/NSS/LOWKFE28.H	MPL-2.0	No exact normalized match
+N140/NSS/LOWPBE.C	MPL-2.0	No exact normalized match
+N140/NSS/LOWPBE.H	MPL-2.0	No exact normalized match
+N140/NSS/MAKE08FE.C	MPL-2.0	No exact normalized match
+N140/NSS/MANCHOR.C	MPL-2.0	No exact normalized match
+N140/NSS/MCOM_DB.H	No recognized marker	No exact normalized match
+N140/NSS/MCON7AA0.C	MPL-2.0	No exact normalized match
+N140/NSS/MD2.C	MPL-2.0	No exact normalized match
+N140/NSS/MD5.C	MPL-2.0	No exact normalized match
+N140/NSS/MDXPTEST.C	MPL-2.0	No exact normalized match
+N140/NSS/MECHE553.C	MPL-2.0	No exact normalized match
+N140/NSS/MEMMOVE.C	No recognized marker	No exact normalized match
+N140/NSS/METIME.C	MPL-2.0	No exact normalized match
+N140/NSS/MFIND.C	MPL-2.0	No exact normalized match
+N140/NSS/MINIGZIP.C	zlib mention	No exact normalized match
+N140/NSS/MINST.C	MPL-2.0	No exact normalized match
+N140/NSS/MKNEWPC2.C	MPL-2.0	No exact normalized match
+N140/NSS/MKSP.C	MPL-2.0	No exact normalized match
+N140/NSS/MKTEMP.C	No recognized marker	No exact normalized match
+N140/NSS/MOBJECT.C	MPL-2.0	No exact normalized match
+N140/NSS/MONTMULF.C	MPL-2.0	No exact normalized match
+N140/NSS/MONTMULF.H	MPL-2.0	No exact normalized match
+N140/NSS/MPCP4F98.C	MPL-2.0	No exact normalized match
+N140/NSS/MPI.C	MPL-2.0	No exact normalized match
+N140/NSS/MPI.H	MPL-2.0	No exact normalized match
+N140/NSS/MPICF3A7.H	MPL-2.0	No exact normalized match
+N140/NSS/MPIPRIV.H	MPL-2.0	No exact normalized match
+N140/NSS/MPITEST.C	MPL-2.0	No exact normalized match
+N140/NSS/MPI_3198.C	MPL-2.0	No exact normalized match
+N140/NSS/MPI_6471.C	MPL-2.0	No exact normalized match
+N140/NSS/MPI_8319.C	MPL-2.0	No exact normalized match
+N140/NSS/MPI_ARM.C	MPL-2.0	No exact normalized match
+N140/NSS/MPI_HP.C	MPL-2.0	No exact normalized match
+N140/NSS/MPLOGIC.C	MPL-2.0	No exact normalized match
+N140/NSS/MPLOGIC.H	MPL-2.0	No exact normalized match
+N140/NSS/MPMONTG.C	MPL-2.0	No exact normalized match
+N140/NSS/MPOOL.H	No recognized marker	No exact normalized match
+N140/NSS/MPPRIME.C	MPL-2.0	No exact normalized match
+N140/NSS/MPPRIME.H	MPL-2.0	No exact normalized match
+N140/NSS/MPTEST1.C	MPL-2.0	No exact normalized match
+N140/NSS/MPTEST2.C	MPL-2.0	No exact normalized match
+N140/NSS/MPTEST3.C	MPL-2.0	No exact normalized match
+N140/NSS/MPTEST3A.C	MPL-2.0	No exact normalized match
+N140/NSS/MPTEST4.C	MPL-2.0	No exact normalized match
+N140/NSS/MPTEST4A.C	MPL-2.0	No exact normalized match
+N140/NSS/MPTEST4B.C	MPL-2.0	No exact normalized match
+N140/NSS/MPTEST5.C	MPL-2.0	No exact normalized match
+N140/NSS/MPTEST5A.C	MPL-2.0	No exact normalized match
+N140/NSS/MPTEST6.C	MPL-2.0	No exact normalized match
+N140/NSS/MPTEST7.C	MPL-2.0	No exact normalized match
+N140/NSS/MPTEST8.C	MPL-2.0	No exact normalized match
+N140/NSS/MPTEST9.C	MPL-2.0	No exact normalized match
+N140/NSS/MPTESTB.C	MPL-2.0	No exact normalized match
+N140/NSS/MPVALPHA.C	MPL-2.0	No exact normalized match
+N140/NSS/MPV_B69D.C	MPL-2.0	No exact normalized match
+N140/NSS/MP_COMBA.C	public domain mention	No exact normalized match
+N140/NSS/MP_GB41E.H	MPL-2.0	No exact normalized match
+N140/NSS/MP_GF2M.C	MPL-2.0	No exact normalized match
+N140/NSS/MP_GF2M.H	MPL-2.0	No exact normalized match
+N140/NSS/MRSA.C	MPL-2.0	No exact normalized match
+N140/NSS/MSESSION.C	MPL-2.0	No exact normalized match
+N140/NSS/MSLOT.C	MPL-2.0	No exact normalized match
+N140/NSS/MTOKEN.C	MPL-2.0	No exact normalized match
+N140/NSS/MULSQR.C	MPL-2.0	No exact normalized match
+N140/NSS/MUTEX.C	MPL-2.0	No exact normalized match
+N140/NSS/NCOMPAT.H	No recognized marker	No exact normalized match
+N140/NSS/NSS.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSB64.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSB64D.C	MPL-2.0	No exact normalized match
+N140/NSS/NSSB64E.C	MPL-2.0	No exact normalized match
+N140/NSS/NSSB64T.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSBASE.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSBASET.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSCAPI.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSCKBI.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSCKEPV.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSCKFT.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSCKFW.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSCKFWC.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSCKFWT.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSCKG.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSCKMDT.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSCKT.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSDEV.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSDEVT.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSILCKT.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSILOCK.C	MPL-2.0	No exact normalized match
+N140/NSS/NSSILOCK.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSINIT.C	MPL-2.0	No exact normalized match
+N140/NSS/NSSL3AA1.C	MPL-2.0	No exact normalized match
+N140/NSS/NSSLD581.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSLOCKS.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSMKEY.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSPKI.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSPKIT.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSRENAM.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSRWLK.C	MPL-2.0	No exact normalized match
+N140/NSS/NSSRWLK.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSRWLKT.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSS94D7.C	MPL-2.0	No exact normalized match
+N140/NSS/NSSUTIL.H	MPL-2.0	No exact normalized match
+N140/NSS/NSSVER.C	MPL-2.0	No exact normalized match
+N140/NSS/OBJE7A84.C	MPL-2.0	No exact normalized match
+N140/NSS/OBJECT.C	MPL-2.0	No exact normalized match
+N140/NSS/OCSP.C	MPL-2.0	No exact normalized match
+N140/NSS/OCSP.H	MPL-2.0	No exact normalized match
+N140/NSS/OCSPI.H	MPL-2.0	No exact normalized match
+N140/NSS/OCSPSIG.C	MPL-2.0	No exact normalized match
+N140/NSS/OCSPT.H	MPL-2.0	No exact normalized match
+N140/NSS/OCSPTI.H	MPL-2.0	No exact normalized match
+N140/NSS/OIDSEB2A.C	MPL-2.0	No exact normalized match
+N140/NSS/OS2_ERR.C	MPL-2.0	No exact normalized match
+N140/NSS/OS2_ERR.H	MPL-2.0	No exact normalized match
+N140/NSS/OS2_RAND.C	MPL-2.0	No exact normalized match
+N140/NSS/P12.H	MPL-2.0	No exact normalized match
+N140/NSS/P12CREAT.C	MPL-2.0	No exact normalized match
+N140/NSS/P12D.C	MPL-2.0	No exact normalized match
+N140/NSS/P12DEC.C	MPL-2.0	No exact normalized match
+N140/NSS/P12E.C	MPL-2.0	No exact normalized match
+N140/NSS/P12EXP.C	MPL-2.0	No exact normalized match
+N140/NSS/P12LOCAL.C	MPL-2.0	No exact normalized match
+N140/NSS/P12LOCAL.H	MPL-2.0	No exact normalized match
+N140/NSS/P12PLCY.C	MPL-2.0	No exact normalized match
+N140/NSS/P12PLCY.H	MPL-2.0	No exact normalized match
+N140/NSS/P12T.H	MPL-2.0	No exact normalized match
+N140/NSS/P12TMPL.C	MPL-2.0	No exact normalized match
+N140/NSS/P7COMMON.C	MPL-2.0	No exact normalized match
+N140/NSS/P7CREATE.C	MPL-2.0	No exact normalized match
+N140/NSS/P7DECODE.C	MPL-2.0	No exact normalized match
+N140/NSS/P7ENCODE.C	MPL-2.0	No exact normalized match
+N140/NSS/P7LOCAL.C	MPL-2.0	No exact normalized match
+N140/NSS/P7LOCAL.H	MPL-2.0	No exact normalized match
+N140/NSS/PADBUF.C	MPL-2.0	No exact normalized match
+N140/NSS/PAGE.H	No recognized marker	No exact normalized match
+N140/NSS/PCERT.H	MPL-2.0	No exact normalized match
+N140/NSS/PCERTDB.C	MPL-2.0	No exact normalized match
+N140/NSS/PCERTT.H	MPL-2.0	No exact normalized match
+N140/NSS/PI.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11893C.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11AKEY.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11AUTH.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11CERT.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11CXT.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11DB.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11ERR.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11FUNC.H	MPL-2.0	No exact normalized match
+N140/NSS/PK11KEA.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11LIST.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11LOAD.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11MECH.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11NOBJ.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11OBJ.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11PARS.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11PBE.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11PK12.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11PQG.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11PQG.H	MPL-2.0	No exact normalized match
+N140/NSS/PK11PRIV.H	MPL-2.0	No exact normalized match
+N140/NSS/PK11PUB.H	MPL-2.0	No exact normalized match
+N140/NSS/PK11SDR.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11SDR.H	MPL-2.0	No exact normalized match
+N140/NSS/PK11SKEY.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11SLOT.C	MPL-2.0	No exact normalized match
+N140/NSS/PK11UTIL.C	MPL-2.0	No exact normalized match
+N140/NSS/PKCS11.C	MPL-2.0	No exact normalized match
+N140/NSS/PKCS11.H	MPL-2.0	No exact normalized match
+N140/NSS/PKCS11C.C	MPL-2.0	No exact normalized match
+N140/NSS/PKCS11F.H	MPL-2.0	No exact normalized match
+N140/NSS/PKCS11I.H	MPL-2.0	No exact normalized match
+N140/NSS/PKCS11N.H	MPL-2.0	No exact normalized match
+N140/NSS/PKCS11NI.H	MPL-2.0	No exact normalized match
+N140/NSS/PKCS11P.H	MPL-2.0	No exact normalized match
+N140/NSS/PKCS11T.H	MPL-2.0	No exact normalized match
+N140/NSS/PKCS11U.C	MPL-2.0	No exact normalized match
+N140/NSS/PKCS11U.H	MPL-2.0	No exact normalized match
+N140/NSS/PKCS12.H	MPL-2.0	No exact normalized match
+N140/NSS/PKCS12T.H	MPL-2.0	No exact normalized match
+N140/NSS/PKCS7T.H	MPL-2.0	No exact normalized match
+N140/NSS/PKI.H	MPL-2.0	No exact normalized match
+N140/NSS/PKI3HACK.C	MPL-2.0	No exact normalized match
+N140/NSS/PKI3HACK.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIBASE.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIM.H	MPL-2.0	No exact normalized match
+N140/NSS/PKISTORE.C	MPL-2.0	No exact normalized match
+N140/NSS/PKISTORE.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIT.H	MPL-2.0	No exact normalized match
+N140/NSS/PKITM.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX0148.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX019C.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX01B2.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX01F3.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX0276.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX02B2.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX034E.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX03F6.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX0415.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX065A.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX06D9.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX08B7.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX0B68.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX0E88.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX1040.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX1071.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX10DC.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX11DC.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX12BD.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX12F7.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX14DC.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX1610.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX16D2.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX18DB.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX1A3C.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX210B.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX2259.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX2383.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX244B.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX25FB.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX2756.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX27E4.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX2D52.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX2E49.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX2E51.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX2E7A.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX32CD.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX3708.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX3A44.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX3BFF.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX3E7B.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX3FCD.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX40D5.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX40FA.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX4151.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX44B0.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX44BE.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX45ED.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX4802.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX4985.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX4BEE.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX4BF6.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX4C29.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX511F.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX5B0D.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX5B12.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX5F1D.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX63DA.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX66C5.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX696E.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX6AC0.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX6FBD.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX7104.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX7308.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX749F.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX7628.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX772F.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX78FB.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX7B3E.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX7CC3.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX7D8D.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX7F90.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX8098.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX814E.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX82F8.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX834B.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX8362.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX83F1.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX8626.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX8A52.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX8B36.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX8DA4.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX8E23.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX8E7F.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX8EEA.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX8F5D.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX8FCB.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX9322.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX9425.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX959D.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX96EC.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX975B.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX977E.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX9792.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIX9A6B.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIX9D8A.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXA0A9.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXA2BB.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXA481.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXA530.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXA884.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXAA34.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXAC21.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXACE8.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXAE6F.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXAED9.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXAF0C.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXB15D.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXB19A.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXB225.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXB228.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXB25A.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXB314.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXB344.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXB651.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXB853.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXB8B4.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXB96B.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXB96F.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXBDFC.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXC2E8.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXC527.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXC66F.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXC764.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXC97F.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXC9CA.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXCCBB.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXD01E.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXD40C.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXD838.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXD85A.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXD96A.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXDC07.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXDCB1.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXDF6E.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXDFB6.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXE1D1.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXE1D3.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXE1F3.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXE4BC.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXE4E1.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXEB66.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXECE4.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXECF8.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXEF02.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXEF98.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXF000.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXF031.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXF0B6.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXF17E.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXF38E.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXF4F2.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXF6FD.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXF744.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXF7B2.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXF800.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXF95A.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXF975.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXFD0B.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXFD2B.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXFD6A.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXFE47.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXFE8E.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXFE9D.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXFF8B.C	MPL-2.0	No exact normalized match
+N140/NSS/PKIXFFE9.H	MPL-2.0	No exact normalized match
+N140/NSS/PKIXT.H	MPL-2.0	No exact normalized match
+N140/NSS/POLCYXTN.C	MPL-2.0	No exact normalized match
+N140/NSS/PORTREG.C	MPL-2.0	No exact normalized match
+N140/NSS/PORTREG.H	MPL-2.0	No exact normalized match
+N140/NSS/PQG.C	MPL-2.0	No exact normalized match
+N140/NSS/PQG.H	MPL-2.0	No exact normalized match
+N140/NSS/PREENC.H	MPL-2.0	No exact normalized match
+N140/NSS/PRELIB.C	MPL-2.0	No exact normalized match
+N140/NSS/PRIMEGEN.C	MPL-2.0	No exact normalized match
+N140/NSS/PRIMES.C	MPL-2.0	No exact normalized match
+N140/NSS/PRNG.C	MPL-2.0	No exact normalized match
+N140/NSS/QUEUE.H	No recognized marker	No exact normalized match
+N140/NSS/QUICKDER.C	MPL-2.0	No exact normalized match
+N140/NSS/RAWHASH.C	MPL-2.0	No exact normalized match
+N140/NSS/RESPCLI.C	MPL-2.0	No exact normalized match
+N140/NSS/RESPCMN.C	MPL-2.0	No exact normalized match
+N140/NSS/RIJN7B54.C	MPL-2.0	No exact normalized match
+N140/NSS/RIJNDAEL.C	MPL-2.0	No exact normalized match
+N140/NSS/RIJNDAEL.H	MPL-2.0	No exact normalized match
+N140/NSS/RSA.C	MPL-2.0	No exact normalized match
+N140/NSS/RSAWRAPR.C	MPL-2.0	No exact normalized match
+N140/NSS/SDB.C	MPL-2.0	No exact normalized match
+N140/NSS/SDB.H	MPL-2.0	No exact normalized match
+N140/NSS/SEARCH.H	No recognized marker	No exact normalized match
+N140/NSS/SECALGID.C	MPL-2.0	No exact normalized match
+N140/NSS/SECASN1.H	MPL-2.0	No exact normalized match
+N140/NSS/SECASN1D.C	MPL-2.0	No exact normalized match
+N140/NSS/SECASN1E.C	MPL-2.0	No exact normalized match
+N140/NSS/SECASN1T.H	MPL-2.0	No exact normalized match
+N140/NSS/SECASN1U.C	MPL-2.0	No exact normalized match
+N140/NSS/SECCOMON.H	MPL-2.0	No exact normalized match
+N140/NSS/SECDER.H	MPL-2.0	No exact normalized match
+N140/NSS/SECDERT.H	MPL-2.0	No exact normalized match
+N140/NSS/SECDIG.C	MPL-2.0	No exact normalized match
+N140/NSS/SECDIG.H	MPL-2.0	No exact normalized match
+N140/NSS/SECDIGT.H	MPL-2.0	No exact normalized match
+N140/NSS/SECERR.H	MPL-2.0	No exact normalized match
+N140/NSS/SECERRS.H	MPL-2.0	No exact normalized match
+N140/NSS/SECHASH.C	MPL-2.0	No exact normalized match
+N140/NSS/SECHASH.H	MPL-2.0	No exact normalized match
+N140/NSS/SECITEM.C	MPL-2.0	No exact normalized match
+N140/NSS/SECITEM.H	MPL-2.0	No exact normalized match
+N140/NSS/SECKEY.C	MPL-2.0	No exact normalized match
+N140/NSS/SECLOAD.C	MPL-2.0	No exact normalized match
+N140/NSS/SECMIME.C	MPL-2.0	No exact normalized match
+N140/NSS/SECMIME.H	MPL-2.0	No exact normalized match
+N140/NSS/SECMOD.H	MPL-2.0	No exact normalized match
+N140/NSS/SECMODI.H	MPL-2.0	No exact normalized match
+N140/NSS/SECMODT.H	MPL-2.0	No exact normalized match
+N140/NSS/SECMODTI.H	MPL-2.0	No exact normalized match
+N140/NSS/SECMPI.H	MPL-2.0	No exact normalized match
+N140/NSS/SECNAME.C	MPL-2.0	No exact normalized match
+N140/NSS/SECOID.C	MPL-2.0	No exact normalized match
+N140/NSS/SECOID.H	MPL-2.0	No exact normalized match
+N140/NSS/SECOIDT.H	MPL-2.0	No exact normalized match
+N140/NSS/SECPKCS5.H	MPL-2.0	No exact normalized match
+N140/NSS/SECPKCS7.H	MPL-2.0	No exact normalized match
+N140/NSS/SECPLCY.C	MPL-2.0	No exact normalized match
+N140/NSS/SECPLCY.H	MPL-2.0	No exact normalized match
+N140/NSS/SECPORT.C	MPL-2.0	No exact normalized match
+N140/NSS/SECPORT.H	MPL-2.0	No exact normalized match
+N140/NSS/SECRNG.H	MPL-2.0	No exact normalized match
+N140/NSS/SECSIGN.C	MPL-2.0	No exact normalized match
+N140/NSS/SECTIME.C	MPL-2.0	No exact normalized match
+N140/NSS/SECVFY.C	MPL-2.0	No exact normalized match
+N140/NSS/SEED.C	MPL-2.0	No exact normalized match
+N140/NSS/SEED.H	MPL-2.0	No exact normalized match
+N140/NSS/SERVGET.C	MPL-2.0	No exact normalized match
+N140/NSS/SESSDBDC.C	MPL-2.0	No exact normalized match
+N140/NSS/SESSION.C	MPL-2.0	No exact normalized match
+N140/NSS/SESSOBJ.C	MPL-2.0	No exact normalized match
+N140/NSS/SFTKDB.C	MPL-2.0	No exact normalized match
+N140/NSS/SFTKDB.H	MPL-2.0	No exact normalized match
+N140/NSS/SFTKDBT.H	MPL-2.0	No exact normalized match
+N140/NSS/SFTKDBTI.H	MPL-2.0	No exact normalized match
+N140/NSS/SFTKHMAC.C	MPL-2.0	No exact normalized match
+N140/NSS/SFTKPARS.C	MPL-2.0	No exact normalized match
+N140/NSS/SFTKPARS.H	MPL-2.0	No exact normalized match
+N140/NSS/SFTKPWD.C	MPL-2.0	No exact normalized match
+N140/NSS/SHA256.H	MPL-2.0	No exact normalized match
+N140/NSS/SHA512.C	MPL-2.0	No exact normalized match
+N140/NSS/SHA_FAST.C	MPL-2.0	No exact normalized match
+N140/NSS/SHA_FAST.H	MPL-2.0	No exact normalized match
+N140/NSS/SHSIGN.H	MPL-2.0	No exact normalized match
+N140/NSS/SHVFY.C	MPL-2.0	No exact normalized match
+N140/NSS/SIEVE.C	MPL-2.0	No exact normalized match
+N140/NSS/SLOT.C	MPL-2.0	No exact normalized match
+N140/NSS/SLOTBA62.C	MPL-2.0	No exact normalized match
+N140/NSS/SMIM1061.C	MPL-2.0	No exact normalized match
+N140/NSS/SMIM62F3.C	MPL-2.0	No exact normalized match
+N140/NSS/SMIME.H	MPL-2.0	No exact normalized match
+N140/NSS/SMIMESYM.C	MPL-2.0	No exact normalized match
+N140/NSS/SMIMEVER.C	MPL-2.0	No exact normalized match
+N140/NSS/SNPRINTF.C	No recognized marker	No exact normalized match
+N140/NSS/SOFTKVER.C	MPL-2.0	No exact normalized match
+N140/NSS/SOFTKVER.H	MPL-2.0	No exact normalized match
+N140/NSS/SOFTOKEN.H	MPL-2.0	No exact normalized match
+N140/NSS/SOFTOKNT.H	MPL-2.0	No exact normalized match
+N140/NSS/SQLITE3.C	No recognized marker	No exact normalized match
+N140/NSS/SQLITE3.H	No recognized marker	No exact normalized match
+N140/NSS/SSL.H	MPL-2.0	No exact normalized match
+N140/NSS/SSL3CON.C	MPL-2.0; zlib mention	No exact normalized match
+N140/NSS/SSL3ECC.C	MPL-2.0	No exact normalized match
+N140/NSS/SSL3EXT.C	MPL-2.0	No exact normalized match
+N140/NSS/SSL3GTHR.C	MPL-2.0	No exact normalized match
+N140/NSS/SSL3PROT.H	MPL-2.0	No exact normalized match
+N140/NSS/SSLAUTH.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLCON.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLDEF.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLEA911.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLENUM.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLERR.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLERR.H	MPL-2.0	No exact normalized match
+N140/NSS/SSLERRS.H	MPL-2.0	No exact normalized match
+N140/NSS/SSLGATHR.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLIMPL.H	MPL-2.0	No exact normalized match
+N140/NSS/SSLINFO.C	MPL-2.0; zlib mention	No exact normalized match
+N140/NSS/SSLINIT.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLMUTEX.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLMUTEX.H	MPL-2.0	No exact normalized match
+N140/NSS/SSLNONCE.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLPROTO.H	MPL-2.0	No exact normalized match
+N140/NSS/SSLR744E.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLSECUR.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLSNCE.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLSOCK.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLT.H	MPL-2.0	No exact normalized match
+N140/NSS/SSLTRACE.C	MPL-2.0	No exact normalized match
+N140/NSS/SSLVER.C	MPL-2.0	No exact normalized match
+N140/NSS/STANFF4D.C	MPL-2.0	No exact normalized match
+N140/NSS/STAT5F96.C	MPL-2.0	No exact normalized match
+N140/NSS/STATB91D.C	MPL-2.0	No exact normalized match
+N140/NSS/STRERROR.C	No recognized marker	No exact normalized match
+N140/NSS/STUBS.C	MPL-2.0	No exact normalized match
+N140/NSS/STUBS.H	MPL-2.0	No exact normalized match
+N140/NSS/SYMMKEY.C	MPL-2.0	No exact normalized match
+N140/NSS/SYSRAND.C	MPL-2.0	No exact normalized match
+N140/NSS/TDCACHE.C	MPL-2.0	No exact normalized match
+N140/NSS/TEMP3604.C	MPL-2.0	No exact normalized match
+N140/NSS/TESTINFO.C	MPL-2.0	No exact normalized match
+N140/NSS/TLSPFEF0.C	MPL-2.0	No exact normalized match
+N140/NSS/TLSPRF.C	MPL-2.0	No exact normalized match
+N140/NSS/TOKED255.C	MPL-2.0	No exact normalized match
+N140/NSS/TOKEN.C	MPL-2.0	No exact normalized match
+N140/NSS/TRACKER.C	MPL-2.0	No exact normalized match
+N140/NSS/TREES.C	zlib mention	No exact normalized match
+N140/NSS/TREES.H	MPL-2.0; zlib mention	No exact normalized match
+N140/NSS/TRUSA470.C	MPL-2.0	No exact normalized match
+N140/NSS/UNCOMPR.C	zlib mention	No exact normalized match
+N140/NSS/UNIX38B6.C	MPL-2.0	No exact normalized match
+N140/NSS/UNIX_ERR.C	MPL-2.0	No exact normalized match
+N140/NSS/UNIX_ERR.H	MPL-2.0	No exact normalized match
+N140/NSS/UTF8.C	MPL-2.0	No exact normalized match
+N140/NSS/UTF8D6A9.C	MPL-2.0	No exact normalized match
+N140/NSS/UTIL3812.H	MPL-2.0	No exact normalized match
+N140/NSS/UTIL6733.H	MPL-2.0	No exact normalized match
+N140/NSS/UTILMOD.C	MPL-2.0	No exact normalized match
+N140/NSS/UTILMODT.H	MPL-2.0	No exact normalized match
+N140/NSS/UTILPARS.C	MPL-2.0	No exact normalized match
+N140/NSS/UTILPARS.H	MPL-2.0	No exact normalized match
+N140/NSS/UTILWRAP.C	MPL-2.0	No exact normalized match
+N140/NSS/VIS_BE38.H	MPL-2.0	No exact normalized match
+N140/NSS/WIN32ERR.C	MPL-2.0	No exact normalized match
+N140/NSS/WIN32ERR.H	MPL-2.0	No exact normalized match
+N140/NSS/WINFILE.H	No recognized marker	No exact normalized match
+N140/NSS/WIN_RAND.C	MPL-2.0	No exact normalized match
+N140/NSS/WRAP.C	MPL-2.0	No exact normalized match
+N140/NSS/XAUTHKID.C	MPL-2.0	No exact normalized match
+N140/NSS/XBSCONST.C	MPL-2.0	No exact normalized match
+N140/NSS/XCONST.C	MPL-2.0	No exact normalized match
+N140/NSS/XCONST.H	MPL-2.0	No exact normalized match
+N140/NSS/XCRLDIST.C	MPL-2.0	No exact normalized match
+N140/NSS/ZCONF.H	zlib mention	No exact normalized match
+N140/NSS/ZLIB.H	zlib mention	No exact normalized match
+N140/NSS/ZUTIL.C	zlib mention	No exact normalized match
+N140/NSS/ZUTIL.H	zlib mention	No exact normalized match
+N140/PORT/ABI140.C	No recognized marker	No exact normalized match
+N140/PORT/NSS140.C	No recognized marker	No exact normalized match
+N140/PORT/XKONCE.C	No recognized marker	No exact normalized match
+N140/REF/PRDIR.C	MPL-2.0	No exact normalized match
+N140/REF/PRENV.C	MPL-2.0	No exact normalized match
+N140/REF/PRERROR.C	MPL-2.0	No exact normalized match
+N140/REF/PRERRORT.C	MPL-2.0	No exact normalized match
+N140/REF/PRFILE.C	MPL-2.0	No exact normalized match
+N140/REF/PRINIT.C	MPL-2.0	No exact normalized match
+N140/REF/PRIOMETH.C	MPL-2.0	No exact normalized match
+N140/REF/PRLAYER.C	MPL-2.0	No exact normalized match
+N140/REF/PRLINK.C	MPL-2.0	No exact normalized match
+N140/REF/PRLONG.C	MPL-2.0	No exact normalized match
+N140/REF/PRPRF.C	MPL-2.0	No exact normalized match
+N140/REF/PRRNG.C	MPL-2.0	No exact normalized match
+N140/REF/PRSOCKET.C	MPL-2.0	No exact normalized match
+N140/REF/PRSYSTEM.C	MPL-2.0	No exact normalized match
+N140/REF/PRTIME.C	MPL-2.0	No exact normalized match
+N140C/ALG1485.C	MPL-2.0	No exact normalized match
+N140C/ALGHMAC.H	MPL-2.0	No exact normalized match
+N140C/ARENA.C	MPL-2.0	No exact normalized match
+N140C/BASE.H	MPL-2.0	No exact normalized match
+N140C/BASE64.H	MPL-2.0	No exact normalized match
+N140C/BASET.H	MPL-2.0	No exact normalized match
+N140C/BLAPI.H	MPL-2.0	No exact normalized match
+N140C/BLAPIT.H	MPL-2.0	No exact normalized match
+N140C/CERT.H	MPL-2.0	No exact normalized match
+N140C/CERT73C4.C	MPL-2.0	No exact normalized match
+N140C/CERTB29B.C	MPL-2.0	No exact normalized match
+N140C/CERTBD44.C	MPL-2.0	No exact normalized match
+N140C/CERTDB.C	MPL-2.0	No exact normalized match
+N140C/CERTDB.H	MPL-2.0	No exact normalized match
+N140C/CERTHIGH.C	MPL-2.0	No exact normalized match
+N140C/CERTHTML.C	MPL-2.0	No exact normalized match
+N140C/CERTI.H	MPL-2.0	No exact normalized match
+N140C/CERTT.H	MPL-2.0	No exact normalized match
+N140C/CERTV3.C	MPL-2.0	No exact normalized match
+N140C/CERTVFY.C	MPL-2.0	No exact normalized match
+N140C/CERTXUTL.C	MPL-2.0	No exact normalized match
+N140C/CERTXUTL.H	MPL-2.0	No exact normalized match
+N140C/CKHELPER.C	MPL-2.0	No exact normalized match
+N140C/CKHELPER.H	MPL-2.0	No exact normalized match
+N140C/CMSR028B.H	MPL-2.0	No exact normalized match
+N140C/CRL.C	MPL-2.0	No exact normalized match
+N140C/CRLV2.C	MPL-2.0	No exact normalized match
+N140C/CRYPC65C.C	MPL-2.0	No exact normalized match
+N140C/CRYPTOHI.H	MPL-2.0	No exact normalized match
+N140C/CRYPTOHT.H	MPL-2.0	No exact normalized match
+N140C/DEBU518A.C	MPL-2.0	No exact normalized match
+N140C/DEV.H	MPL-2.0	No exact normalized match
+N140C/DEV3HACK.C	MPL-2.0	No exact normalized match
+N140C/DEV3HACK.H	MPL-2.0	No exact normalized match
+N140C/DEVM.H	MPL-2.0	No exact normalized match
+N140C/DEVSLOT.C	MPL-2.0	No exact normalized match
+N140C/DEVT.H	MPL-2.0	No exact normalized match
+N140C/DEVTM.H	MPL-2.0	No exact normalized match
+N140C/DEVTOKEN.C	MPL-2.0	No exact normalized match
+N140C/DEVUTIL.C	MPL-2.0	No exact normalized match
+N140C/DSAUTIL.C	MPL-2.0	No exact normalized match
+N140C/ECLEXP.H	MPL-2.0	No exact normalized match
+N140C/ERROR.C	MPL-2.0	No exact normalized match
+N140C/ERRORVAL.C	MPL-2.0	No exact normalized match
+N140C/GENNAME.C	MPL-2.0	No exact normalized match
+N140C/GENNAME.H	MPL-2.0	No exact normalized match
+N140C/HASH.C	MPL-2.0	No exact normalized match
+N140C/HASHOPS.C	MPL-2.0	No exact normalized match
+N140C/HASHT.H	MPL-2.0	No exact normalized match
+N140C/ITEM.C	MPL-2.0	No exact normalized match
+N140C/KEY.H	MPL-2.0	No exact normalized match
+N140C/KEYHI.H	MPL-2.0	No exact normalized match
+N140C/KEYI.H	MPL-2.0	No exact normalized match
+N140C/KEYT.H	MPL-2.0	No exact normalized match
+N140C/KEYTHI.H	MPL-2.0	No exact normalized match
+N140C/LIBC.C	MPL-2.0	No exact normalized match
+N140C/LIST.C	MPL-2.0	No exact normalized match
+N140C/M7COMP.H	No recognized marker	No exact normalized match
+N140C/M7LL140.H	No recognized marker	No exact normalized match
+N140C/NSS.H	MPL-2.0	No exact normalized match
+N140C/NSSB64.H	MPL-2.0	No exact normalized match
+N140C/NSSB64T.H	MPL-2.0	No exact normalized match
+N140C/NSSBASE.H	MPL-2.0	No exact normalized match
+N140C/NSSBASET.H	MPL-2.0	No exact normalized match
+N140C/NSSDEV.H	MPL-2.0	No exact normalized match
+N140C/NSSDEVT.H	MPL-2.0	No exact normalized match
+N140C/NSSILCKT.H	MPL-2.0	No exact normalized match
+N140C/NSSILOCK.H	MPL-2.0	No exact normalized match
+N140C/NSSINIT.C	MPL-2.0	No exact normalized match
+N140C/NSSPKI.H	MPL-2.0	No exact normalized match
+N140C/NSSPKIT.H	MPL-2.0	No exact normalized match
+N140C/NSSRWLK.H	MPL-2.0	No exact normalized match
+N140C/NSSRWLKT.H	MPL-2.0	No exact normalized match
+N140C/NSSUTIL.H	MPL-2.0	No exact normalized match
+N140C/NSSVER.C	MPL-2.0	No exact normalized match
+N140C/OCSP.C	MPL-2.0	No exact normalized match
+N140C/OCSP.H	MPL-2.0	No exact normalized match
+N140C/OCSPI.H	MPL-2.0	No exact normalized match
+N140C/OCSPT.H	MPL-2.0	No exact normalized match
+N140C/OCSPTI.H	MPL-2.0	No exact normalized match
+N140C/PK11AKEY.C	MPL-2.0	No exact normalized match
+N140C/PK11AUTH.C	MPL-2.0	No exact normalized match
+N140C/PK11CERT.C	MPL-2.0	No exact normalized match
+N140C/PK11CXT.C	MPL-2.0	No exact normalized match
+N140C/PK11ERR.C	MPL-2.0	No exact normalized match
+N140C/PK11FUNC.H	MPL-2.0	No exact normalized match
+N140C/PK11KEA.C	MPL-2.0	No exact normalized match
+N140C/PK11LIST.C	MPL-2.0	No exact normalized match
+N140C/PK11LOAD.C	MPL-2.0	No exact normalized match
+N140C/PK11MECH.C	MPL-2.0	No exact normalized match
+N140C/PK11NOBJ.C	MPL-2.0	No exact normalized match
+N140C/PK11OBJ.C	MPL-2.0	No exact normalized match
+N140C/PK11PARS.C	MPL-2.0	No exact normalized match
+N140C/PK11PBE.C	MPL-2.0	No exact normalized match
+N140C/PK11PRIV.H	MPL-2.0	No exact normalized match
+N140C/PK11PUB.H	MPL-2.0	No exact normalized match
+N140C/PK11SDR.C	MPL-2.0	No exact normalized match
+N140C/PK11SDR.H	MPL-2.0	No exact normalized match
+N140C/PK11SKEY.C	MPL-2.0	No exact normalized match
+N140C/PK11SLOT.C	MPL-2.0	No exact normalized match
+N140C/PK11UTIL.C	MPL-2.0	No exact normalized match
+N140C/PKCS11.H	MPL-2.0	No exact normalized match
+N140C/PKCS11F.H	MPL-2.0	No exact normalized match
+N140C/PKCS11N.H	MPL-2.0	No exact normalized match
+N140C/PKCS11P.H	MPL-2.0	No exact normalized match
+N140C/PKCS11T.H	MPL-2.0	No exact normalized match
+N140C/PKCS11U.H	MPL-2.0	No exact normalized match
+N140C/PKCS7T.H	MPL-2.0	No exact normalized match
+N140C/PKI.H	MPL-2.0	No exact normalized match
+N140C/PKI3HACK.C	MPL-2.0	No exact normalized match
+N140C/PKI3HACK.H	MPL-2.0	No exact normalized match
+N140C/PKIBASE.C	MPL-2.0	No exact normalized match
+N140C/PKIM.H	MPL-2.0	No exact normalized match
+N140C/PKISTORE.C	MPL-2.0	No exact normalized match
+N140C/PKISTORE.H	MPL-2.0	No exact normalized match
+N140C/PKIT.H	MPL-2.0	No exact normalized match
+N140C/PKITM.H	MPL-2.0	No exact normalized match
+N140C/PKIX.H	MPL-2.0	No exact normalized match
+N140C/PKIX019C.H	MPL-2.0	No exact normalized match
+N140C/PKIX03F6.H	MPL-2.0	No exact normalized match
+N140C/PKIX0415.H	MPL-2.0	No exact normalized match
+N140C/PKIX065A.H	MPL-2.0	No exact normalized match
+N140C/PKIX06D9.H	MPL-2.0	No exact normalized match
+N140C/PKIX08B7.H	MPL-2.0	No exact normalized match
+N140C/PKIX1040.H	MPL-2.0	No exact normalized match
+N140C/PKIX10DC.H	MPL-2.0	No exact normalized match
+N140C/PKIX11DC.H	MPL-2.0	No exact normalized match
+N140C/PKIX12F7.H	MPL-2.0	No exact normalized match
+N140C/PKIX14DC.H	MPL-2.0	No exact normalized match
+N140C/PKIX16D2.H	MPL-2.0	No exact normalized match
+N140C/PKIX210B.H	MPL-2.0	No exact normalized match
+N140C/PKIX25FB.H	MPL-2.0	No exact normalized match
+N140C/PKIX2E51.H	MPL-2.0	No exact normalized match
+N140C/PKIX2E7A.H	MPL-2.0	No exact normalized match
+N140C/PKIX3BFF.H	MPL-2.0	No exact normalized match
+N140C/PKIX40D5.H	MPL-2.0	No exact normalized match
+N140C/PKIX40FA.H	MPL-2.0	No exact normalized match
+N140C/PKIX44BE.H	MPL-2.0	No exact normalized match
+N140C/PKIX4802.H	MPL-2.0	No exact normalized match
+N140C/PKIX4BEE.H	MPL-2.0	No exact normalized match
+N140C/PKIX511F.H	MPL-2.0	No exact normalized match
+N140C/PKIX5B0D.H	MPL-2.0	No exact normalized match
+N140C/PKIX5F1D.H	MPL-2.0	No exact normalized match
+N140C/PKIX63DA.H	MPL-2.0	No exact normalized match
+N140C/PKIX66C5.H	MPL-2.0	No exact normalized match
+N140C/PKIX6AC0.H	MPL-2.0	No exact normalized match
+N140C/PKIX7104.H	MPL-2.0	No exact normalized match
+N140C/PKIX7628.H	MPL-2.0	No exact normalized match
+N140C/PKIX772F.H	MPL-2.0	No exact normalized match
+N140C/PKIX7B3E.H	MPL-2.0	No exact normalized match
+N140C/PKIX7D8D.H	MPL-2.0	No exact normalized match
+N140C/PKIX814E.H	MPL-2.0	No exact normalized match
+N140C/PKIX82F8.H	MPL-2.0	No exact normalized match
+N140C/PKIX83F1.H	MPL-2.0	No exact normalized match
+N140C/PKIX8A52.H	MPL-2.0	No exact normalized match
+N140C/PKIX8E7F.H	MPL-2.0	No exact normalized match
+N140C/PKIX8F5D.H	MPL-2.0	No exact normalized match
+N140C/PKIX8FCB.H	MPL-2.0	No exact normalized match
+N140C/PKIX96EC.H	MPL-2.0	No exact normalized match
+N140C/PKIX975B.H	MPL-2.0	No exact normalized match
+N140C/PKIX9A6B.H	MPL-2.0	No exact normalized match
+N140C/PKIX9D8A.H	MPL-2.0	No exact normalized match
+N140C/PKIXA0A9.H	MPL-2.0	No exact normalized match
+N140C/PKIXA2BB.H	MPL-2.0	No exact normalized match
+N140C/PKIXA481.H	MPL-2.0	No exact normalized match
+N140C/PKIXA530.H	MPL-2.0	No exact normalized match
+N140C/PKIXA884.H	MPL-2.0	No exact normalized match
+N140C/PKIXAC21.H	MPL-2.0	No exact normalized match
+N140C/PKIXACE8.H	MPL-2.0	No exact normalized match
+N140C/PKIXAF0C.H	MPL-2.0	No exact normalized match
+N140C/PKIXB15D.H	MPL-2.0	No exact normalized match
+N140C/PKIXB225.H	MPL-2.0	No exact normalized match
+N140C/PKIXB228.H	MPL-2.0	No exact normalized match
+N140C/PKIXB314.H	MPL-2.0	No exact normalized match
+N140C/PKIXB344.H	MPL-2.0	No exact normalized match
+N140C/PKIXB651.H	MPL-2.0	No exact normalized match
+N140C/PKIXB853.H	MPL-2.0	No exact normalized match
+N140C/PKIXB8B4.H	MPL-2.0	No exact normalized match
+N140C/PKIXC527.H	MPL-2.0	No exact normalized match
+N140C/PKIXC97F.H	MPL-2.0	No exact normalized match
+N140C/PKIXC9CA.H	MPL-2.0	No exact normalized match
+N140C/PKIXCCBB.H	MPL-2.0	No exact normalized match
+N140C/PKIXD40C.H	MPL-2.0	No exact normalized match
+N140C/PKIXDFB6.H	MPL-2.0	No exact normalized match
+N140C/PKIXEF02.H	MPL-2.0	No exact normalized match
+N140C/PKIXF031.H	MPL-2.0	No exact normalized match
+N140C/PKIXF4F2.H	MPL-2.0	No exact normalized match
+N140C/PKIXF7B2.H	MPL-2.0	No exact normalized match
+N140C/PKIXF975.H	MPL-2.0	No exact normalized match
+N140C/PKIXFD0B.H	MPL-2.0	No exact normalized match
+N140C/PKIXFE8E.H	MPL-2.0	No exact normalized match
+N140C/PKIXFFE9.H	MPL-2.0	No exact normalized match
+N140C/PKIXT.H	MPL-2.0	No exact normalized match
+N140C/POLCYXTN.C	MPL-2.0	No exact normalized match
+N140C/PORTREG.H	MPL-2.0	No exact normalized match
+N140C/SECASN1.H	MPL-2.0	No exact normalized match
+N140C/SECASN1T.H	MPL-2.0	No exact normalized match
+N140C/SECCOMON.H	MPL-2.0	No exact normalized match
+N140C/SECDER.H	MPL-2.0	No exact normalized match
+N140C/SECDERT.H	MPL-2.0	No exact normalized match
+N140C/SECDIG.H	MPL-2.0	No exact normalized match
+N140C/SECDIGT.H	MPL-2.0	No exact normalized match
+N140C/SECERR.H	MPL-2.0	No exact normalized match
+N140C/SECHASH.C	MPL-2.0	No exact normalized match
+N140C/SECHASH.H	MPL-2.0	No exact normalized match
+N140C/SECITEM.H	MPL-2.0	No exact normalized match
+N140C/SECKEY.C	MPL-2.0	No exact normalized match
+N140C/SECMOD.H	MPL-2.0	No exact normalized match
+N140C/SECMODI.H	MPL-2.0	No exact normalized match
+N140C/SECMODT.H	MPL-2.0	No exact normalized match
+N140C/SECMODTI.H	MPL-2.0	No exact normalized match
+N140C/SECNAME.C	MPL-2.0	No exact normalized match
+N140C/SECOID.H	MPL-2.0	No exact normalized match
+N140C/SECOIDT.H	MPL-2.0	No exact normalized match
+N140C/SECPKCS5.H	MPL-2.0	No exact normalized match
+N140C/SECPORT.H	MPL-2.0	No exact normalized match
+N140C/SECSIGN.C	MPL-2.0	No exact normalized match
+N140C/SECVFY.C	MPL-2.0	No exact normalized match
+N140C/SSLERR.H	MPL-2.0	No exact normalized match
+N140C/STANFF4D.C	MPL-2.0	No exact normalized match
+N140C/TDCACHE.C	MPL-2.0	No exact normalized match
+N140C/TRUSA470.C	MPL-2.0	No exact normalized match
+N140C/UTF8.C	MPL-2.0	No exact normalized match
+N140C/UTIL3812.H	MPL-2.0	No exact normalized match
+N140C/UTIL6733.H	MPL-2.0	No exact normalized match
+N140C/UTILMODT.H	MPL-2.0	No exact normalized match
+N140C/UTILPARS.H	MPL-2.0	No exact normalized match
+N140C/XAUTHKID.C	MPL-2.0	No exact normalized match
+N140C/XBSCONST.C	MPL-2.0	No exact normalized match
+N140C/XCONST.C	MPL-2.0	No exact normalized match
+N140C/XCONST.H	MPL-2.0	No exact normalized match
+N140C/XCRLDIST.C	MPL-2.0	No exact normalized match
+N140E/AESKF730.C	MPL-2.0	No exact normalized match
+N140E/ALG1485.C	MPL-2.0	No exact normalized match
+N140E/ALG2268.C	MPL-2.0	No exact normalized match
+N140E/ALGHMAC.H	MPL-2.0	No exact normalized match
+N140E/ARCFOUR.C	MPL-2.0	No exact normalized match
+N140E/ARENA.C	MPL-2.0	No exact normalized match
+N140E/BASE.H	MPL-2.0	No exact normalized match
+N140E/BASE64.H	MPL-2.0	No exact normalized match
+N140E/BASET.H	MPL-2.0	No exact normalized match
+N140E/BBS_RAND.H	MPL-2.0	No exact normalized match
+N140E/BLAPI.H	MPL-2.0	No exact normalized match
+N140E/BLAPII.H	MPL-2.0	No exact normalized match
+N140E/BLAPIT.H	MPL-2.0	No exact normalized match
+N140E/BUILTINS.H	MPL-2.0	No exact normalized match
+N140E/CAMELLIA.C	MPL-2.0	No exact normalized match
+N140E/CAMELLIA.H	MPL-2.0	No exact normalized match
+N140E/CDBHDL.H	MPL-2.0	No exact normalized match
+N140E/CDEFS.H	No recognized marker	No exact normalized match
+N140E/CERT.H	MPL-2.0	No exact normalized match
+N140E/CERTB29B.C	MPL-2.0	No exact normalized match
+N140E/CERTBD44.C	MPL-2.0	No exact normalized match
+N140E/CERTDB.C	MPL-2.0	No exact normalized match
+N140E/CERTDB.H	MPL-2.0	No exact normalized match
+N140E/CERTHIGH.C	MPL-2.0	No exact normalized match
+N140E/CERTHTML.C	MPL-2.0	No exact normalized match
+N140E/CERTI.H	MPL-2.0	No exact normalized match
+N140E/CERTT.H	MPL-2.0	No exact normalized match
+N140E/CERTV3.C	MPL-2.0	No exact normalized match
+N140E/CERTVFY.C	MPL-2.0	No exact normalized match
+N140E/CERTXUTL.C	MPL-2.0	No exact normalized match
+N140E/CERTXUTL.H	MPL-2.0	No exact normalized match
+N140E/CIFERFAM.H	MPL-2.0	No exact normalized match
+N140E/CK.H	MPL-2.0	No exact normalized match
+N140E/CKCAPI.H	MPL-2.0	No exact normalized match
+N140E/CKDBM.H	MPL-2.0	No exact normalized match
+N140E/CKFW.H	MPL-2.0	No exact normalized match
+N140E/CKFWM.H	MPL-2.0	No exact normalized match
+N140E/CKFWTM.H	MPL-2.0	No exact normalized match
+N140E/CKHELPER.C	MPL-2.0	No exact normalized match
+N140E/CKHELPER.H	MPL-2.0	No exact normalized match
+N140E/CKMD.H	MPL-2.0	No exact normalized match
+N140E/CKMK.H	MPL-2.0	No exact normalized match
+N140E/CKT.H	MPL-2.0	No exact normalized match
+N140E/CMMF.H	MPL-2.0	No exact normalized match
+N140E/CMMFI.H	MPL-2.0	No exact normalized match
+N140E/CMMFIT.H	MPL-2.0	No exact normalized match
+N140E/CMMFT.H	MPL-2.0	No exact normalized match
+N140E/CMS.H	MPL-2.0	No exact normalized match
+N140E/CMSLOCAL.H	MPL-2.0	No exact normalized match
+N140E/CMSR028B.H	MPL-2.0	No exact normalized match
+N140E/CMST.H	MPL-2.0	No exact normalized match
+N140E/CRC32.H	MPL-2.0	No exact normalized match
+N140E/CRL.C	MPL-2.0	No exact normalized match
+N140E/CRLV2.C	MPL-2.0	No exact normalized match
+N140E/CRMF.H	MPL-2.0	No exact normalized match
+N140E/CRMFFUT.H	MPL-2.0	No exact normalized match
+N140E/CRMFI.H	MPL-2.0	No exact normalized match
+N140E/CRMFIT.H	MPL-2.0	No exact normalized match
+N140E/CRMFT.H	MPL-2.0	No exact normalized match
+N140E/CRYPC65C.C	MPL-2.0	No exact normalized match
+N140E/CRYPTOHI.H	MPL-2.0	No exact normalized match
+N140E/CRYPTOHT.H	MPL-2.0	No exact normalized match
+N140E/CTR.H	MPL-2.0	No exact normalized match
+N140E/CTS.H	MPL-2.0	No exact normalized match
+N140E/CV140S.C	MPL-2.0	No exact normalized match
+N140E/CV140T.C	MPL-2.0	No exact normalized match
+N140E/DB933D.C	No recognized marker	No exact normalized match
+N140E/DBMSHIM.C	MPL-2.0	No exact normalized match
+N140E/DEBU518A.C	MPL-2.0	No exact normalized match
+N140E/DEFLATE.H	zlib mention	No exact normalized match
+N140E/DES.C	MPL-2.0	No exact normalized match
+N140E/DES.H	MPL-2.0	No exact normalized match
+N140E/DESBLAPI.C	MPL-2.0	No exact normalized match
+N140E/DEV.H	MPL-2.0	No exact normalized match
+N140E/DEV3HACK.C	MPL-2.0	No exact normalized match
+N140E/DEV3HACK.H	MPL-2.0	No exact normalized match
+N140E/DEVM.H	MPL-2.0	No exact normalized match
+N140E/DEVSLOT.C	MPL-2.0	No exact normalized match
+N140E/DEVT.H	MPL-2.0	No exact normalized match
+N140E/DEVTM.H	MPL-2.0	No exact normalized match
+N140E/DEVTOKEN.C	MPL-2.0	No exact normalized match
+N140E/DEVUTIL.C	MPL-2.0	No exact normalized match
+N140E/DH.C	MPL-2.0	No exact normalized match
+N140E/DIRENT.H	public domain mention	No exact normalized match
+N140E/DRBG.C	MPL-2.0	No exact normalized match
+N140E/DSA.C	MPL-2.0	No exact normalized match
+N140E/DSAUTIL.C	MPL-2.0	No exact normalized match
+N140E/EC.C	MPL-2.0	No exact normalized match
+N140E/EC.H	MPL-2.0	No exact normalized match
+N140E/EC2.H	MPL-2.0	No exact normalized match
+N140E/ECDECODE.C	MPL-2.0	No exact normalized match
+N140E/ECL.C	MPL-2.0	No exact normalized match
+N140E/ECL.H	MPL-2.0	No exact normalized match
+N140E/ECLCURVE.H	MPL-2.0	No exact normalized match
+N140E/ECLEXP.H	MPL-2.0	No exact normalized match
+N140E/ECLPRIV.H	MPL-2.0	No exact normalized match
+N140E/ECL_CDEC.C	MPL-2.0	No exact normalized match
+N140E/ECL_GF.C	MPL-2.0	No exact normalized match
+N140E/ECL_MULT.C	MPL-2.0	No exact normalized match
+N140E/ECP.H	MPL-2.0	No exact normalized match
+N140E/ECP_256.C	MPL-2.0	No exact normalized match
+N140E/ECP_521.C	MPL-2.0	No exact normalized match
+N140E/ECP_AFF.C	MPL-2.0	No exact normalized match
+N140E/ECP_FP.H	MPL-2.0	No exact normalized match
+N140E/ECP_JAC.C	MPL-2.0	No exact normalized match
+N140E/ECP_JM.C	MPL-2.0	No exact normalized match
+N140E/ECP_MONT.C	MPL-2.0	No exact normalized match
+N140E/EC_NAF.C	MPL-2.0	No exact normalized match
+N140E/ERROR.C	MPL-2.0	No exact normalized match
+N140E/ERRORVAL.C	MPL-2.0	No exact normalized match
+N140E/EXTERN.H	No recognized marker	No exact normalized match
+N140E/FIPSAUDT.C	MPL-2.0	No exact normalized match
+N140E/FIPSTEST.C	MPL-2.0	No exact normalized match
+N140E/FIPSTOKN.C	MPL-2.0	No exact normalized match
+N140E/GCM.H	MPL-2.0	No exact normalized match
+N140E/GENNAME.C	MPL-2.0	No exact normalized match
+N140E/GENNAME.H	MPL-2.0	No exact normalized match
+N140E/GZGUTS.H	zlib mention	No exact normalized match
+N140E/HASH.C	MPL-2.0	No exact normalized match
+N140E/HASH.H	No recognized marker	No exact normalized match
+N140E/HASH46FF.C	No recognized marker	No exact normalized match
+N140E/HASHOPS.C	MPL-2.0	No exact normalized match
+N140E/HASHT.H	MPL-2.0	No exact normalized match
+N140E/HASH_BUF.C	No recognized marker	No exact normalized match
+N140E/HMACCT.C	MPL-2.0	No exact normalized match
+N140E/HMACCT.H	MPL-2.0	No exact normalized match
+N140E/HSEARCH.H	No recognized marker	No exact normalized match
+N140E/H_BIGKEY.C	No recognized marker	No exact normalized match
+N140E/H_FUNC.C	No recognized marker	No exact normalized match
+N140E/H_LOG2.C	No recognized marker	No exact normalized match
+N140E/H_PAGE.C	No recognized marker	No exact normalized match
+N140E/INFFAST.H	zlib mention	No exact normalized match
+N140E/INFFIXED.H	MPL-2.0; zlib mention	No exact normalized match
+N140E/INFLATE.H	zlib mention	No exact normalized match
+N140E/INFTREES.H	zlib mention	No exact normalized match
+N140E/INTELAES.H	MPL-2.0	No exact normalized match
+N140E/INTELGCM.H	MPL-2.0	No exact normalized match
+N140E/ITEM.C	MPL-2.0	No exact normalized match
+N140E/JAR.H	MPL-2.0	No exact normalized match
+N140E/JARDS.H	MPL-2.0	No exact normalized match
+N140E/JARFILE.H	MPL-2.0	No exact normalized match
+N140E/JARINT.H	MPL-2.0	No exact normalized match
+N140E/JPAK5ADB.C	MPL-2.0	No exact normalized match
+N140E/JPAKE.C	MPL-2.0	No exact normalized match
+N140E/JZCONF.H	zlib mention	No exact normalized match
+N140E/JZLIB.H	zlib mention	No exact normalized match
+N140E/KEY.H	MPL-2.0	No exact normalized match
+N140E/KEYDB.C	MPL-2.0	No exact normalized match
+N140E/KEYDBI.H	MPL-2.0	No exact normalized match
+N140E/KEYHI.H	MPL-2.0	No exact normalized match
+N140E/KEYI.H	MPL-2.0	No exact normalized match
+N140E/KEYT.H	MPL-2.0	No exact normalized match
+N140E/KEYTHI.H	MPL-2.0	No exact normalized match
+N140E/LGATTR.C	MPL-2.0	No exact normalized match
+N140E/LGCREATE.C	MPL-2.0	No exact normalized match
+N140E/LGDB.H	MPL-2.0	No exact normalized match
+N140E/LGDEEC5E.C	MPL-2.0	No exact normalized match
+N140E/LGFIND.C	MPL-2.0	No exact normalized match
+N140E/LGGLUE.C	MPL-2.0	No exact normalized match
+N140E/LGGLUE.H	MPL-2.0	No exact normalized match
+N140E/LGINIT.C	MPL-2.0	No exact normalized match
+N140E/LGUTIL.C	MPL-2.0	No exact normalized match
+N140E/LIBC.C	MPL-2.0	No exact normalized match
+N140E/LIST.C	MPL-2.0	No exact normalized match
+N140E/LOADER.H	MPL-2.0	No exact normalized match
+N140E/LOGTAB.H	MPL-2.0	No exact normalized match
+N140E/LOWCERT.C	MPL-2.0	No exact normalized match
+N140E/LOWK268F.C	MPL-2.0	No exact normalized match
+N140E/LOWKE482.H	MPL-2.0	No exact normalized match
+N140E/LOWKEY.C	MPL-2.0	No exact normalized match
+N140E/LOWKEYI.H	MPL-2.0	No exact normalized match
+N140E/LOWKEYTI.H	MPL-2.0	No exact normalized match
+N140E/LOWKFE28.H	MPL-2.0	No exact normalized match
+N140E/LOWPBE.C	MPL-2.0	No exact normalized match
+N140E/LOWPBE.H	MPL-2.0	No exact normalized match
+N140E/M7COMP.H	No recognized marker	No exact normalized match
+N140E/M7LL140.H	No recognized marker	No exact normalized match
+N140E/MCOM_DB.H	No recognized marker	No exact normalized match
+N140E/MKTEMP.C	No recognized marker	No exact normalized match
+N140E/MONTMULF.H	MPL-2.0	No exact normalized match
+N140E/MPI.H	MPL-2.0	No exact normalized match
+N140E/MPICF3A7.H	MPL-2.0	No exact normalized match
+N140E/MPIPRIV.H	MPL-2.0	No exact normalized match
+N140E/MPLOGIC.H	MPL-2.0	No exact normalized match
+N140E/MPOOL.H	No recognized marker	No exact normalized match
+N140E/MPPRIME.H	MPL-2.0	No exact normalized match
+N140E/MP_GB41E.H	MPL-2.0	No exact normalized match
+N140E/MP_GF2M.H	MPL-2.0	No exact normalized match
+N140E/NCOMPAT.H	No recognized marker	No exact normalized match
+N140E/NSS.H	MPL-2.0	No exact normalized match
+N140E/NSSB64.H	MPL-2.0	No exact normalized match
+N140E/NSSB64T.H	MPL-2.0	No exact normalized match
+N140E/NSSBASE.H	MPL-2.0	No exact normalized match
+N140E/NSSBASET.H	MPL-2.0	No exact normalized match
+N140E/NSSCAPI.H	MPL-2.0	No exact normalized match
+N140E/NSSCKBI.H	MPL-2.0	No exact normalized match
+N140E/NSSCKEPV.H	MPL-2.0	No exact normalized match
+N140E/NSSCKFT.H	MPL-2.0	No exact normalized match
+N140E/NSSCKFW.H	MPL-2.0	No exact normalized match
+N140E/NSSCKFWC.H	MPL-2.0	No exact normalized match
+N140E/NSSCKFWT.H	MPL-2.0	No exact normalized match
+N140E/NSSCKG.H	MPL-2.0	No exact normalized match
+N140E/NSSCKMDT.H	MPL-2.0	No exact normalized match
+N140E/NSSCKT.H	MPL-2.0	No exact normalized match
+N140E/NSSDEV.H	MPL-2.0	No exact normalized match
+N140E/NSSDEVT.H	MPL-2.0	No exact normalized match
+N140E/NSSILCKT.H	MPL-2.0	No exact normalized match
+N140E/NSSILOCK.H	MPL-2.0	No exact normalized match
+N140E/NSSINIT.C	MPL-2.0	No exact normalized match
+N140E/NSSLD581.H	MPL-2.0	No exact normalized match
+N140E/NSSLOCKS.H	MPL-2.0	No exact normalized match
+N140E/NSSMKEY.H	MPL-2.0	No exact normalized match
+N140E/NSSPKI.H	MPL-2.0	No exact normalized match
+N140E/NSSPKIT.H	MPL-2.0	No exact normalized match
+N140E/NSSRENAM.H	MPL-2.0	No exact normalized match
+N140E/NSSRWLK.H	MPL-2.0	No exact normalized match
+N140E/NSSRWLKT.H	MPL-2.0	No exact normalized match
+N140E/NSSUTIL.H	MPL-2.0	No exact normalized match
+N140E/NSSVER.C	MPL-2.0	No exact normalized match
+N140E/OCSP.C	MPL-2.0	No exact normalized match
+N140E/OCSP.H	MPL-2.0	No exact normalized match
+N140E/OCSPI.H	MPL-2.0	No exact normalized match
+N140E/OCSPT.H	MPL-2.0	No exact normalized match
+N140E/OCSPTI.H	MPL-2.0	No exact normalized match
+N140E/OS2_ERR.H	MPL-2.0	No exact normalized match
+N140E/P12.H	MPL-2.0	No exact normalized match
+N140E/P12LOCAL.H	MPL-2.0	No exact normalized match
+N140E/P12PLCY.H	MPL-2.0	No exact normalized match
+N140E/P12T.H	MPL-2.0	No exact normalized match
+N140E/P7LOCAL.H	MPL-2.0	No exact normalized match
+N140E/PADBUF.C	MPL-2.0	No exact normalized match
+N140E/PAGE.H	No recognized marker	No exact normalized match
+N140E/PCERT.H	MPL-2.0	No exact normalized match
+N140E/PCERTDB.C	MPL-2.0	No exact normalized match
+N140E/PCERTT.H	MPL-2.0	No exact normalized match
+N140E/PID140M.C	No recognized marker	No exact normalized match
+N140E/PK11AKEY.C	MPL-2.0	No exact normalized match
+N140E/PK11AUTH.C	MPL-2.0	No exact normalized match
+N140E/PK11CERT.C	MPL-2.0	No exact normalized match
+N140E/PK11CXT.C	MPL-2.0	No exact normalized match
+N140E/PK11DB.C	MPL-2.0	No exact normalized match
+N140E/PK11ERR.C	MPL-2.0	No exact normalized match
+N140E/PK11FUNC.H	MPL-2.0	No exact normalized match
+N140E/PK11KEA.C	MPL-2.0	No exact normalized match
+N140E/PK11LIST.C	MPL-2.0	No exact normalized match
+N140E/PK11LOAD.C	MPL-2.0	No exact normalized match
+N140E/PK11MECH.C	MPL-2.0	No exact normalized match
+N140E/PK11NOBJ.C	MPL-2.0	No exact normalized match
+N140E/PK11OBJ.C	MPL-2.0	No exact normalized match
+N140E/PK11PARS.C	MPL-2.0	No exact normalized match
+N140E/PK11PBE.C	MPL-2.0	No exact normalized match
+N140E/PK11PQG.H	MPL-2.0	No exact normalized match
+N140E/PK11PRIV.H	MPL-2.0	No exact normalized match
+N140E/PK11PUB.H	MPL-2.0	No exact normalized match
+N140E/PK11SDR.C	MPL-2.0	No exact normalized match
+N140E/PK11SDR.H	MPL-2.0	No exact normalized match
+N140E/PK11SKEY.C	MPL-2.0	No exact normalized match
+N140E/PK11SLOT.C	MPL-2.0	No exact normalized match
+N140E/PK11UTIL.C	MPL-2.0	No exact normalized match
+N140E/PKCS11.C	MPL-2.0	No exact normalized match
+N140E/PKCS11.H	MPL-2.0	No exact normalized match
+N140E/PKCS11C.C	MPL-2.0	No exact normalized match
+N140E/PKCS11F.H	MPL-2.0	No exact normalized match
+N140E/PKCS11I.H	MPL-2.0	No exact normalized match
+N140E/PKCS11N.H	MPL-2.0	No exact normalized match
+N140E/PKCS11NI.H	MPL-2.0	No exact normalized match
+N140E/PKCS11P.H	MPL-2.0	No exact normalized match
+N140E/PKCS11T.H	MPL-2.0	No exact normalized match
+N140E/PKCS11U.C	MPL-2.0	No exact normalized match
+N140E/PKCS11U.H	MPL-2.0	No exact normalized match
+N140E/PKCS12.H	MPL-2.0	No exact normalized match
+N140E/PKCS12T.H	MPL-2.0	No exact normalized match
+N140E/PKCS7T.H	MPL-2.0	No exact normalized match
+N140E/PKI.H	MPL-2.0	No exact normalized match
+N140E/PKI3HACK.C	MPL-2.0	No exact normalized match
+N140E/PKI3HACK.H	MPL-2.0	No exact normalized match
+N140E/PKIBASE.C	MPL-2.0	No exact normalized match
+N140E/PKIM.H	MPL-2.0	No exact normalized match
+N140E/PKISTORE.C	MPL-2.0	No exact normalized match
+N140E/PKISTORE.H	MPL-2.0	No exact normalized match
+N140E/PKIT.H	MPL-2.0	No exact normalized match
+N140E/PKITM.H	MPL-2.0	No exact normalized match
+N140E/PKIX.H	MPL-2.0	No exact normalized match
+N140E/PKIX019C.H	MPL-2.0	No exact normalized match
+N140E/PKIX01B2.H	MPL-2.0	No exact normalized match
+N140E/PKIX0276.H	MPL-2.0	No exact normalized match
+N140E/PKIX03F6.H	MPL-2.0	No exact normalized match
+N140E/PKIX0415.H	MPL-2.0	No exact normalized match
+N140E/PKIX065A.H	MPL-2.0	No exact normalized match
+N140E/PKIX06D9.H	MPL-2.0	No exact normalized match
+N140E/PKIX08B7.H	MPL-2.0	No exact normalized match
+N140E/PKIX1040.H	MPL-2.0	No exact normalized match
+N140E/PKIX10DC.H	MPL-2.0	No exact normalized match
+N140E/PKIX11DC.H	MPL-2.0	No exact normalized match
+N140E/PKIX12F7.H	MPL-2.0	No exact normalized match
+N140E/PKIX14DC.H	MPL-2.0	No exact normalized match
+N140E/PKIX1610.H	MPL-2.0	No exact normalized match
+N140E/PKIX16D2.H	MPL-2.0	No exact normalized match
+N140E/PKIX210B.H	MPL-2.0	No exact normalized match
+N140E/PKIX25FB.H	MPL-2.0	No exact normalized match
+N140E/PKIX27E4.H	MPL-2.0	No exact normalized match
+N140E/PKIX2E51.H	MPL-2.0	No exact normalized match
+N140E/PKIX2E7A.H	MPL-2.0	No exact normalized match
+N140E/PKIX3708.H	MPL-2.0	No exact normalized match
+N140E/PKIX3BFF.H	MPL-2.0	No exact normalized match
+N140E/PKIX40D5.H	MPL-2.0	No exact normalized match
+N140E/PKIX40FA.H	MPL-2.0	No exact normalized match
+N140E/PKIX4151.H	MPL-2.0	No exact normalized match
+N140E/PKIX44BE.H	MPL-2.0	No exact normalized match
+N140E/PKIX45ED.H	MPL-2.0	No exact normalized match
+N140E/PKIX4802.H	MPL-2.0	No exact normalized match
+N140E/PKIX4985.H	MPL-2.0	No exact normalized match
+N140E/PKIX4BEE.H	MPL-2.0	No exact normalized match
+N140E/PKIX511F.H	MPL-2.0	No exact normalized match
+N140E/PKIX5B0D.H	MPL-2.0	No exact normalized match
+N140E/PKIX5F1D.H	MPL-2.0	No exact normalized match
+N140E/PKIX63DA.H	MPL-2.0	No exact normalized match
+N140E/PKIX66C5.H	MPL-2.0	No exact normalized match
+N140E/PKIX6AC0.H	MPL-2.0	No exact normalized match
+N140E/PKIX7104.H	MPL-2.0	No exact normalized match
+N140E/PKIX7628.H	MPL-2.0	No exact normalized match
+N140E/PKIX772F.H	MPL-2.0	No exact normalized match
+N140E/PKIX7B3E.H	MPL-2.0	No exact normalized match
+N140E/PKIX7D8D.H	MPL-2.0	No exact normalized match
+N140E/PKIX7F90.H	MPL-2.0	No exact normalized match
+N140E/PKIX814E.H	MPL-2.0	No exact normalized match
+N140E/PKIX82F8.H	MPL-2.0	No exact normalized match
+N140E/PKIX83F1.H	MPL-2.0	No exact normalized match
+N140E/PKIX8A52.H	MPL-2.0	No exact normalized match
+N140E/PKIX8E7F.H	MPL-2.0	No exact normalized match
+N140E/PKIX8EEA.H	MPL-2.0	No exact normalized match
+N140E/PKIX8F5D.H	MPL-2.0	No exact normalized match
+N140E/PKIX8FCB.H	MPL-2.0	No exact normalized match
+N140E/PKIX96EC.H	MPL-2.0	No exact normalized match
+N140E/PKIX975B.H	MPL-2.0	No exact normalized match
+N140E/PKIX9A6B.H	MPL-2.0	No exact normalized match
+N140E/PKIX9D8A.H	MPL-2.0	No exact normalized match
+N140E/PKIXA0A9.H	MPL-2.0	No exact normalized match
+N140E/PKIXA2BB.H	MPL-2.0	No exact normalized match
+N140E/PKIXA481.H	MPL-2.0	No exact normalized match
+N140E/PKIXA530.H	MPL-2.0	No exact normalized match
+N140E/PKIXA884.H	MPL-2.0	No exact normalized match
+N140E/PKIXAC21.H	MPL-2.0	No exact normalized match
+N140E/PKIXACE8.H	MPL-2.0	No exact normalized match
+N140E/PKIXAF0C.H	MPL-2.0	No exact normalized match
+N140E/PKIXB15D.H	MPL-2.0	No exact normalized match
+N140E/PKIXB225.H	MPL-2.0	No exact normalized match
+N140E/PKIXB228.H	MPL-2.0	No exact normalized match
+N140E/PKIXB25A.H	MPL-2.0	No exact normalized match
+N140E/PKIXB314.H	MPL-2.0	No exact normalized match
+N140E/PKIXB344.H	MPL-2.0	No exact normalized match
+N140E/PKIXB651.H	MPL-2.0	No exact normalized match
+N140E/PKIXB853.H	MPL-2.0	No exact normalized match
+N140E/PKIXB8B4.H	MPL-2.0	No exact normalized match
+N140E/PKIXC527.H	MPL-2.0	No exact normalized match
+N140E/PKIXC97F.H	MPL-2.0	No exact normalized match
+N140E/PKIXC9CA.H	MPL-2.0	No exact normalized match
+N140E/PKIXCCBB.H	MPL-2.0	No exact normalized match
+N140E/PKIXD40C.H	MPL-2.0	No exact normalized match
+N140E/PKIXD838.H	MPL-2.0	No exact normalized match
+N140E/PKIXD96A.H	MPL-2.0	No exact normalized match
+N140E/PKIXDFB6.H	MPL-2.0	No exact normalized match
+N140E/PKIXE4BC.H	MPL-2.0	No exact normalized match
+N140E/PKIXEF02.H	MPL-2.0	No exact normalized match
+N140E/PKIXF031.H	MPL-2.0	No exact normalized match
+N140E/PKIXF4F2.H	MPL-2.0	No exact normalized match
+N140E/PKIXF7B2.H	MPL-2.0	No exact normalized match
+N140E/PKIXF975.H	MPL-2.0	No exact normalized match
+N140E/PKIXFD0B.H	MPL-2.0	No exact normalized match
+N140E/PKIXFE8E.H	MPL-2.0	No exact normalized match
+N140E/PKIXFFE9.H	MPL-2.0	No exact normalized match
+N140E/PKIXT.H	MPL-2.0	No exact normalized match
+N140E/POLCYXTN.C	MPL-2.0	No exact normalized match
+N140E/PORTREG.H	MPL-2.0	No exact normalized match
+N140E/PQG.C	MPL-2.0	No exact normalized match
+N140E/PQG.H	MPL-2.0	No exact normalized match
+N140E/PR140.C	No recognized marker	No exact normalized match
+N140E/PREENC.H	MPL-2.0	No exact normalized match
+N140E/QUEUE.H	No recognized marker	No exact normalized match
+N140E/RIJNDAEL.H	MPL-2.0	No exact normalized match
+N140E/RSA.C	MPL-2.0	No exact normalized match
+N140E/RSA140R.C	MPL-2.0	No exact normalized match
+N140E/RSAWRAPR.C	MPL-2.0	No exact normalized match
+N140E/SDB.H	MPL-2.0	No exact normalized match
+N140E/SEARCH.H	No recognized marker	No exact normalized match
+N140E/SECASN1.H	MPL-2.0	No exact normalized match
+N140E/SECASN1T.H	MPL-2.0	No exact normalized match
+N140E/SECCOMON.H	MPL-2.0	No exact normalized match
+N140E/SECDER.H	MPL-2.0	No exact normalized match
+N140E/SECDERT.H	MPL-2.0	No exact normalized match
+N140E/SECDIG.H	MPL-2.0	No exact normalized match
+N140E/SECDIGT.H	MPL-2.0	No exact normalized match
+N140E/SECERR.H	MPL-2.0	No exact normalized match
+N140E/SECERRS.H	MPL-2.0	No exact normalized match
+N140E/SECHASH.C	MPL-2.0	No exact normalized match
+N140E/SECHASH.H	MPL-2.0	No exact normalized match
+N140E/SECITEM.H	MPL-2.0	No exact normalized match
+N140E/SECKEY.C	MPL-2.0	No exact normalized match
+N140E/SECMIME.H	MPL-2.0	No exact normalized match
+N140E/SECMOD.H	MPL-2.0	No exact normalized match
+N140E/SECMODI.H	MPL-2.0	No exact normalized match
+N140E/SECMODT.H	MPL-2.0	No exact normalized match
+N140E/SECMODTI.H	MPL-2.0	No exact normalized match
+N140E/SECMPI.H	MPL-2.0	No exact normalized match
+N140E/SECNAME.C	MPL-2.0	No exact normalized match
+N140E/SECOID.H	MPL-2.0	No exact normalized match
+N140E/SECOIDT.H	MPL-2.0	No exact normalized match
+N140E/SECPKCS5.H	MPL-2.0	No exact normalized match
+N140E/SECPKCS7.H	MPL-2.0	No exact normalized match
+N140E/SECPLCY.H	MPL-2.0	No exact normalized match
+N140E/SECPORT.H	MPL-2.0	No exact normalized match
+N140E/SECRNG.H	MPL-2.0	No exact normalized match
+N140E/SECSIGN.C	MPL-2.0	No exact normalized match
+N140E/SECVFY.C	MPL-2.0	No exact normalized match
+N140E/SEED.C	MPL-2.0	No exact normalized match
+N140E/SEED.H	MPL-2.0	No exact normalized match
+N140E/SEED140.C	No recognized marker	No exact normalized match
+N140E/SEED141B.C	No recognized marker	No exact normalized match
+N140E/SFTKDB.C	MPL-2.0	No exact normalized match
+N140E/SFTKDB.H	MPL-2.0	No exact normalized match
+N140E/SFTKDBT.H	MPL-2.0	No exact normalized match
+N140E/SFTKDBTI.H	MPL-2.0	No exact normalized match
+N140E/SFTKHMAC.C	MPL-2.0	No exact normalized match
+N140E/SFTKPARS.C	MPL-2.0	No exact normalized match
+N140E/SFTKPARS.H	MPL-2.0	No exact normalized match
+N140E/SFTKPWD.C	MPL-2.0	No exact normalized match
+N140E/SHA256.H	MPL-2.0	No exact normalized match
+N140E/SHA_FAST.H	MPL-2.0	No exact normalized match
+N140E/SHSIGN.H	MPL-2.0	No exact normalized match
+N140E/SHVFY.C	MPL-2.0	No exact normalized match
+N140E/SMIME.H	MPL-2.0	No exact normalized match
+N140E/SOFTKVER.C	MPL-2.0	No exact normalized match
+N140E/SOFTKVER.H	MPL-2.0	No exact normalized match
+N140E/SOFTOKEN.H	MPL-2.0	No exact normalized match
+N140E/SOFTOKNT.H	MPL-2.0	No exact normalized match
+N140E/SQLITE3.H	No recognized marker	No exact normalized match
+N140E/SSL.H	MPL-2.0	No exact normalized match
+N140E/SSL3PROT.H	MPL-2.0	No exact normalized match
+N140E/SSLERR.H	MPL-2.0	No exact normalized match
+N140E/SSLERRS.H	MPL-2.0	No exact normalized match
+N140E/SSLIMPL.H	MPL-2.0	No exact normalized match
+N140E/SSLMUTEX.H	MPL-2.0	No exact normalized match
+N140E/SSLPROTO.H	MPL-2.0	No exact normalized match
+N140E/SSLT.H	MPL-2.0	No exact normalized match
+N140E/ST140S.C	MPL-2.0	No exact normalized match
+N140E/ST140T.C	MPL-2.0	No exact normalized match
+N140E/STANFF4D.C	MPL-2.0	No exact normalized match
+N140E/STUBS.H	MPL-2.0	No exact normalized match
+N140E/TDCACHE.C	MPL-2.0	No exact normalized match
+N140E/TLSPRF.C	MPL-2.0	No exact normalized match
+N140E/TREES.H	MPL-2.0; zlib mention	No exact normalized match
+N140E/TRUSA470.C	MPL-2.0	No exact normalized match
+N140E/UNIX_ERR.H	MPL-2.0	No exact normalized match
+N140E/UTF8.C	MPL-2.0	No exact normalized match
+N140E/UTIL3812.H	MPL-2.0	No exact normalized match
+N140E/UTIL6733.H	MPL-2.0	No exact normalized match
+N140E/UTILMODT.H	MPL-2.0	No exact normalized match
+N140E/UTILPARS.H	MPL-2.0	No exact normalized match
+N140E/VIS_BE38.H	MPL-2.0	No exact normalized match
+N140E/WIN32ERR.H	MPL-2.0	No exact normalized match
+N140E/WINFILE.H	No recognized marker	No exact normalized match
+N140E/XAUTHKID.C	MPL-2.0	No exact normalized match
+N140E/XBSCONST.C	MPL-2.0	No exact normalized match
+N140E/XCONST.C	MPL-2.0	No exact normalized match
+N140E/XCONST.H	MPL-2.0	No exact normalized match
+N140E/XCRLDIST.C	MPL-2.0	No exact normalized match
+N140E/ZCONF.H	zlib mention	No exact normalized match
+N140E/ZLIB.H	zlib mention	No exact normalized match
+N140E/ZUTIL.H	zlib mention	No exact normalized match
+NAV138/DOCLOAD.CPP	NPL-1.0	M7:mozilla/webshell/src/nsDocLoader.cpp
+NAV138/LINKHAND.H	NPL-1.0	M7:mozilla/webshell/public/nsILinkHandler.h
+NAV138/WEBSHELL.CPP	NPL-1.0	M7:mozilla/webshell/src/nsWebShell.cpp
+NET/ABOUTURL.H	NPL-1.0	M7:mozilla/network/protocol/about/abouturl.h
+NET/ALLXPSTR.H	NPL-1.0	No exact normalized match
+NET/CACHE36B.H	NPL-1.0	M7:mozilla/network/cache/nu/public/CacheStubs.h
+NET/CDEFS.H	NPL-1.0	M7:mozilla/dbm/include/cdefs.h
+NET/CKUI119.CPP	No recognized marker	No exact normalized match
+NET/CLIENT.H	NPL-1.0	No exact normalized match
+NET/CL_TYPES.H	NPL-1.0	M7:mozilla/lib/liblayer/include/cl_types.h
+NET/CNETINIT.H	No recognized marker	M7:mozilla/network/client/cnetinit.h
+NET/COOKIES.H	NPL-1.0	M7:mozilla/network/protocol/http/cookies.h
+NET/CSID.H	NPL-1.0	M7:mozilla/include/csid.h
+NET/CTXTFUNC.H	NPL-1.0	No exact normalized match
+NET/CVACTIVE.H	NPL-1.0	M7:mozilla/network/cnvts/cvactive.h
+NET/CVCHUNK.C	NPL-1.0	No exact normalized match
+NET/CVCHUNK.H	NPL-1.0	M7:mozilla/network/cnvts/cvchunk.h
+NET/CVDISK.H	NPL-1.0	M7:mozilla/network/cnvts/cvdisk.h
+NET/CVEXTCON.H	NPL-1.0	M7:mozilla/network/cnvts/cvextcon.h
+NET/CVPLUGIN.H	NPL-1.0	M7:mozilla/network/cnvts/cvplugin.h
+NET/CVPROXY.H	NPL-1.0	M7:mozilla/network/cnvts/cvproxy.h
+NET/CVSIMPLE.C	NPL-1.0	No exact normalized match
+NET/CVSIMPLE.H	NPL-1.0	No exact normalized match
+NET/CVUNZIP.H	NPL-1.0	M7:mozilla/network/cnvts/cvunzip.h
+NET/CVVIEW.H	NPL-1.0	M7:mozilla/network/cnvts/cvview.h
+NET/DUMMY_NC.H	NPL-1.0	No exact normalized match
+NET/EDT.H	NPL-1.0	No exact normalized match
+NET/EXTCACHE.H	NPL-1.0	No exact normalized match
+NET/FE_PROTO.H	NPL-1.0	No exact normalized match
+NET/FILEURL.H	NPL-1.0	M7:mozilla/network/protocol/file/fileurl.h
+NET/FTPURL.H	NPL-1.0	M7:mozilla/network/protocol/ftp/ftpurl.h
+NET/GLHIST.H	NPL-1.0	M7:mozilla/include/glhist.h
+NET/GOPHURL.H	NPL-1.0	M7:mozilla/network/protocol/gopher/gophurl.h
+NET/GUI.H	NPL-1.0	M7:mozilla/include/gui.h
+NET/HTMLDLGS.H	No recognized marker	No exact normalized match
+NET/HTTPAUTH.H	NPL-1.0	No exact normalized match
+NET/HTTPURL.H	NPL-1.0	M7:mozilla/network/protocol/http/httpurl.h
+NET/ILIIM39F.H	NPL-1.0	No exact normalized match
+NET/ILISYB37.H	NPL-1.0	No exact normalized match
+NET/IL_STRM.H	NPL-1.0	M7:mozilla/modules/libimg/public/il_strm.h
+NET/IL_TYPES.H	NPL-1.0	No exact normalized match
+NET/INTL_CSI.H	NPL-1.0	No exact normalized match
+NET/JNI.H	No recognized marker	No exact normalized match
+NET/JNI_MD.H	NPL-1.0	No exact normalized match
+NET/JRI.H	NPL-1.0	No exact normalized match
+NET/JRITYPES.H	NPL-1.0	No exact normalized match
+NET/JRI_MD.H	NPL-1.0	No exact normalized match
+NET/JSAPI.H	NPL-1.0	No exact normalized match
+NET/JSCOMPAT.H	No recognized marker	No exact normalized match
+NET/JSCOOKIE.H	NPL-1.0	M7:mozilla/include/jscookie.h
+NET/JSCPUCFG.H	NPL-1.0	No exact normalized match
+NET/JSLONG.H	NPL-1.0	No exact normalized match
+NET/JSOSDEP.H	NPL-1.0	No exact normalized match
+NET/JSOTYPES.H	NPL-1.0	M7:mozilla/js/src/jsotypes.h
+NET/JSPUBTD.H	NPL-1.0	No exact normalized match
+NET/JSTYPES.H	NPL-1.0	No exact normalized match
+NET/LIBEVENT.H	NPL-1.0	No exact normalized match
+NET/LIBI18N.H	NPL-1.0	No exact normalized match
+NET/LIBIMG.H	NPL-1.0	No exact normalized match
+NET/LIBMIME.H	NPL-1.0	No exact normalized match
+NET/LIBMOCHA.H	NPL-1.0	No exact normalized match
+NET/LO_ELE.H	NPL-1.0	No exact normalized match
+NET/M7NET.CPP	No recognized marker	No exact normalized match
+NET/MACBI13F.H	NPL-1.0	No exact normalized match
+NET/MCO140A.C	NPL-1.0	No exact normalized match
+NET/MCOM_DB.H	NPL-1.0	No exact normalized match
+NET/MERRORS.H	NPL-1.0	M7:mozilla/include/merrors.h
+NET/MH140T.C	NPL-1.0	No exact normalized match
+NET/MIME.H	NPL-1.0	No exact normalized match
+NET/MIMEENC.H	NPL-1.0	No exact normalized match
+NET/MKABOOK.H	NPL-1.0	M7:mozilla/network/main/mkabook.h
+NET/MKABOUT.C	NPL-1.0	No exact normalized match
+NET/MKACCESS.C	NPL-1.0	No exact normalized match
+NET/MKACCESS.H	NPL-1.0	No exact normalized match
+NET/MKAUTOCF.H	NPL-1.0	No exact normalized match
+NET/MKCACHE.C	NPL-1.0	No exact normalized match
+NET/MKCACHE.H	NPL-1.0	No exact normalized match
+NET/MKCERTLD.H	NPL-1.0	M7:mozilla/network/protocol/certld/mkcertld.h
+NET/MKCONCT.C	NPL-1.0	No exact normalized match
+NET/MKEXTCAC.H	NPL-1.0	M7:mozilla/network/cache/mkextcac.h
+NET/MKFILE.C	NPL-1.0	No exact normalized match
+NET/MKFILE.H	NPL-1.0	No exact normalized match
+NET/MKFORMAT.C	NPL-1.0	No exact normalized match
+NET/MKFORMAT.H	NPL-1.0	M7:mozilla/network/mimetype/mkformat.h
+NET/MKFSORT.C	NPL-1.0	M7:mozilla/network/main/mkfsort.c
+NET/MKFSORT.H	NPL-1.0	No exact normalized match
+NET/MKG140.C	NPL-1.0	No exact normalized match
+NET/MKGETURL.C	NPL-1.0	No exact normalized match
+NET/MKGETURL.H	NPL-1.0	M7:mozilla/network/main/mkgeturl.h
+NET/MKH140.C	NPL-1.0	No exact normalized match
+NET/MKHELP.H	NPL-1.0	M7:mozilla/network/main/mkhelp.h
+NET/MKHT119.C	NPL-1.0	No exact normalized match
+NET/MKHT127.C	NPL-1.0	No exact normalized match
+NET/MKHTTP.C	NPL-1.0	No exact normalized match
+NET/MKIMAP4.H	NPL-1.0	No exact normalized match
+NET/MKINIT.C	NPL-1.0	No exact normalized match
+NET/MKLDAP.H	NPL-1.0	M7:mozilla/network/main/mkldap.h; M7:mozilla/network/protocol/ldap/mkldap.h
+NET/MKMAILBX.H	NPL-1.0	M7:mozilla/network/protocol/mailbox/mkmailbx.h
+NET/MKMEMCAC.C	NPL-1.0	No exact normalized match
+NET/MKMEMCAC.H	NPL-1.0	No exact normalized match
+NET/MKMSG.C	NPL-1.0	No exact normalized match
+NET/MKNEWS.H	NPL-1.0	No exact normalized match
+NET/MKNEWSGR.H	NPL-1.0	M7:mozilla/network/protocol/nntp/mknewsgr.h
+NET/MKPADPAC.C	NPL-1.0	No exact normalized match
+NET/MKPADPAC.H	NPL-1.0	No exact normalized match
+NET/MKPARSE.C	NPL-1.0	No exact normalized match
+NET/MKPARSE.H	NPL-1.0	M7:mozilla/network/main/mkparse.h
+NET/MKPOP3.H	NPL-1.0	M7:mozilla/network/protocol/pop3/mkpop3.h
+NET/MKPREFS.H	NPL-1.0	M7:mozilla/network/main/mkprefs.h
+NET/MKSELECT.C	NPL-1.0	No exact normalized match
+NET/MKSELECT.H	NPL-1.0	M7:mozilla/network/main/mkselect.h
+NET/MKSMTP.H	NPL-1.0	M7:mozilla/network/protocol/smtp/mksmtp.h
+NET/MKSOCKRW.C	NPL-1.0	No exact normalized match
+NET/MKSORT.C	NPL-1.0	No exact normalized match
+NET/MKSORT.H	NPL-1.0	M7:mozilla/network/main/mksort.h
+NET/MKSTREAM.C	NPL-1.0	No exact normalized match
+NET/MKSTREAM.H	NPL-1.0	M7:mozilla/network/main/mkstream.h
+NET/MKTCP.H	NPL-1.0	M7:mozilla/network/main/mktcp.h
+NET/MKTRACE.C	NPL-1.0	No exact normalized match
+NET/MKTRACE.H	NPL-1.0	M7:mozilla/network/main/mktrace.h
+NET/MKUTILS.C	NPL-1.0	No exact normalized match
+NET/MKUTILS.H	NPL-1.0	No exact normalized match
+NET/MK_CX_FN.H	NPL-1.0	M7:mozilla/include/mk_cx_fn.h
+NET/MSGCOM.H	NPL-1.0	No exact normalized match
+NET/NET.H	NPL-1.0	No exact normalized match
+NET/NETCACHE.H	NPL-1.0	M7:mozilla/network/cache/netcache.h
+NET/NETSTDF4.H	NPL-1.0	M7:mozilla/network/main/netstream.h
+NET/NETSTUB.CPP	NPL-1.0	No exact normalized match
+NET/NETSTUB.H	NPL-1.0	M7:mozilla/network/module/nsNetStubs.h
+NET/NETUTIL.H	NPL-1.0	M7:mozilla/network/main/netutils.h
+NET/NETUTILS.H	NPL-1.0	No exact normalized match
+NET/NET_X844.H	NPL-1.0	No exact normalized match
+NET/NGTYPES.H	No recognized marker	M7:mozilla/network/mimetype/ngtypes.h
+NET/NI_PIXMP.H	NPL-1.0	No exact normalized match
+NET/NP.H	NPL-1.0	No exact normalized match
+NET/NPAPI.H	NPL-1.0	No exact normalized match
+NET/NSHFAC.CPP	NPL-1.0	No exact normalized match
+NET/NSHTTP.CPP	NPL-1.0	No exact normalized match
+NET/NSHTTP.H	NPL-1.0	No exact normalized match
+NET/NSIBASE.H	No recognized marker	No exact normalized match
+NET/NSIBASE.IDL	NPL-1.0	M7:mozilla/xpcom/io/nsIBaseStream.idl
+NET/NSIBLD2D.H	NPL-1.0	No exact normalized match
+NET/NSIBLK.H	NPL-1.0	No exact normalized match
+NET/NSICH125.H	NPL-1.0	No exact normalized match
+NET/NSICINF.H	NPL-1.0	No exact normalized match
+NET/NSIHTTP.H	NPL-1.0	No exact normalized match
+NET/NSIINPT.H	No recognized marker	No exact normalized match
+NET/NSIINPT.IDL	NPL-1.0	M7:mozilla/xpcom/io/nsIInputStream.idl
+NET/NSILOAD.H	NPL-1.0	No exact normalized match
+NET/NSINEA6E.H	NPL-1.0	No exact normalized match
+NET/NSINEAAD.H	NPL-1.0	No exact normalized match
+NET/NSINED98.H	NPL-1.0	No exact normalized match
+NET/NSINET.H	NPL-1.0	No exact normalized match
+NET/NSINFILE.H	NPL-1.0	No exact normalized match
+NET/NSINSUP.H	NPL-1.0	No exact normalized match
+NET/NSINURL.H	NPL-1.0	No exact normalized match
+NET/NSIPCON.H	NPL-1.0	No exact normalized match
+NET/NSIPFAC.H	NPL-1.0	No exact normalized match
+NET/NSIPOST.H	NPL-1.0	No exact normalized match
+NET/NSIPROT.H	NPL-1.0	No exact normalized match
+NET/NSIRE1E5.H	NPL-1.0	No exact normalized match
+NET/NSIREF.H	NPL-1.0	No exact normalized match
+NET/NSIREFUR.H	NPL-1.0	No exact normalized match
+NET/NSIREL.H	NPL-1.0	No exact normalized match
+NET/NSISE24C.H	NPL-1.0	No exact normalized match
+NET/NSISLIS.H	NPL-1.0	No exact normalized match
+NET/NSISOBS.H	NPL-1.0	No exact normalized match
+NET/NSISUP.IDL	NPL-1.0	M7:mozilla/xpcom/base/nsISupports.idl
+NET/NSITIMER.H	NPL-1.0	No exact normalized match
+NET/NSITRAN.H	NPL-1.0	No exact normalized match
+NET/NSIUGRP.H	NPL-1.0	No exact normalized match
+NET/NSIULDR.H	NPL-1.0	No exact normalized match
+NET/NSIURL.H	NPL-1.0	No exact normalized match
+NET/NSLDR.CPP	NPL-1.0	No exact normalized match
+NET/NSLOAD.CPP	NPL-1.0	No exact normalized match
+NET/NSLOCKS.H	NPL-1.0	No exact normalized match
+NET/NSNET62B.H	No recognized marker	No exact normalized match
+NET/NSNFAC.CPP	NPL-1.0	No exact normalized match
+NET/NSNFILE.CPP	No recognized marker	No exact normalized match
+NET/NSNFILE.H	No recognized marker	No exact normalized match
+NET/NSNTH.CPP	NPL-1.0	No exact normalized match
+NET/NSNTHRD.H	NPL-1.0	No exact normalized match
+NET/NSSOCK.CPP	NPL-1.0	No exact normalized match
+NET/NSSOCK.H	NPL-1.0	No exact normalized match
+NET/NSST127.CPP	NPL-1.0	No exact normalized match
+NET/NSSTREAM.CPP	NPL-1.0	No exact normalized match
+NET/NSSTREAM.H	NPL-1.0	No exact normalized match
+NET/NSSTUB.CPP	NPL-1.0	No exact normalized match
+NET/NSSTUB.H	No recognized marker	No exact normalized match
+NET/NSSTUE5C.H	No recognized marker	M7:mozilla/network/module/nsStubContext.h
+NET/NSSVC.CPP	NPL-1.0	No exact normalized match
+NET/NSSVC.H	NPL-1.0	No exact normalized match
+NET/NST142.CPP	NPL-1.0	No exact normalized match
+NET/NSVC123.CPP	NPL-1.0	No exact normalized match
+NET/NSVC124.CPP	NPL-1.0	No exact normalized match
+NET/NSVC142.CPP	NPL-1.0	No exact normalized match
+NET/NTYPES.H	NPL-1.0	M7:mozilla/include/ntypes.h
+NET/OP140L.C	No recognized marker	No exact normalized match
+NET/OPT119.C	No recognized marker	No exact normalized match
+NET/OS2FILE.H	NPL-1.0	No exact normalized match
+NET/OS2SOCK.H	NPL-1.0	No exact normalized match
+NET/PICS.H	NPL-1.0	M7:mozilla/include/pics.h
+NET/PLATFORM.H	No recognized marker	M7:mozilla/include/platform.h
+NET/PLEVENT.C	NPL-1.1	M7:mozilla/nsprpub/lib/ds/plevent.c
+NET/PPRIO.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/private/pprio.h
+NET/PREENC.H	NPL-1.0	No exact normalized match
+NET/PREFAPI.C	NPL-1.0	No exact normalized match
+NET/PREFAPI.H	NPL-1.0	No exact normalized match
+NET/PREFETCH.H	NPL-1.0	M7:mozilla/include/prefetch.h
+NET/PREFLDAP.H	NPL-1.0	M7:mozilla/modules/libpref/public/prefldap.h
+NET/PREFNOJS.C	No recognized marker	No exact normalized match
+NET/PREFPRIV.H	NPL-1.0	M7:mozilla/modules/libpref/src/prefapi_private_data.h
+NET/PROTO.H	NPL-1.0	No exact normalized match
+NET/PRPRIV.H	NPL-1.1	No exact normalized match
+NET/PWC119.C	NPL-1.0	No exact normalized match
+NET/PWCAC.C	NPL-1.0	No exact normalized match
+NET/PWCACAPI.H	NPL-1.0	M7:mozilla/include/pwcacapi.h
+NET/REMOTURL.H	NPL-1.0	M7:mozilla/network/protocol/remote/remoturl.h
+NET/RESDEF.H	NPL-1.0	No exact normalized match
+NET/ROSETTA.H	NPL-1.0	M7:mozilla/modules/security/freenav/rosetta.h
+NET/SECCOMON.H	NPL-1.0	No exact normalized match
+NET/SECERR.H	NPL-1.0	M7:mozilla/modules/security/freenav/secerr.h
+NET/SECHASH.H	NPL-1.0	No exact normalized match
+NET/SECNAV.H	NPL-1.0	No exact normalized match
+NET/SECRNG.H	NPL-1.0	No exact normalized match
+NET/SECSTUBN.H	NPL-1.0	No exact normalized match
+NET/SECSTUBS.H	NPL-1.0	M7:mozilla/modules/security/freenav/secstubs.h
+NET/SECSTUBT.H	NPL-1.0	M7:mozilla/modules/security/freenav/secstubt.h
+NET/SHIST.H	NPL-1.0	M7:mozilla/include/shist.h
+NET/SOCKSTUB.H	NPL-1.0	M7:mozilla/network/protocol/sockstub/sockstub.h
+NET/SSL.H	NPL-1.0	No exact normalized match
+NET/SSLERR.H	NPL-1.0	M7:mozilla/modules/security/freenav/sslerr.h
+NET/STRUCTS.H	NPL-1.0	No exact normalized match
+NET/TIMING.H	NPL-1.0	M7:mozilla/include/timing.h
+NET/TL140Q.C	No recognized marker	No exact normalized match
+NET/TL140T.C	No recognized marker	No exact normalized match
+NET/TL140U.C	No recognized marker	No exact normalized match
+NET/TLS140.C	No recognized marker	No exact normalized match
+NET/TLS140.H	No recognized marker	No exact normalized match
+NET/TXVIEW.H	NPL-1.0	M7:mozilla/network/cnvts/txview.h
+NET/UT140L.C	NPL-1.0	No exact normalized match
+NET/WINFILE.H	NPL-1.0	M7:mozilla/include/winfile.h
+NET/XLATE.H	NPL-1.0	M7:mozilla/include/xlate.h
+NET/XP.H	NPL-1.0	No exact normalized match
+NET/XPASSERT.H	NPL-1.0	No exact normalized match
+NET/XPGETSTR.H	NPL-1.0	M7:mozilla/include/xpgetstr.h
+NET/XPLIST.C	NPL-1.0	M7:mozilla/lib/xp/xp_list.c
+NET/XPLOCALE.H	NPL-1.0	No exact normalized match
+NET/XPSTRID.C	NPL-1.0	M7:mozilla/lib/xp/allxpstr.c
+NET/XPSTUB.C	NPL-1.0	M7:mozilla/lib/xp/xp_stub.c
+NET/XP_DEBUG.H	NPL-1.0	No exact normalized match
+NET/XP_ERROR.H	NPL-1.0	No exact normalized match
+NET/XP_FILE.H	NPL-1.0	No exact normalized match
+NET/XP_HASH.H	NPL-1.0	No exact normalized match
+NET/XP_MCOM.H	NPL-1.0	No exact normalized match
+NET/XP_MEM.H	NPL-1.0	M7:mozilla/include/xp_mem.h
+NET/XP_OBS.H	NPL-1.0	No exact normalized match
+NET/XP_PATH.H	NPL-1.0	M7:mozilla/include/xp_path.h
+NET/XP_RECT.H	NPL-1.0	No exact normalized match
+NET/XP_SOCK.H	NPL-1.0	No exact normalized match
+NET/XP_STR.H	NPL-1.0	No exact normalized match
+NET/XP_TIME.H	NPL-1.0	No exact normalized match
+NET/XP_TRACE.H	NPL-1.0	M7:mozilla/include/xp_trace.h
+NET/_WIN95.H	NPL-1.1	M7:mozilla/nsprpub/pr/include/md/_win95.h
+O137/STR137.CPP	NPL-1.0	No exact normalized match
+O137/UST137.CPP	NPL-1.0	No exact normalized match
+ORIG/MKAUTOCF.C	NPL-1.0	M7:mozilla/network/main/mkautocf.c
+ORIG/MKEXTCAC.C	NPL-1.0	M7:mozilla/network/cache/mkextcac.c
+ORIG/NSCOOKIE.CPP	NPL-1.0	M7:mozilla/network/protocol/http/nsCookie.cpp
+ORIG/NSXINIT.CPP	NPL-1.0	M7:mozilla/xpcom/build/nsXPComInit.cpp
+ORIG/PRDIR.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/io/prdir.c
+ORIG/PRFILE.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/io/prfile.c
+ORIG/PRLINK.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/linking/prlink.c
+ORIG/PRLOG.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/io/prlog.c
+ORIG/PRNETDB.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/misc/prnetdb.c
+P137/ESC137.CPP	NPL-1.0	No exact normalized match
+P137/ESC137.H	NPL-1.0	No exact normalized match
+P137/FS137.CPP	NPL-1.0	No exact normalized match
+P137/FSOS2137.H	NPL-1.0	No exact normalized match
+PAR134/CNAVD3A1.CPP	NPL-1.0	No exact normalized match
+PAR134/CPARS54E.CPP	NPL-1.0	No exact normalized match
+PAR134/DTDUTE80.CPP	NPL-1.0	No exact normalized match
+PAR134/ELEME4AD.CPP	NPL-1.0	No exact normalized match
+PAR134/HTMLC42F.CPP	NPL-1.0	No exact normalized match
+PAR134/PARSE7DA.CPP	NPL-1.0	No exact normalized match
+PAR134/TOKEN05B.CPP	NPL-1.0	No exact normalized match
+PAR134/TOKENF75.CPP	NPL-1.0	No exact normalized match
+PAR134/VALID3E3.CPP	NPL-1.0	No exact normalized match
+PAR134/XIFDTA0F.CPP	NPL-1.0	No exact normalized match
+PATCH/MIN120.C	No recognized marker	No exact normalized match
+PATCH/XKLOG.C	No recognized marker	No exact normalized match
+PATCH/XKLOG.H	No recognized marker	No exact normalized match
+PATCH/XKMD125.C	No recognized marker	No exact normalized match
+PATCH/XKMDIO.C	No recognized marker	No exact normalized match
+PATCH/XKMDPL.C	No recognized marker	No exact normalized match
+PATCH/XKSOCK.C	No recognized marker	No exact normalized match
+PATCH/XKSOCK.H	No recognized marker	No exact normalized match
+PATCH/XS48.C	No recognized marker	No exact normalized match
+PNG143/ADLER32.C	zlib mention	No exact normalized match
+PNG143/CRC32.C	zlib mention	No exact normalized match
+PNG143/CRC32.H	MPL-2.0	No exact normalized match
+PNG143/DEFLATE.C	zlib mention	No exact normalized match
+PNG143/DEFLATE.H	zlib mention	No exact normalized match
+PNG143/INFFAST.C	zlib mention	No exact normalized match
+PNG143/INFFAST.H	zlib mention	No exact normalized match
+PNG143/INFFIXED.H	MPL-2.0; zlib mention	No exact normalized match
+PNG143/INFLATE.C	zlib mention	No exact normalized match
+PNG143/INFLATE.H	zlib mention	No exact normalized match
+PNG143/INFTREES.C	zlib mention	No exact normalized match
+PNG143/INFTREES.H	zlib mention	No exact normalized match
+PNG143/IPNG.H	NPL-1.0	No exact normalized match
+PNG143/IPNG143.CPP	NPL-1.0; PNG mention	No exact normalized match
+PNG143/PNG.C	PNG mention; zlib mention	No exact normalized match
+PNG143/PNG.H	PNG mention; zlib mention	No exact normalized match
+PNG143/PNGCID.H	NPL-1.0	M7:mozilla/modules/libimg/pngcom/nsPNGDecoder.h
+PNG143/PNGCONF.H	PNG mention; zlib mention	No exact normalized match
+PNG143/PNGDC143.CPP	NPL-1.0	No exact normalized match
+PNG143/PNGDEC.H	NPL-1.0	No exact normalized match
+PNG143/PNGERROR.C	PNG mention	No exact normalized match
+PNG143/PNGGET.C	PNG mention	No exact normalized match
+PNG143/PNGMEM.C	PNG mention; zlib mention	No exact normalized match
+PNG143/PNGPREAD.C	PNG mention	No exact normalized match
+PNG143/PNGR143.CPP	NPL-1.0; PNG mention	No exact normalized match
+PNG143/PNGREAD.C	PNG mention; zlib mention	No exact normalized match
+PNG143/PNGRIO.C	PNG mention	No exact normalized match
+PNG143/PNGRTRAN.C	PNG mention	No exact normalized match
+PNG143/PNGRUTIL.C	PNG mention	No exact normalized match
+PNG143/PNGSET.C	PNG mention	No exact normalized match
+PNG143/PNGTRANS.C	PNG mention	No exact normalized match
+PNG143/PNGWIO.C	PNG mention	No exact normalized match
+PNG143/PNGWRITE.C	PNG mention	No exact normalized match
+PNG143/PNGWTRAN.C	PNG mention	No exact normalized match
+PNG143/PNGWUTIL.C	PNG mention; zlib mention	No exact normalized match
+PNG143/TREES.C	zlib mention	No exact normalized match
+PNG143/TREES.H	MPL-2.0; zlib mention	No exact normalized match
+PNG143/ZCONF.H	zlib mention	No exact normalized match
+PNG143/ZLIB.H	zlib mention	No exact normalized match
+PNG143/ZUTIL.C	zlib mention	No exact normalized match
+PNG143/ZUTIL.H	zlib mention	No exact normalized match
+PRES134/ABSOL306.CPP	NPL-1.0	No exact normalized match
+PRES134/AREAF71D.CPP	NPL-1.0	No exact normalized match
+PRES134/BLOCK174.CPP	NPL-1.0	No exact normalized match
+PRES134/BLOCK254.CPP	NPL-1.0	No exact normalized match
+PRES134/BLOCK403.CPP	NPL-1.0	No exact normalized match
+PRES134/BRFRA8A6.CPP	NPL-1.0	No exact normalized match
+PRES134/BULLE0C6.CPP	NPL-1.0	No exact normalized match
+PRES134/CONTA58D.CPP	NPL-1.0	No exact normalized match
+PRES134/FRAME768.CPP	NPL-1.0	No exact normalized match
+PRES134/FRAMEC65.CPP	NPL-1.0	No exact normalized match
+PRES134/HRFRA202.CPP	NPL-1.0	No exact normalized match
+PRES134/HTMLC5D7.CPP	NPL-1.0	No exact normalized match
+PRES134/HTMLIB70.CPP	NPL-1.0	No exact normalized match
+PRES134/HTMLR0A3.CPP	NPL-1.0	No exact normalized match
+PRES134/INLIND6D.CPP	NPL-1.0	No exact normalized match
+PRES134/LEAFF24C.CPP	NPL-1.0	No exact normalized match
+PRES134/LGAL134.CPP	NPL-1.0	No exact normalized match
+PRES134/LINEL192.CPP	NPL-1.0	No exact normalized match
+PRES134/LPRE134.CPP	NPL-1.0	No exact normalized match
+PRES134/PLACE1E1.CPP	NPL-1.0	No exact normalized match
+PRES134/PRESS1EF.CPP	NPL-1.0	No exact normalized match
+PRES134/SPACEA0B.CPP	NPL-1.0	No exact normalized match
+PRES134/SPLIT949.CPP	NPL-1.0	No exact normalized match
+PRES134/STYLE30C.CPP	NPL-1.0	No exact normalized match
+PRES134/VIEWPFA5.CPP	NPL-1.0	No exact normalized match
+R137/RCSS137.CPP	NPL-1.0	No exact normalized match
+R137/RCST137.CPP	NPL-1.0	No exact normalized match
+R137/RDOC137.CPP	NPL-1.0	No exact normalized match
+R137/RHTM137.CPP	NPL-1.0	No exact normalized match
+R137/ROPT137.CPP	NPL-1.0	No exact normalized match
+R137/RRNG137.CPP	NPL-1.0	No exact normalized match
+R137/RSTY137.CPP	NPL-1.0	No exact normalized match
+S137/SDOC137.CPP	NPL-1.0	No exact normalized match
+S137/SDTD137.CPP	NPL-1.0	No exact normalized match
+S137/SGEN137.CPP	NPL-1.0	No exact normalized match
+S137/SHTM137.CPP	NPL-1.0	No exact normalized match
+S137/SPAR137.CPP	NPL-1.0	No exact normalized match
+S137/SPFC137.CPP	NPL-1.0	No exact normalized match
+S137/SPR137.CPP	NPL-1.0	No exact normalized match
+S137/SPRE137.CPP	NPL-1.0	No exact normalized match
+S137/SPRE142.CPP	NPL-1.0	No exact normalized match
+S137/SSNK137.CPP	NPL-1.0	No exact normalized match
+S137/STXT137.CPP	NPL-1.0	No exact normalized match
+T137/TBLK137.CPP	NPL-1.0	No exact normalized match
+T137/TBUL137.CPP	NPL-1.0	No exact normalized match
+T137/TCON137.CPP	NPL-1.0	No exact normalized match
+T137/TCSS137.CPP	NPL-1.0	No exact normalized match
+T137/TDTD137.CPP	NPL-1.0	No exact normalized match
+T137/TFST137.CPP	NPL-1.0	No exact normalized match
+T137/TGEN137.CPP	NPL-1.0	No exact normalized match
+T137/TIF137.CPP	NPL-1.0	No exact normalized match
+T138/CSF138.CPP	NPL-1.0	No exact normalized match
+T138/CSF142.CPP	NPL-1.0	No exact normalized match
+T138/H0000001.H	NPL-1.0	No exact normalized match
+T138/H0000002.H	NPL-1.0	No exact normalized match
+T138/H0000003.H	NPL-1.0	No exact normalized match
+T138/H0000004.H	NPL-1.0	No exact normalized match
+T138/H0000005.H	NPL-1.0	M7:mozilla/layout/html/table/src/celldata.h
+T138/H0000006.H	NPL-1.0	No exact normalized match
+T138/H0000007.H	NPL-1.0	M7:mozilla/widget/public/nsWidgetsCID.h
+T138/H0000008.H	NPL-1.0	No exact normalized match
+T138/NSOS2SB.CPP	MPL-1.1	No exact normalized match
+T138/NSOS2SB.H	MPL-1.1	No exact normalized match
+T138/PM141.CPP	No recognized marker	No exact normalized match
+T138/PM141B.CPP	No recognized marker	No exact normalized match
+T138/PM142.CPP	No recognized marker	No exact normalized match
+T138/PMU140.CPP	No recognized marker	No exact normalized match
+T138/PMU140U.CPP	No recognized marker	No exact normalized match
+T138/PMUI138.CPP	No recognized marker	No exact normalized match
+T138/PMUI138D.CPP	No recognized marker	No exact normalized match
+T138/T0000001.CPP	NPL-1.0	No exact normalized match
+T138/T0000002.CPP	NPL-1.0	No exact normalized match
+T138/T0000003.CPP	NPL-1.0	No exact normalized match
+T138/T0000004.CPP	NPL-1.0	No exact normalized match
+T138/T0000005.CPP	NPL-1.0	No exact normalized match
+T138/T0000006.CPP	NPL-1.0	No exact normalized match
+T138/T0000007.CPP	NPL-1.0	No exact normalized match
+T138/T0000008.CPP	NPL-1.0	No exact normalized match
+T138/T0000009.CPP	NPL-1.0	No exact normalized match
+T138/T0000010.CPP	NPL-1.0	No exact normalized match
+T138/T0000011.CPP	NPL-1.0	No exact normalized match
+T138/T0000012.CPP	NPL-1.0	No exact normalized match
+T138/WFAC138B.CPP	NPL-1.1	No exact normalized match
+TEST/DIAG.C	No recognized marker	No exact normalized match
+TEST/HSOCK.C	No recognized marker	No exact normalized match
+TEST/INJPOLL.C	No recognized marker	No exact normalized match
+TEST/M7DNS.C	No recognized marker	No exact normalized match
+TEST/M7LK88.CPP	No recognized marker	No exact normalized match
+TEST/M7LK89.CPP	No recognized marker	No exact normalized match
+TEST/M7RTD.C	No recognized marker	No exact normalized match
+TEST/NATIVE/OS2.H	No recognized marker	No exact normalized match
+TEST/NETTEST.CPP	NPL-1.0	No exact normalized match
+TEST/NSV68.CPP	No recognized marker	No exact normalized match
+TEST/NTST119.CPP	NPL-1.0	No exact normalized match
+TEST/NTST121.CPP	NPL-1.0	No exact normalized match
+TEST/NTST127.CPP	NPL-1.0	No exact normalized match
+TEST/PAIR.C	No recognized marker	No exact normalized match
+TEST/PIPETST.C	No recognized marker	No exact normalized match
+TEST/PRIMPL.H	No recognized marker	No exact normalized match
+TEST/REALPPC.C	No recognized marker	No exact normalized match
+TEST/RUNTIME.C	No recognized marker	No exact normalized match
+TEST/TLSMOCK.C	No recognized marker	No exact normalized match
+UI/NSCOLOR.H	NPL-1.0	No exact normalized match
+UI/NSCOORD.H	NPL-1.0	No exact normalized match
+UI/NSFONT.H	NPL-1.0	No exact normalized match
+UI/NSGUIEV.H	NPL-1.0	No exact normalized match
+UI/NSIAPP.H	NPL-1.0	No exact normalized match
+UI/NSIDRAW.H	NPL-1.0	No exact normalized match
+UI/NSIIMG.H	NPL-1.0	No exact normalized match
+UI/NSIMENU.H	NPL-1.0	No exact normalized match
+UI/NSIMOUSE.H	NPL-1.0	No exact normalized match
+UI/NSIREND.H	NPL-1.0	No exact normalized match
+UI/NSIWDGT.H	NPL-1.0	No exact normalized match
+UI/NSMARG.H	NPL-1.0	No exact normalized match
+UI/NSPOINT.H	NPL-1.0	No exact normalized match
+UI/NSRECT.H	NPL-1.0	No exact normalized match
+UI/NSSIZE.H	NPL-1.0	No exact normalized match
+UI/NSUNIT.H	NPL-1.0	No exact normalized match
+UI/PMAPP.CPP	No recognized marker	No exact normalized match
+UI/PMAPP.H	No recognized marker	No exact normalized match
+UI/PMREN.CPP	No recognized marker	No exact normalized match
+UI/PMREN.H	No recognized marker	No exact normalized match
+UI/PMUI130.CPP	No recognized marker	No exact normalized match
+UI/PMWID.CPP	No recognized marker	No exact normalized match
+UI/PMWID.H	No recognized marker	No exact normalized match
+UI131/NSFONT.CPP	NPL-1.0	No exact normalized match
+UI131/NSIDEV.H	NPL-1.0	No exact normalized match
+UI131/NSIFONT.H	NPL-1.0	No exact normalized match
+UI131/NSIVIEW.H	NPL-1.0	No exact normalized match
+UI131/PMDC.CPP	No recognized marker	No exact normalized match
+UI131/PMDC.H	No recognized marker	No exact normalized match
+UI131/PMFMT.CPP	No recognized marker	No exact normalized match
+UI131/PMFMT.H	No recognized marker	No exact normalized match
+UI131/PMREN.CPP	No recognized marker	No exact normalized match
+UI131/PMREN.H	No recognized marker	No exact normalized match
+UI131/PMUI131.CPP	No recognized marker	No exact normalized match
+UI131/PMWID.CPP	No recognized marker	No exact normalized match
+UI131/PMWID.H	No recognized marker	No exact normalized match
+UI133/PMD142.CPP	No recognized marker	No exact normalized match
+UI133/PMDC.CPP	No recognized marker	No exact normalized match
+UI133/PMDC.H	No recognized marker	No exact normalized match
+UI133/PMR142.CPP	No recognized marker	No exact normalized match
+UI133/PMREN.CPP	No recognized marker	No exact normalized match
+UI133/PMREN.H	No recognized marker	No exact normalized match
+UI133/PMRGN.CPP	No recognized marker	No exact normalized match
+UI133/PMRGN.H	No recognized marker	No exact normalized match
+UI133/PMWID.CPP	No recognized marker	No exact normalized match
+UI133/PMWID.H	No recognized marker	No exact normalized match
+UI137/ATOM137.CPP	NPL-1.0	No exact normalized match
+UI137/ATOM137.H	NPL-1.0	No exact normalized match
+UI137/CSSP2137.CPP	No recognized marker	No exact normalized match
+UI137/CSSRL137.CPP	NPL-1.0	No exact normalized match
+UI137/DOMCSS37.CPP	NPL-1.0	No exact normalized match
+UI137/HSNK137.CPP	NPL-1.0	No exact normalized match
+UI137/PMHTML.CPP	No recognized marker	No exact normalized match
+UI137/PSHL137.CPP	NPL-1.0	No exact normalized match
+UI137/PSHL141.CPP	NPL-1.0	No exact normalized match
+UI137/SUPARR.CPP	NPL-1.0	No exact normalized match
+UI137/SUPARR.H	NPL-1.0	No exact normalized match
+UI137/SUPENUM.CPP	NPL-1.0	No exact normalized match
+UI137/SUPENUM.H	NPL-1.0	No exact normalized match
+V137/SSNK13V.CPP	NPL-1.0	No exact normalized match
+V137/SSNK142.CPP	NPL-1.0	No exact normalized match
+VIEW/NSRECT.CPP	NPL-1.0	No exact normalized match
+VIEW/NSSCRL.CPP	NPL-1.0	No exact normalized match
+VIEW/NSTRANS.CPP	NPL-1.0	No exact normalized match
+VIEW/NSVFACT.CPP	NPL-1.0	No exact normalized match
+VIEW/NSVIEW.CPP	NPL-1.0	No exact normalized match
+VIEW/NSVMGR.CPP	NPL-1.0	No exact normalized match
+VIEW/PMUI132.CPP	No recognized marker	No exact normalized match
+VIEW133/NSVM133.CPP	NPL-1.0	No exact normalized match
+VIEW133/PMUI133.CPP	No recognized marker	No exact normalized match
+VIEW135/PMUI135.CPP	No recognized marker	No exact normalized match
+W137/PMHTMLW.CPP	No recognized marker	No exact normalized match
+W137/SPAR13W.CPP	NPL-1.0	No exact normalized match
+X137/SPAR13X.CPP	NPL-1.0	No exact normalized match
+XPCOM/BUFRUT.H	NPL-1.0	No exact normalized match
+XPCOM/M7ARE.CPP	No recognized marker	No exact normalized match
+XPCOM/M7CMGR.CPP	No recognized marker	No exact normalized match
+XPCOM/M7CMGR.H	No recognized marker	No exact normalized match
+XPCOM/M7CMTEST.CPP	No recognized marker	No exact normalized match
+XPCOM/M7DS.CPP	No recognized marker	No exact normalized match
+XPCOM/M7FACT.CPP	No recognized marker	No exact normalized match
+XPCOM/M7HASH.CPP	No recognized marker	No exact normalized match
+XPCOM/M7XPC.CPP	No recognized marker	No exact normalized match
+XPCOM/MACSOED0.H	NPL-1.1	No exact normalized match
+XPCOM/MOZICREG.H	NPL-1.0	No exact normalized match
+XPCOM/MOZIREG.H	NPL-1.0	No exact normalized match
+XPCOM/NSAGG.H	NPL-1.0	No exact normalized match
+XPCOM/NSAPPAA8.H	NPL-1.0	M7:mozilla/xpfe/appshell/public/nsAppShellCIDs.h
+XPCOM/NSARENA.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSARENA.H	NPL-1.0	No exact normalized match
+XPCOM/NSBTREE.CPP	No recognized marker	No exact normalized match
+XPCOM/NSBTREE.H	NPL-1.0	No exact normalized match
+XPCOM/NSCMGR.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSCMGR.H	NPL-1.0	No exact normalized match
+XPCOM/NSCOM.H	NPL-1.0	No exact normalized match
+XPCOM/NSCOMPTR.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSCOMPTR.H	NPL-1.0	No exact normalized match
+XPCOM/NSCORE.H	NPL-1.0	No exact normalized match
+XPCOM/NSCRT.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSCRT.H	NPL-1.0	No exact normalized match
+XPCOM/NSDEBUG.H	NPL-1.0	No exact normalized match
+XPCOM/NSDEQUE.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSDEQUE.H	NPL-1.0	No exact normalized match
+XPCOM/NSERROR.H	NPL-1.0	M7:mozilla/xpcom/base/nsError.h
+XPCOM/NSEVIMP.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSEVIMP.H	NPL-1.0	No exact normalized match
+XPCOM/NSEVQ.H	NPL-1.0	No exact normalized match
+XPCOM/NSEVQS.H	NPL-1.0	No exact normalized match
+XPCOM/NSEVSVC.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSEVSVC.H	NPL-1.0	No exact normalized match
+XPCOM/NSGENFAC.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSGENFAC.H	NPL-1.0	No exact normalized match
+XPCOM/NSHASH.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSHASH.H	NPL-1.0	No exact normalized match
+XPCOM/NSHASHT.H	No recognized marker	No exact normalized match
+XPCOM/NSIARENA.H	NPL-1.0	No exact normalized match
+XPCOM/NSIATOM.H	NPL-1.0	No exact normalized match
+XPCOM/NSIBSTR.H	No recognized marker	No exact normalized match
+XPCOM/NSICASE.H	NPL-1.0	No exact normalized match
+XPCOM/NSICMGR.H	NPL-1.0	No exact normalized match
+XPCOM/NSID.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSID.H	NPL-1.0	No exact normalized match
+XPCOM/NSIFACT.H	No recognized marker	No exact normalized match
+XPCOM/NSIGFACT.H	NPL-1.0	No exact normalized match
+XPCOM/NSIID.H	NPL-1.0	No exact normalized match
+XPCOM/NSIISTR.H	No recognized marker	No exact normalized match
+XPCOM/NSIOSTR.H	No recognized marker	No exact normalized match
+XPCOM/NSIREG.H	NPL-1.0	No exact normalized match
+XPCOM/NSISIZE.H	NPL-1.0	No exact normalized match
+XPCOM/NSISMGR.H	NPL-1.0	No exact normalized match
+XPCOM/NSISUP.H	No recognized marker	No exact normalized match
+XPCOM/NSISUP.IDL	NPL-1.0	No exact normalized match
+XPCOM/NSISUPUT.H	NPL-1.0	No exact normalized match
+XPCOM/NSQSORT.CPP	No recognized marker	No exact normalized match
+XPCOM/NSQSORT.H	NPL-1.0	No exact normalized match
+XPCOM/NSRBTREE.CPP	No recognized marker	No exact normalized match
+XPCOM/NSRBTREE.H	No recognized marker	No exact normalized match
+XPCOM/NSREG.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSREPO.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSREPO.H	NPL-1.0	No exact normalized match
+XPCOM/NSREPOS.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSROOT.IDL	NPL-1.0	No exact normalized match
+XPCOM/NSROOTID.H	No recognized marker	No exact normalized match
+XPCOM/NSSIZE.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSSMGR.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSSTR.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSSTR.H	NPL-1.0	No exact normalized match
+XPCOM/NSSTR2.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSSTR2.H	NPL-1.0	No exact normalized match
+XPCOM/NSSTRING.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSSTRING.H	NPL-1.0	No exact normalized match
+XPCOM/NSTRACE.H	NPL-1.0	No exact normalized match
+XPCOM/NSUNICID.H	NPL-1.0	No exact normalized match
+XPCOM/NSVECTOR.H	NPL-1.0	No exact normalized match
+XPCOM/NSVOID.CPP	NPL-1.0	No exact normalized match
+XPCOM/NSVOID.H	NPL-1.0	M7:mozilla/xpcom/ds/nsVoidArray.h
+XPCOM/NSXPC82B.H	NPL-1.0	No exact normalized match
+XPCOM/PLVECT.C	NPL-1.0	No exact normalized match
+XPCOM/PLVECTOR.H	NPL-1.0	M7:mozilla/xpcom/ds/plvector.h
+XPCOM/PRFLOAT.C	No recognized marker	No exact normalized match
+XPCOM/PRLONG.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/misc/prlong.c
+XPCOM/PRPRF.C	NPL-1.1	No exact normalized match
+XPCOM/PRSCANF.C	NPL-1.1	M7:mozilla/nsprpub/pr/src/io/prscanf.c
+XPCOM/XCDLL.CPP	NPL-1.0	No exact normalized match
+XPCOM/XCDLL.H	NPL-1.0	M7:mozilla/xpcom/components/xcDll.h
+XPCOM/XCDLST.CPP	NPL-1.0	No exact normalized match
+XPCOM/XCDLST.H	NPL-1.0	No exact normalized match
+XPCOM/XPCB121.CPP	No recognized marker	No exact normalized match
+XPCOM/XPCBOOT.CPP	No recognized marker	No exact normalized match
+Y137/TDTD13Y.CPP	NPL-1.0	No exact normalized match
+Z137/DTD13Z.CPP	NPL-1.0	No exact normalized match
+Z137/TDTD13Z.CPP	NPL-1.0	No exact normalized match
