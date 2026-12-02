@@ -69,3 +69,7 @@ This is historical software intended for retrocomputing and controlled testing. 
 Based on original Netscape/Mozilla M7 and adapted with reference to early Warpzilla / IBM Web Browser OS/2 implementations. Includes original NSS 3.15.2 components and NSPR port/reference code, M7 ImageLib and GIF/JPEG/PNG decoders, and zlib 1.2.5. See `JPG142/README`, `PNG143/PNGREADM.TXT`, `PNG143/ZLIB.H` and the decoder source headers for image library terms and attribution. Platform adaptations implement native OS/2 PM and the XKTCPSTACK interface. See source headers, `LICENSE`, `LEGAL`, `NSSLIC.TXT`, `NSPRLIC.TXT`, `NSSCOPY.TXT`, `LICNOTE.TXT`, source maps and historical `READ*.TXT` files for attributions and terms.
 
 This is a consolidated source snapshot, not an official Mozilla or IBM release. Before public distribution, review third-party notices and confirm the redistribution terms for locally developed and IBM-derived files. No blanket relicensing of third-party code is intended.
+
+## Publication and licensing review
+
+This candidate adds the historical MPL 1.1 and NPL 1.1 texts, upstream notices and a source inventory. See `LICNOTE.TXT`, `NOTICE.TXT`, `MOD144.TXT`, `LICSCAN.TSV` and `LICOPEN.TXT`. The source and build inputs are unchanged. Public redistribution remains subject to confirming contributor rights and resolving the outstanding source-level notice and provenance checks. Do not select a blanket repository licence.
